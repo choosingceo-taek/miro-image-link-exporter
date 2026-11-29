@@ -479,7 +479,7 @@ ALC · Aerie · American Eagle · Apiece Apart · Banana Republic · Bash · Bey
 
 - Sezane — https://www.sezane.com/us-en/collection/the-knitwear-gallery — {"rootProducts":0,"listProducts":0,"itemList":0,"og":false,"h1":4,"blocks":0,"prices":191,"carts":178,"sigs":[],"title":"Knitwear: Women’s Sweaters, Cardigans &amp; Pullovers / Séza","types":["WebSite","SearchAction","EntryPoint","BreadcrumbList","ListItem"]}
 
-**주소: 카테고리 이름 주소**
+**상품 표시 없음**
 
 - H&M — https://www2.hm.com/en_us/women/shop-by-product/hoodies-sweatshirts/hoodies.html
 - H&M — https://www2.hm.com/en_us/women/shop-by-product/hoodies-sweatshirts/sweatshirts.html
