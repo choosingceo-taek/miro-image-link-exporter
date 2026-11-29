@@ -93,6 +93,19 @@ try {
     if (!st.running && (st.log || []).some((l) => /한 바퀴 완료|걸림/.test(l.msg || ""))) { finalState = st; break; }
   }
   if (!finalState) throw new Error(`${TIMEOUT_MS / 1000}초 안에 수집이 끝나지 않았다`);
+
+  // 1.7.26: 팝업 칸에 브랜드 이름을 적으면 그 브랜드만 밤 예약과 같은 대상으로 돈다.
+  const none = await send({ type: "start", urls: [], brands: ["No Such Brand"] });
+  if (!none || none.ok !== false) fail("없는 브랜드 이름인데 시작됐다: " + JSON.stringify(none));
+  else ok("없는 브랜드 이름은 시작하지 않고 알린다");
+  const one = await send({ type: "start", urls: [], brands: ["giveup brand"] });
+  if (!one || !one.ok || JSON.stringify(one.brands) !== '["GiveupBrand"]') fail("이름으로 고른 실행이 안 됐다: " + JSON.stringify(one));
+  else ok("이름(대소문자·띄어쓰기 무시)으로 GiveupBrand 하나만 시작");
+  await popup.waitForTimeout(1500);
+  const busy = await send({ type: "start", urls: [], brands: ["SmokeBrand"] });
+  if (!busy || busy.ok !== false) fail("수집 중인데 또 시작됐다: " + JSON.stringify(busy));
+  else ok("수집 중에는 이름 실행을 거절한다");
+  await send({ type: "stop" });
 } catch (e) {
   fail("실행 실패: " + ((e && e.stack) || e));
 } finally {

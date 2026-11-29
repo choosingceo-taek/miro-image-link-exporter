@@ -74,10 +74,18 @@ if (!canSidePanel) {
 }
 
 $('start').addEventListener('click', async () => {
-  const urls = $('urls').value.split('\n').map((s) => s.trim()).filter((s) => /^https?:\/\//i.test(s));
-  if (!urls.length) { alert('상품 목록 페이지 URL을 한 줄에 하나씩 넣으세요.'); return; }
+  // 한 줄에 하나: 상품 목록 URL, 또는 브랜드 이름(예: WHBM · H&M — 그 브랜드만 밤 예약과 똑같이 돈다).
+  const lines = $('urls').value.split('\n').map((s) => s.trim()).filter(Boolean);
+  const urls = lines.filter((s) => /^https?:\/\//i.test(s));
+  const brands = lines.filter((s) => !/^https?:\/\//i.test(s));
+  if (!urls.length && !brands.length) { alert('상품 목록 페이지 URL 또는 브랜드 이름을 한 줄에 하나씩 넣으세요.'); return; }
+  if (urls.length && brands.length) { alert('URL 과 브랜드 이름은 따로 돌려 주세요(한 번에 한 종류).'); return; }
   $('prog').style.display = 'block';
-  await send({ type: 'start', urls });
+  const r = await send({ type: 'start', urls, brands });
+  if (brands.length && r) {
+    if (!r.ok) alert(r.msg || '시작 실패');
+    else if (r.missing && r.missing.length) alert('시작: ' + r.brands.join(', ') + '\n확장 담당에서 못 찾은 이름: ' + r.missing.join(', '));
+  }
   poll();
 });
 

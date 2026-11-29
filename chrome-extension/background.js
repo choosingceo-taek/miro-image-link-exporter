@@ -63,6 +63,8 @@ async function applySchedule() {
 // 저장 키: <호스트>.<브랜드슬러그> — 야간 프리페치(scripts/prefetch-catalogs.mjs)와 동일해야 한다.
 // 호스트만 쓰면 한 도메인에 여러 브랜드가 있을 때 서로 덮어쓴다
 // (freepeople.com = Free People + FP Movement, ae.com = American Eagle + Aerie).
+const normName = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+
 function siteKeyOf(name, url) {
   let host = 'brand';
   try { host = new URL(url).hostname.replace(/^www\./, ''); } catch (e) {}
@@ -1998,7 +2000,29 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
     })();
     return true;
   }
-  if (msg.type === 'start') { collect(msg.urls || [], true); reply({ ok: true }); return; }
+  if (msg.type === 'start') {
+    const names = (msg.brands || []).map(normName).filter(Boolean);
+    if (!names.length) { collect(msg.urls || [], true); reply({ ok: true }); return; }
+    // 브랜드 이름으로 고른 실행 — 밤 예약과 같은 대상(이름·저장 키·카테고리 URL)에서 그 브랜드만 돈다.
+    // URL 을 붙여 넣으면 저장 키를 주소에서 짐작하는데, WHBM(whitehouseblackmarket.com)처럼
+    // 이름과 주소가 다르면 다른 키로 한 벌 더 저장된다. 이름으로 고르면 그런 일이 없다.
+    (async () => {
+      try {
+        if (state.running) { reply({ ok: false, msg: '이미 수집 중입니다 — 중지를 누르고 멈춘 뒤 다시 시작하세요.' }); return; }
+        const all = await buildTargets();
+        // 이름(Addidas·WHBM) 또는 사이트 주소 첫 마디(adidas·whitehouseblackmarket)로 찾는다.
+        const hit = (g, n) => normName(g.brand) === n || normName(String(g.site).split('.')[0]) === n;
+        const groups = all.filter((g) => names.some((n) => hit(g, n)));
+        const missing = names.filter((n) => !groups.some((g) => hit(g, n)));
+        if (!groups.length) { reply({ ok: false, msg: '확장 담당 브랜드에서 찾지 못했습니다: ' + (msg.brands || []).join(', ') }); return; }
+        collect(groups, true);
+        reply({ ok: true, brands: groups.map((g) => g.brand), missing });
+      } catch (e) {
+        reply({ ok: false, msg: '목록 로드 실패: ' + String((e && e.message) || e) });
+      }
+    })();
+    return true;
+  }
   if (msg.type === 'stop') { state.running = false; keepAlive(false); reply({ ok: true }); return; }
   if (msg.type === 'state') { reply(state); return; }
   if (msg.type === 'getCfg') { getCfg().then(reply); return true; }
