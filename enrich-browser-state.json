@@ -29,6 +29,13 @@
     "until": 1797046453930,
     "at": "2026-11-28",
     "ratio": 100
+   },
+   "firefox": {
+    "brand": "Joules",
+    "until": 1796091145339,
+    "at": "2026-11-29",
+    "ratio": 100,
+    "suspect": 1
    }
   },
   "patagonia.com.patagonia": {
@@ -37,6 +44,13 @@
     "until": 1796009649621,
     "at": "2026-11-28",
     "ratio": 100,
+    "suspect": 1
+   },
+   "firefox": {
+    "brand": "Patagonia",
+    "until": 1796091136024,
+    "at": "2026-11-29",
+    "ratio": 97,
     "suspect": 1
    }
   },
@@ -102,8 +116,8 @@
   "garnethill.com.garnethill": {
    "playwright": {
     "brand": "Garnet hill",
-    "until": 1795658935931,
-    "at": "2026-11-12",
+    "until": 1797127939317,
+    "at": "2026-11-29",
     "ratio": 100
    }
   },
@@ -141,8 +155,8 @@
   "freepeople.com.freepeople": {
    "playwright": {
     "brand": "Free People",
-    "until": 1795743810695,
-    "at": "2026-11-13",
+    "until": 1797127952350,
+    "at": "2026-11-29",
     "ratio": 100
    }
   },
