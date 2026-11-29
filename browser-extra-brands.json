@@ -78,6 +78,24 @@
    "evidence": "확장 담당이었지만 11/26 카테고리 주소를 미국 사이트(llbean.com)로 바꾼 뒤 데이터센터 크롬에서 열림. 2026-11-26 저장 안 함 측정(try-engines run 45783356343·45791824407): tees 49/49 · sweatshirts 55/55 · dresses 31/31 · pants 50/50, 셔츠(502972 womens-shirts-and-button-downs) 48/48(run 45802040997·45802704448). 확인 실행 45803175707: 5개 카테고리 모두 여성 상품·달러. 예전 global.llbean.com 은 크롬 Cloudflare 403"
   },
   {
+   "brand": "Arket",
+   "engine": "firefox",
+   "store": "merge",
+   "evidence": "확장 담당. 2026-11-27 서버 재측정(try-engines 45962133367) 5/5 URL 열림 → 실제 수집기 저장 안 함 2회(run 45974848706·45974855708) 382·382개(확장 저장 285). URL 별 64·32·117·70(+tops 192) — 2곳이 1~2개 적어 합치기 저장"
+  },
+  {
+   "brand": "&Other Stories",
+   "engine": "firefox",
+   "store": "merge",
+   "evidence": "확장 담당. 2026-11-27 서버 재측정 5/5 열림 → 수집기 저장 안 함 2회(run 45974848706·45974855708) 471·472개(확장 343). sweatshirts 6(확장 12)·blouses 95(102) 적어 합치기 저장"
+  },
+  {
+   "brand": "Wilson",
+   "engine": "chromium",
+   "store": "merge",
+   "evidence": "확장 담당. 2026-11-27 서버 재측정 6/6 열림 → 수집기 저장 안 함 2회(run 45974848706·45974855708) 94·94개(확장 52). tanks 15(확장 19)만 적어 합치기 저장"
+  },
+  {
    "brand": "Oysho",
    "engine": "firefox",
    "fresh": true,
