@@ -10,7 +10,7 @@
 //
 //   /r/...  Render (blocked-brands.json · category-links.json · brands.json)
 //   /w/?..  Worker (catalogs · store=catalog · catalog · comps · store=overlay · details · store=details)
-//   /a/...  SmokeBrand — 경우별 상품 6개
+//   /a/...  SmokeBrand — 경우별 상품 10개
 //   /b/...  GiveupBrand — fetch 는 봇 확인, 탭은 오류 화면(WHBM 문구 · 일반 오류)인 상품 7개 (TAB_GIVEUP 확인용)
 import { createServer } from "node:http";
 
@@ -45,7 +45,8 @@ const A = {
   "fetch-ok": {
     name: "Fetch Ok Tee",
     fetch: { status: 200, body: real("Fetch Ok Tee",
-      `<meta property="product:color" content="Navy"><div class="detail">Composition: 95% Cotton, 5% Elastane</div>`) },
+      `<meta property="product:color" content="Navy"><div class="detail">Composition: 95% Cotton, 5% Elastane</div>
+       <h2>Details</h2><ul><li>Regular fit through the body</li><li>Ribbed crew neckline</li></ul>`) },
   },
   // ② fetch 는 봇 확인 화면, 탭은 진짜 화면인데 소재를 3초 뒤에야 그린다.
   "challenge-late": {
@@ -77,7 +78,34 @@ const A = {
     fetch: { status: 200, body: CHALLENGE },
     doc: { status: 200, body: CHALLENGE },
   },
-  // ⑤ fetch 로 읽혔는데 소재가 정말 없다 — 시도 시각(t)만 찍힌다.
+  // ⑦ fetch 는 진짜 페이지인데 소재 글은 스크립트가 그린다(Patagonia·Lululemon 형) — 탭으로 읽어야 나온다.
+  "js-material": {
+    name: "Script Hemp Tee",
+    fetch: { status: 200, body: real("Script Hemp Tee",
+      `<div id="mat"></div><script>document.getElementById("mat").textContent = "Compo" + "sition: 60% Cot" + "ton, 40% Hemp";</script>`) },
+  },
+  // ⑧ 소재는 아래로 내려야(스크롤) 그려진다 — 탭이 천천히 내렸다 올려야 나온다.
+  "scroll-mat": {
+    name: "Scroll Linen Dress",
+    fetch: { status: 200, body: real("Scroll Linen Dress",
+      `<div style="height:3000px"></div><div id="sm"></div>
+       <script>addEventListener("scroll", () => { if (scrollY > 1000) document.getElementById("sm").textContent = "Compo" + "sition: 100% Lin" + "en"; }, { passive: true });</script>`) },
+  },
+  // ⑨ 소재가 웹 컴포넌트 안(shadow DOM)에 그려진다.
+  "shadow-mat": {
+    name: "Shadow Wool Cardigan",
+    fetch: { status: 200, body: real("Shadow Wool Cardigan",
+      `<rack-mat></rack-mat><script>customElements.define("rack-mat", class extends HTMLElement {
+         constructor() { super(); this.attachShadow({ mode: "open" }).innerHTML = "<p>" + "Compo" + "sition: 80% Wo" + "ol, 20% Silk</p>"; } });</script>`) },
+  },
+  // ⑩ 소재는 받은 HTML 에 있는데 디자인 디테일(글머리표)은 스크립트가 그린다 — 남은 탭 몫으로 디테일만 다시 읽는다.
+  "js-detail": {
+    name: "Boxy Cotton Shirt",
+    fetch: { status: 200, body: real("Boxy Cotton Shirt",
+      `<div class="detail">Composition: 100% Cotton</div><div id="det"></div>
+       <script>document.getElementById("det").innerHTML = "<h2>Det" + "ails</h2><ul><li>Boxy fit with dropped shoulders</li><li>Two chest pockets</li></ul>";</script>`) },
+  },
+  // ⑤ fetch 로 읽혔는데 소재가 정말 없다 — 탭으로도 확인한 뒤 시도 시각(t)만 찍힌다.
   "no-comp": {
     name: "Plain Tank Top",
     fetch: { status: 200, body: real("Plain Tank Top", `<p>Care: hand wash only.</p>`) },
