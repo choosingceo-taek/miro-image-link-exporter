@@ -661,8 +661,9 @@ const TAB_PER_RUN_LOW = 150;
 const TAB_LOW_COVERAGE = 0.2;
 const TAB_LOW_BRAND_MS = 15 * 60 * 1000;
 const TAB_LOW_MIN_LEFT_MS = 90 * 60 * 1000;
-const TAB_GIVEUP = 6;   // 처음 이만큼이 탭으로도 전부 막히면 이 브랜드는 오늘 탭 읽기를 접는다
-const CHALLENGE_RX = /access denied|pardon our interruption|are you a human|attention required|verify you are human|unusual traffic|press (and|&) hold|just a moment|enable javascript and cookies|request unsuccessful|incapsula incident/i;
+const TAB_GIVEUP = 6;
+const EMPTY_MARK_TRUSTED_SINCE = Date.UTC(2026, 10, 29, 14, 0);   // 1.7.27 배포 시각 — 이전의 빈 시도 표시는 다시 읽는다   // 처음 이만큼이 탭으로도 전부 막히면 이 브랜드는 오늘 탭 읽기를 접는다
+const CHALLENGE_RX = /access denied|pardon our interruption|are you a human|attention required|verify you are human|unusual traffic|press (and|&) hold|just a moment|enable javascript and cookies|request unsuccessful|incapsula incident|unable to process your request|internal server error/i;
 // fetch 로 받은 HTML 이 상품 페이지를 실제로 읽은 것인가(scripts/enrich-comp.mjs 의 realPage 와 같은 규칙).
 function realPage(html) {
   const s = String(html || '');
@@ -753,9 +754,14 @@ async function readByTab(url, winId, name) {
     if (CHALLENGE_RX.test(r.title + ' ' + r.head)) return { blocked: true };
     const bits = jsonLdBits(r.html);
     const isThis = productRead(r.html, name || '');
+    const comp = compFromHtml(r.html) || (isThis ? partsComp(r.html, url) : '');
+    // 이 상품 이름도 혼용률도 안 보이는 화면(오류 페이지·홈으로 튕김·빈 껍데기)은 '소재 없음'으로 믿지 않는다.
+    // 예전엔 이런 화면도 시도 시각이 찍혀 5일간 다시 안 열었다 — WHBM 의
+    // "Sorry, unable to process your request due to an internal server error" 가 그랬다(2026-11-29).
+    if (!comp && !isThis) return { blocked: true };
     const det = isThis ? detailOf(r.html, url, null) : {};
     return {
-      comp: compFromHtml(r.html) || (isThis ? partsComp(r.html, url) : ''), color: bits.color || colorFromHtml(r.html),
+      comp, color: bits.color || colorFromHtml(r.html),
       sizes: bits.sizes || (det.sizes || []).slice(0, 30).join(', '), price: bits.price || det.price || '', priceOrig: bits.priceOrig || det.priceOrig || '',
       det: isThis ? detailRec(det) : null,
     };
@@ -1493,6 +1499,8 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
     if (val(o, 'comp') && val(o, 'color')) return true;
     // 쓰레기 값이 박힌 상품은 시도 시각과 무관하게 다시 읽는다.
     if (['comp', 'color'].some((k) => o[k] && !val(o, k))) return false;
+    // 1.7.27 전에는 탭 오류 화면도 '소재 없음'으로 시각을 찍었다. 그때 찍힌 빈 표시(혼용률·컬러 둘 다 없음)는 한 번 다시 읽는다.
+    if (!val(o, 'comp') && !val(o, 'color') && o.t && o.t < EMPTY_MARK_TRUSTED_SINCE) return false;
     // 값이 없어도 최근에 시도했으면 넘긴다 — 안 그러면 컬러를 안 적는 사이트의
     // 상품을 매번 다시 읽느라 정작 손 안 댄 상품까지 차례가 안 온다.
     return o.t && now - o.t < RETRY_MS;
