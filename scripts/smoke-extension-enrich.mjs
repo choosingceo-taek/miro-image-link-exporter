@@ -106,6 +106,12 @@ try {
   if (!busy || busy.ok !== false) fail("수집 중인데 또 시작됐다: " + JSON.stringify(busy));
   else ok("수집 중에는 이름 실행을 거절한다");
   await send({ type: "stop" });
+  // 1.7.28: 로그가 저장소에도 남아(새로고침 뒤에도 보임), 새 실행이 시작되면 직전 로그는 prevLog 로 옮겨진다.
+  const saved = await popup.evaluate(() => chrome.storage.local.get(["runLog", "prevLog"]));
+  if (!saved.prevLog || !(saved.prevLog.log || []).some((l) => /SmokeBrand/.test(l.msg || ""))) fail("직전 실행 로그가 prevLog 로 남지 않았다");
+  else ok("직전 실행 로그가 저장소(prevLog)에 남았다");
+  if (!saved.runLog || !(saved.runLog.log || []).length) fail("이번 실행 로그가 저장소(runLog)에 없다");
+  else ok("이번 실행 로그가 저장소(runLog)에 남았다");
 } catch (e) {
   fail("실행 실패: " + ((e && e.stack) || e));
 } finally {

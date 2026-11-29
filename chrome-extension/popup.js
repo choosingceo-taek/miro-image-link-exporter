@@ -136,6 +136,12 @@ function render(st) {
       : `완료 · ${st.done}/${st.total}`;
     $('progBar').style.width = Math.round((st.done / st.total) * 100) + '%';
   }
+  // 로그가 있으면 팝업을 열자마자 보이게 한다(예전엔 접힌 칸 안에 숨어 있었다).
+  if (st.log && st.log.length) {
+    $('prog').style.display = 'block';
+    if (!render.opened) { render.opened = true; const d = $('prog').closest('details'); if (d) d.open = true; }
+    if (!running && !st.total && st.saved) $('progText').textContent = '지난 실행 로그 · ' + new Date(st.saved).toLocaleString();
+  }
   $('log').innerHTML = (st.log || []).map((e) =>
     `<div class="${e.ok ? 'ok' : 'no'}">${e.ok ? '✅' : '⚠'} ${escapeHtml(hostOf(e.url))} — ${escapeHtml(e.msg)}</div>`
   ).join('');
@@ -221,17 +227,25 @@ function verCmp(a, b) {
   try { mine = chrome.runtime.getManifest().version; } catch (e) { return; }
   const el = $('verInfo');
   el.textContent = `버전 ${mine}`;
+  // 업데이트 도우미가 받아 둔 새 버전으로 스스로 다시 불러온 적이 있으면 함께 보여 준다.
+  let auto = '';
+  try {
+    const { selfUpdated: u } = await chrome.storage.local.get('selfUpdated');
+    if (u && u.to === mine) auto = ` · 자동 업데이트됨(${u.from}→${u.to}, ${new Date(u.at).toLocaleString()})`;
+  } catch (e) {}
+  if (auto) el.textContent += auto;
   let latest = '';
   try {
     const r = await fetch(LATEST_MANIFEST, { cache: 'no-store' });
     if (r.ok) latest = String((await r.json()).version || '');
   } catch (e) { return; }   // 인터넷이 없거나 막혔으면 조용히 넘어간다
   if (!latest || verCmp(latest, mine) <= 0) {
-    el.textContent = `버전 ${mine} · 최신`;
+    el.textContent = `버전 ${mine} · 최신` + auto;
     return;
   }
   el.innerHTML =
     `<b style="color:#b42318">새 버전 ${latest} 있음</b> (설치본 ${mine})<br>` +
+    `자동 업데이트를 켜 두었다면 1시간 안에 저절로 바뀝니다(updater 폴더의 install-auto-update.bat). 아니면 ` +
     `<a href="https://github.com/choosingceo-taek/miro-image-link-exporter/tree/main/chrome-extension" ` +
     `target="_blank" style="color:#111">최신 파일 받기</a> → ` +
     `<b>chrome://extensions</b>(엣지: <b>edge://extensions</b>) 에서 이 확장의 <b>새로고침 ⟳</b>`;

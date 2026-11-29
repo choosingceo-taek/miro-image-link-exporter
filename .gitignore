@@ -1,3 +1,4 @@
 node_modules/
 *.xlsx
 .pc-work/
+chrome-extension/updater/update-log.txt
