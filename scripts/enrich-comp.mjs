@@ -272,7 +272,7 @@ const val = (v) => (Array.isArray(v) ? v.length > 0 : !!String(v || "").trim());
 const has = (o) => !!o && (val(o.comp) || val(o.color) || val(o.sizes) || val(o.price));
 
 // 받은 HTML 이 '상품 페이지를 실제로 읽은 것'인가. 아니면 소재가 없다고 결론 내릴 수 없다.
-const CHALLENGE_RX = /access denied|pardon our interruption|are you a human|attention required|verify you are human|unusual traffic|press (and|&) hold|just a moment|enable javascript and cookies|request unsuccessful|incapsula incident/i;
+const CHALLENGE_RX = /access denied|pardon our interruption|are you a human|attention required|verify you are human|unusual traffic|press (and|&) hold|just a moment|enable javascript and cookies|request unsuccessful|incapsula incident|unable to process your request|internal server error/i;
 function realPage(html) {
   const s = String(html || "");
   const title = (s.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [, ""])[1];
