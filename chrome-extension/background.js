@@ -651,6 +651,14 @@ const DETAIL_PER_RUN = 100;
 // 혼용률은 0% 로 남았다. 그런 상품만 실제 탭으로 열어 렌더링된 화면에서 읽는다.
 // 탭은 느리므로(상품당 5~10초) 브랜드당 실행마다 상한을 둔다 — 남은 것은 다음 차례에.
 const TAB_PER_RUN = 40;
+// 혼용률이 거의 비어 있는 브랜드(저장된 상품 중 혼용률 있는 것이 20% 미만 — H&M·WHBM·Oysho·Sezane 등)는
+// 서버로도 fetch 로도 못 읽고 탭으로만 채워지므로, 하룻밤 40개로는 몇 주가 걸린다. 이런 브랜드만 상한을 올린다.
+// 대신 브랜드당 탭 읽기 시간을 묶어 뒤 브랜드의 목록 수집이 마감(06:00)에 밀려나지 않게 하고,
+// 마감이 가까우면(남은 시간 90분 미만) 평소 상한으로 돌아간다.
+const TAB_PER_RUN_LOW = 150;
+const TAB_LOW_COVERAGE = 0.2;
+const TAB_LOW_BRAND_MS = 15 * 60 * 1000;
+const TAB_LOW_MIN_LEFT_MS = 90 * 60 * 1000;
 const TAB_GIVEUP = 6;   // 처음 이만큼이 탭으로도 전부 막히면 이 브랜드는 오늘 탭 읽기를 접는다
 const CHALLENGE_RX = /access denied|pardon our interruption|are you a human|attention required|verify you are human|unusual traffic|press (and|&) hold|just a moment|enable javascript and cookies|request unsuccessful|incapsula incident/i;
 // fetch 로 받은 HTML 이 상품 페이지를 실제로 읽은 것인가(scripts/enrich-comp.mjs 의 realPage 와 같은 규칙).
@@ -1442,6 +1450,16 @@ function detailRec(d) {
   return out;
 }
 
+// 이 브랜드의 이번 실행 탭 읽기 상한. 저장된 상품 중 혼용률이 찬 비율이 낮으면 늘린다.
+function tabCapFor(items, overlay, stopAt, now, val) {
+  const urls = items.filter((p) => p && p.productUrl).map((p) => p.productUrl);
+  if (!urls.length) return TAB_PER_RUN;
+  const have = urls.filter((u) => val(overlay[u], 'comp')).length;
+  if (have / urls.length >= TAB_LOW_COVERAGE) return TAB_PER_RUN;
+  if (stopAt && stopAt - now < TAB_LOW_MIN_LEFT_MS) return TAB_PER_RUN;
+  return TAB_PER_RUN_LOW;
+}
+
 async function enrichComps(g, cfg, manual, winId, stopAt) {
   const tok = cfg.token ? '&token=' + encodeURIComponent(cfg.token) : '';
   let cat;
@@ -1574,13 +1592,16 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
     while (idx < todo.length && state.running) { const k = idx++; await one(todo[k]); }
   }));
   // fetch 로 막힌 상품을 탭으로 — 한 번에 하나씩(같은 사이트에 탭을 여럿 띄우면 차단을 부른다).
+  const tabCap = tabCapFor(cat.items || [], overlay, stopAt, Date.now(), val);
+  const tabUntil = tabCap > TAB_PER_RUN ? Date.now() + TAB_LOW_BRAND_MS : 0;
   let tabTried = 0, tabBlocked = 0, tabOk = 0;
-  for (const { p, got } of tabQueue.slice(0, TAB_PER_RUN)) {
+  for (const { p, got } of tabQueue.slice(0, tabCap)) {
     if (!state.running || (stopAt && Date.now() >= stopAt)) break;
+    if (tabUntil && Date.now() >= tabUntil) break;   // 늘린 상한은 브랜드당 시간으로도 묶는다
     if (tabTried >= TAB_GIVEUP && tabBlocked === tabTried) break;   // 탭으로도 전부 막힘 → 오늘은 접는다
     await waitAway(g.brand, manual);
     if (!state.running) break;
-    state.current = g.brand + ' · 탭으로 혼용률 ' + (tabTried + 1) + '/' + Math.min(tabQueue.length, TAB_PER_RUN);
+    state.current = g.brand + ' · 탭으로 혼용률 ' + (tabTried + 1) + '/' + Math.min(tabQueue.length, tabCap);
     const r = await readByTab(p.productUrl, winId, p.name);
     tabTried++;
     if (r.blocked) { tabBlocked++; continue; }   // 막힌 상품은 시도 시각을 찍지 않는다 — 다음에 다시
