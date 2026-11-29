@@ -115,3 +115,28 @@ if (!holes.length && !noUrl.length && !unfindable.length) console.log("\n✅ 구
 
 // 구멍이 있으면 종료코드 1 — 워크플로에서 눈에 띄게. (점검이지 실패는 아니므로 EXIT_OK=1 로 끌 수 있다)
 if (holes.length && process.env.EXIT_OK !== "1") process.exit(1);
+
+// ── 확장 담당 브랜드 현황(읽기만) ─────────────────────────────────────
+// 확장은 회사·집 PC 에서 돌아 서버에서는 진행을 볼 수 없다. 저장본 갱신 시각과
+// 혼용률 오버레이(comp:<site>)의 채움 비율로 "방금 돌았는지 · 얼마나 찼는지"를 본다.
+{
+  const ext = rows.filter((r) => r.owner === "확장").sort((a, b) => (a.ageH ?? 1e9) - (b.ageH ?? 1e9));
+  console.log(`\n📋 확장 담당 ${ext.length}개 — 갱신 · 저장 상품 · 혼용률 채움`);
+  console.log("   " + pad("브랜드", 26) + pad("갱신", 12) + pad("저장", 9) + "혼용률");
+  for (const r of ext) {
+    let comp = "-";
+    if (r.site) {
+      try {
+        const [cat, ov] = await Promise.all([
+          getJson(`${WORKER}/?catalog=${encodeURIComponent(r.site)}${tok}`, 2),
+          getJson(`${WORKER}/?comps=${encodeURIComponent(r.site)}${tok}`, 2),
+        ]);
+        const urls = ((cat && cat.items) || []).map((p) => p && p.productUrl).filter(Boolean);
+        const have = urls.filter((u) => ov && ov[u] && String(ov[u].comp || "").trim() && !String(ov[u].comp).includes("[object Object]")).length;
+        comp = urls.length ? `${have}/${urls.length} (${Math.round((have / urls.length) * 100)}%)` : "0/0";
+      } catch (e) { comp = "읽기 실패"; }
+    }
+    const age = r.ageH === null ? "없음" : r.ageH < 1 ? "1시간 이내" : r.ageH + "시간 전";
+    console.log("   " + pad(r.name, 26) + pad(age, 12) + pad(r.count + "개", 9) + comp);
+  }
+}

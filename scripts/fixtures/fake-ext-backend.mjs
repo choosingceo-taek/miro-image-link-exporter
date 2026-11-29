@@ -11,7 +11,7 @@
 //   /r/...  Render (blocked-brands.json · category-links.json · brands.json)
 //   /w/?..  Worker (catalogs · store=catalog · catalog · comps · store=overlay · details · store=details)
 //   /a/...  SmokeBrand — 경우별 상품 6개
-//   /b/...  GiveupBrand — fetch·탭 모두 막히는 상품 7개 (TAB_GIVEUP 확인용)
+//   /b/...  GiveupBrand — fetch 는 봇 확인, 탭은 오류 화면(WHBM 문구 · 일반 오류)인 상품 7개 (TAB_GIVEUP 확인용)
 import { createServer } from "node:http";
 
 const PNG = Buffer.from(
@@ -28,6 +28,11 @@ const CHALLENGE = `<html><head><title>Pardon Our Interruption</title></head><bod
   <p>As you were browsing something about your browser made us think you were a bot.</p></body></html>`;
 
 // 스크립트로만 그리는 빈 껍데기 — 상품 표식도 없고 보이는 글자도 600자에 못 미친다.
+const ERROR_WHBM = `<html><head><title></title></head><body>
+  <h1>Sorry, unable to process your request due to an internal server error</h1></body></html>`;
+const ERROR_PLAIN = `<html><head><title>Smoke Shop</title></head><body>
+  <h1>Oops! Something went wrong.</h1><p>Please go back to the homepage and try again.</p></body></html>`;
+
 const SHELL = `<html><head><title>Loading</title></head><body><div id="app"></div>
   <script>window.__boot = 1;</script></body></html>`;
 
@@ -179,10 +184,16 @@ export function startFakeBackend(port) {
       const r = dest === "document" ? (c.doc || c.fetch) : c.fetch;
       return send(r.status, "text/html", r.body);
     }
-    m = p.match(/^\/b\/item\/blocked-\d+$/);
+    m = p.match(/^\/b\/item\/blocked-(\d+)$/);
     if (m) {
-      rec.product.push({ path: p, dest: String(req.headers["sec-fetch-dest"] || "") });
-      return send(200, "text/html", CHALLENGE);
+      const dest = String(req.headers["sec-fetch-dest"] || "");
+      rec.product.push({ path: p, dest });
+      if (dest !== "document") return send(200, "text/html", CHALLENGE);
+      // 탭으로 열면 봇 확인 문구 없는 오류 화면이 뜬다 — 이것도 '막힘'이어야 한다(시각을 찍으면 5일간 안 연다).
+      // 홀수: WHBM 이 실제로 띄운 문구(2026-11-29) · 짝수: 상품 이름도 소재도 없는 일반 오류 화면.
+      return Number(m[1]) % 2
+        ? send(500, "text/html", ERROR_WHBM)
+        : send(200, "text/html", ERROR_PLAIN);
     }
     if (p === "/favicon.ico") return send(404, "text/plain", "");
     rec.other.push(req.method + " " + req.url);

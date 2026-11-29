@@ -63,6 +63,8 @@ async function applySchedule() {
 // 저장 키: <호스트>.<브랜드슬러그> — 야간 프리페치(scripts/prefetch-catalogs.mjs)와 동일해야 한다.
 // 호스트만 쓰면 한 도메인에 여러 브랜드가 있을 때 서로 덮어쓴다
 // (freepeople.com = Free People + FP Movement, ae.com = American Eagle + Aerie).
+const normName = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+
 function siteKeyOf(name, url) {
   let host = 'brand';
   try { host = new URL(url).hostname.replace(/^www\./, ''); } catch (e) {}
@@ -136,8 +138,36 @@ function keepAlive(on) {
   } catch (e) {}
 }
 
+// ── 스스로 업데이트 ───────────────────────────────────────────────
+// 압축해제 확장은 크롬이 갱신해 주지 않는다. PC 의 업데이트 도우미(updater/rack-update.ps1, 1시간마다)가
+// GitHub main 의 새 파일을 이 폴더에 덮어쓰면, 확장은 폴더의 manifest 버전이 지금 도는 버전보다 높은 것을 보고
+// 수집 중이 아닐 때 스스로 다시 불러온다(chrome.runtime.reload). 예약·설정·저장된 로그는 그대로 남는다.
+const SELF_UPDATE = 'rackSelfUpdate';
+function verNewer(a, b) {
+  const pa = String(a).split('.').map(Number), pb = String(b).split('.').map(Number);
+  for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
+    const x = pa[i] || 0, y = pb[i] || 0;
+    if (x !== y) return x > y;
+  }
+  return false;
+}
+async function selfUpdateCheck() {
+  if (state.running) return false;   // 수집 중에는 절대 다시 불러오지 않는다 — 끝난 뒤 다음 확인 때
+  try {
+    const r = await fetch(chrome.runtime.getURL('manifest.json') + '?t=' + Date.now(), { cache: 'no-store' });
+    const disk = String((await r.json()).version || '');
+    const mine = chrome.runtime.getManifest().version;
+    if (!disk || !verNewer(disk, mine)) return false;
+    await chrome.storage.local.set({ selfUpdated: { from: mine, to: disk, at: Date.now() } });
+    chrome.runtime.reload();
+    return true;
+  } catch (e) { return false; }   // 덮어쓰는 도중(반쯤 쓴 manifest)이면 다음 확인 때
+}
+try { chrome.alarms.create(SELF_UPDATE, { periodInMinutes: 20 }); } catch (e) {}
+
 chrome.alarms.onAlarm.addListener(async (alarm) => {
   if (alarm.name === KEEPALIVE) return;   // 깨우는 것 자체가 목적 — 할 일 없음
+  if (alarm.name === SELF_UPDATE) { await selfUpdateCheck(); return; }
   if (alarm.name !== ALARM) return;
   try {
     const groups = await buildTargets();
@@ -243,7 +273,11 @@ function waitForComplete(tabId, timeout) {
   });
 }
 
-function pushLog(entry) { state.log.unshift(entry); if (state.log.length > 200) state.log.pop(); }
+function pushLog(entry) {
+  state.log.unshift(entry); if (state.log.length > 200) state.log.pop();
+  // 로그는 메모리에만 있으면 확장 새로고침·크롬이 작업을 쉬게 할 때 사라진다 — 저장소에도 남긴다.
+  try { chrome.storage.local.set({ runLog: { startedAt: state.startedAt, log: state.log } }); } catch (e) {}
+}
 
 // 입력은 buildTargets()가 만든 브랜드 그룹 [{brand, site, urls}].
 // (예전처럼 URL 배열이 들어와도 동작하도록 호스트 기준 그룹으로 감싼다.)
@@ -659,8 +693,9 @@ const TAB_PER_RUN_LOW = 150;
 const TAB_LOW_COVERAGE = 0.2;
 const TAB_LOW_BRAND_MS = 15 * 60 * 1000;
 const TAB_LOW_MIN_LEFT_MS = 90 * 60 * 1000;
-const TAB_GIVEUP = 6;   // 처음 이만큼이 탭으로도 전부 막히면 이 브랜드는 오늘 탭 읽기를 접는다
-const CHALLENGE_RX = /access denied|pardon our interruption|are you a human|attention required|verify you are human|unusual traffic|press (and|&) hold|just a moment|enable javascript and cookies|request unsuccessful|incapsula incident/i;
+const TAB_GIVEUP = 6;
+const EMPTY_MARK_TRUSTED_SINCE = Date.UTC(2026, 10, 29, 14, 0);   // 1.7.27 배포 시각 — 이전의 빈 시도 표시는 다시 읽는다   // 처음 이만큼이 탭으로도 전부 막히면 이 브랜드는 오늘 탭 읽기를 접는다
+const CHALLENGE_RX = /access denied|pardon our interruption|are you a human|attention required|verify you are human|unusual traffic|press (and|&) hold|just a moment|enable javascript and cookies|request unsuccessful|incapsula incident|unable to process your request|internal server error/i;
 // fetch 로 받은 HTML 이 상품 페이지를 실제로 읽은 것인가(scripts/enrich-comp.mjs 의 realPage 와 같은 규칙).
 function realPage(html) {
   const s = String(html || '');
@@ -751,9 +786,14 @@ async function readByTab(url, winId, name) {
     if (CHALLENGE_RX.test(r.title + ' ' + r.head)) return { blocked: true };
     const bits = jsonLdBits(r.html);
     const isThis = productRead(r.html, name || '');
+    const comp = compFromHtml(r.html) || (isThis ? partsComp(r.html, url) : '');
+    // 이 상품 이름도 혼용률도 안 보이는 화면(오류 페이지·홈으로 튕김·빈 껍데기)은 '소재 없음'으로 믿지 않는다.
+    // 예전엔 이런 화면도 시도 시각이 찍혀 5일간 다시 안 열었다 — WHBM 의
+    // "Sorry, unable to process your request due to an internal server error" 가 그랬다(2026-11-29).
+    if (!comp && !isThis) return { blocked: true };
     const det = isThis ? detailOf(r.html, url, null) : {};
     return {
-      comp: compFromHtml(r.html) || (isThis ? partsComp(r.html, url) : ''), color: bits.color || colorFromHtml(r.html),
+      comp, color: bits.color || colorFromHtml(r.html),
       sizes: bits.sizes || (det.sizes || []).slice(0, 30).join(', '), price: bits.price || det.price || '', priceOrig: bits.priceOrig || det.priceOrig || '',
       det: isThis ? detailRec(det) : null,
     };
@@ -1491,6 +1531,8 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
     if (val(o, 'comp') && val(o, 'color')) return true;
     // 쓰레기 값이 박힌 상품은 시도 시각과 무관하게 다시 읽는다.
     if (['comp', 'color'].some((k) => o[k] && !val(o, k))) return false;
+    // 1.7.27 전에는 탭 오류 화면도 '소재 없음'으로 시각을 찍었다. 그때 찍힌 빈 표시(혼용률·컬러 둘 다 없음)는 한 번 다시 읽는다.
+    if (!val(o, 'comp') && !val(o, 'color') && o.t && o.t < EMPTY_MARK_TRUSTED_SINCE) return false;
     // 값이 없어도 최근에 시도했으면 넘긴다 — 안 그러면 컬러를 안 적는 사이트의
     // 상품을 매번 다시 읽느라 정작 손 안 댄 상품까지 차례가 안 온다.
     return o.t && now - o.t < RETRY_MS;
@@ -1708,6 +1750,11 @@ async function collect(input, manual) {
   // 상태를 먼저 새로 세운다. 기다리는 동안 팝업이 폴링하는데, 지난 실행의 진행률과
   // 로그가 남아 있으면 이번 수집이 벌써 절반쯤 돈 것처럼 보인다.
   // running 을 여기서 켜는 이유는 waitAway·중지 버튼이 이 값을 보기 때문이다.
+  // 지난 실행의 로그는 prevLog 로 한 벌 남겨 둔다(새 실행이 시작돼도 직전 결과를 볼 수 있게).
+  try {
+    const { runLog } = await chrome.storage.local.get('runLog');
+    if (runLog && runLog.log && runLog.log.length) await chrome.storage.local.set({ prevLog: runLog });
+  } catch (e) {}
   state = { running: true, done: 0, total: totalUrls, current: '시작 대기', log: [], startedAt: Date.now(), items: 0 };
   keepAlive(true);
   // 창부터 띄우지 않는다 — 일하는 중이면 자리를 비울 때까지 조용히 기다린다.
@@ -1998,9 +2045,39 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
     })();
     return true;
   }
-  if (msg.type === 'start') { collect(msg.urls || [], true); reply({ ok: true }); return; }
+  if (msg.type === 'start') {
+    const names = (msg.brands || []).map(normName).filter(Boolean);
+    if (!names.length) { collect(msg.urls || [], true); reply({ ok: true }); return; }
+    // 브랜드 이름으로 고른 실행 — 밤 예약과 같은 대상(이름·저장 키·카테고리 URL)에서 그 브랜드만 돈다.
+    // URL 을 붙여 넣으면 저장 키를 주소에서 짐작하는데, WHBM(whitehouseblackmarket.com)처럼
+    // 이름과 주소가 다르면 다른 키로 한 벌 더 저장된다. 이름으로 고르면 그런 일이 없다.
+    (async () => {
+      try {
+        if (state.running) { reply({ ok: false, msg: '이미 수집 중입니다 — 중지를 누르고 멈춘 뒤 다시 시작하세요.' }); return; }
+        const all = await buildTargets();
+        // 이름(Addidas·WHBM) 또는 사이트 주소 첫 마디(adidas·whitehouseblackmarket)로 찾는다.
+        const hit = (g, n) => normName(g.brand) === n || normName(String(g.site).split('.')[0]) === n;
+        const groups = all.filter((g) => names.some((n) => hit(g, n)));
+        const missing = names.filter((n) => !groups.some((g) => hit(g, n)));
+        if (!groups.length) { reply({ ok: false, msg: '확장 담당 브랜드에서 찾지 못했습니다: ' + (msg.brands || []).join(', ') }); return; }
+        collect(groups, true);
+        reply({ ok: true, brands: groups.map((g) => g.brand), missing });
+      } catch (e) {
+        reply({ ok: false, msg: '목록 로드 실패: ' + String((e && e.message) || e) });
+      }
+    })();
+    return true;
+  }
   if (msg.type === 'stop') { state.running = false; keepAlive(false); reply({ ok: true }); return; }
-  if (msg.type === 'state') { reply(state); return; }
+  if (msg.type === 'state') {
+    if (state.running || (state.log && state.log.length)) { reply(state); return; }
+    // 메모리가 비었으면(새로고침 뒤 등) 저장해 둔 마지막 실행 로그를 보여 준다.
+    chrome.storage.local.get(['runLog', 'prevLog']).then(({ runLog, prevLog }) => {
+      const r = (runLog && runLog.log && runLog.log.length) ? runLog : prevLog;
+      reply({ ...state, log: (r && r.log) || [], saved: r ? r.startedAt || 0 : 0 });
+    }).catch(() => reply(state));
+    return true;
+  }
   if (msg.type === 'getCfg') { getCfg().then(reply); return true; }
   if (msg.type === 'setCfg') {
     chrome.storage.local.set({ worker: msg.worker || '', token: msg.token || '' }).then(() => reply({ ok: true }));
