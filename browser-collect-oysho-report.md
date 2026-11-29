@@ -1,4 +1,4 @@
-# 헤드리스 브라우저 수집 테스트 (2026-11-28T02:18Z)
+# 헤드리스 브라우저 수집 테스트 (2026-11-29T00:36Z)
 
 GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 브랜드를 돌린 결과.
 
@@ -10,19 +10,19 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
 
 ## ✅ 자동화 가능 (1)
 
-- **Oysho** [firefox·새 창] — 452개 {"tops":208,"sweatshirts":29,"pants":151,"shirts":16,"dresses":48} (2655s)
+- **Oysho** [firefox·새 창] — 451개 {"tops":207,"sweatshirts":29,"pants":151,"shirts":16,"dresses":48} (2656s)
   - 144개 (상품 주소 모양 144) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764
     - Extra-fine regular-fit lyocell-blend t-shirt — https://www.oysho.com/gb/extrafine-regularfit-lyocellblend-tshirt-l37581348
     - Regular short sleeve cotton blend T-shirt — https://www.oysho.com/gb/regular-short-sleeve-cotton-blend-tshirt-l37141736
     - Comfortlux cross-back T-shirt — https://www.oysho.com/gb/comfortlux-crossback-tshirt-l32962292
-  - 63개 (상품 주소 모양 63) · https://www.oysho.com/gb/womens-sports-tops-n5484
+  - 62개 (상품 주소 모양 62) · https://www.oysho.com/gb/womens-sports-tops-n5484 ← 수집 중 페이지가 다시 떠서 다시 읽음
     - Comfortlux raglan short-sleeved striped tank top — https://www.oysho.com/gb/comfortlux-raglan-shortsleeved-striped-tank-top-l35780086
-    - Comfortlux smock gingham tank top — https://www.oysho.com/gb/comfortlux-smock-gingham-tank-top-l34281064
+    - Comfortlux smock tank top — https://www.oysho.com/gb/comfortlux-smock-tank-top-l34281906
     - Halter houndstooth print tank top — https://www.oysho.com/gb/halter-houndstooth-print-tank-top-l35759816
   - 55개 (상품 주소 모양 55) · https://www.oysho.com/us/womens-sweatshirts-n4922
     - Half-zip sweatshirt with modal brushed — https://www.oysho.com/us/halfzip-sweatshirt-with-modal-brushed-l36923158
     - High-neck jacket with modal — https://www.oysho.com/us/highneck-jacket-with-modal-l36900321
-    - Cropped piqué utility jacket with belt - Sale — https://www.oysho.com/us/cropped-pique-utility-jacket-with-belt-l35506338
+    - Cropped piqué utility jacket with belt — https://www.oysho.com/us/cropped-pique-utility-jacket-with-belt-l35506338
   - 50개 (상품 주소 모양 50) · https://www.oysho.com/gb/dresses-jumpsuits-n4954
     - Long flare Comfortlux fine-strap jumpsuit — https://www.oysho.com/gb/long-flare-comfortlux-finestrap-jumpsuit-l36282332
     - Comfortlux marl open-back short jumpsuit — https://www.oysho.com/gb/comfortlux-marl-openback-short-jumpsuit-l35042965

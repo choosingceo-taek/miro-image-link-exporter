@@ -1,5 +1,5 @@
 {
- "when": "2026-11-28T02:18:39.369Z",
+ "when": "2026-11-29T00:36:32.784Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -20,11 +20,11 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 452,
-   "stored": 452,
+   "collected": 451,
+   "stored": 451,
    "storeErr": "",
    "cats": {
-    "tops": 208,
+    "tops": 207,
     "sweatshirts": 29,
     "pants": 151,
     "shirts": 16,
@@ -54,13 +54,13 @@
       }
      ],
      "rej": {
-      "total": 533,
+      "total": 531,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 268,
+      "dup": 266,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 96,
@@ -69,9 +69,9 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-sports-tops-n5484",
-     "count": 63,
-     "productShaped": 63,
-     "note": "",
+     "count": 62,
+     "productShaped": 62,
+     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
      "sample": [
       {
        "name": "Comfortlux raglan short-sleeved striped tank top",
@@ -79,8 +79,8 @@
        "price": ""
       },
       {
-       "name": "Comfortlux smock gingham tank top",
-       "productUrl": "https://www.oysho.com/gb/comfortlux-smock-gingham-tank-top-l34281064",
+       "name": "Comfortlux smock tank top",
+       "productUrl": "https://www.oysho.com/gb/comfortlux-smock-tank-top-l34281906",
        "price": ""
       },
       {
@@ -90,13 +90,13 @@
       }
      ],
      "rej": {
-      "total": 297,
+      "total": 295,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 115,
+      "dup": 114,
       "nonProduct": 8,
       "landing": 0,
       "siteMenu": 96,
@@ -120,13 +120,13 @@
        "price": ""
       },
       {
-       "name": "Cropped piqué utility jacket with belt - Sale",
+       "name": "Cropped piqué utility jacket with belt",
        "productUrl": "https://www.oysho.com/us/cropped-pique-utility-jacket-with-belt-l35506338",
        "price": ""
       }
      ],
      "rej": {
-      "total": 293,
+      "total": 285,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
@@ -135,7 +135,7 @@
       "dup": 109,
       "nonProduct": 12,
       "landing": 0,
-      "siteMenu": 102,
+      "siteMenu": 94,
       "offSite": 1
      }
     },
@@ -212,7 +212,7 @@
      }
     }
    ],
-   "secs": 2655,
+   "secs": 2656,
    "dropped": 0,
    "cut": false,
    "sample": [
