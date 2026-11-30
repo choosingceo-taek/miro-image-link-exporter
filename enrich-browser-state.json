@@ -9,10 +9,9 @@
    },
    "firefox": {
     "brand": "Lululemon",
-    "until": 1795925255369,
-    "at": "2026-11-27",
-    "ratio": 100,
-    "suspect": 1
+    "until": 1797217229473,
+    "at": "2026-11-30",
+    "ratio": 100
    }
   },
   "zara.com.zara": {
@@ -77,10 +76,9 @@
    },
    "firefox": {
     "brand": "H&M",
-    "until": 1795925236163,
-    "at": "2026-11-27",
-    "ratio": 100,
-    "suspect": 1
+    "until": 1797217203655,
+    "at": "2026-11-30",
+    "ratio": 100
    }
   },
   "fatface.com.fatface": {
@@ -119,6 +117,13 @@
     "until": 1797127939317,
     "at": "2026-11-29",
     "ratio": 100
+   },
+   "firefox": {
+    "brand": "Garnet hill",
+    "until": 1796180463239,
+    "at": "2026-11-30",
+    "ratio": 99,
+    "suspect": 1
    }
   },
   "wilson.com.wilson": {
@@ -146,10 +151,9 @@
    },
    "firefox": {
     "brand": "Anthropologie",
-    "until": 1795925270557,
-    "at": "2026-11-27",
-    "ratio": 100,
-    "suspect": 1
+    "until": 1797217274733,
+    "at": "2026-11-30",
+    "ratio": 100
    }
   },
   "freepeople.com.freepeople": {
@@ -253,13 +257,6 @@
     "until": 1795999783062,
     "at": "2026-11-16",
     "ratio": 100
-   },
-   "firefox": {
-    "brand": "Chico's",
-    "until": 1795924630068,
-    "at": "2026-11-27",
-    "ratio": 93,
-    "suspect": 1
    }
   },
   "shop.mango.com.mango": {
@@ -277,15 +274,6 @@
     "until": 1795752033821,
     "at": "2026-11-25",
     "ratio": 95,
-    "suspect": 1
-   }
-  },
-  "whitehouseblackmarket.com.whbm": {
-   "firefox": {
-    "brand": "WHBM",
-    "until": 1795924586195,
-    "at": "2026-11-27",
-    "ratio": 93,
     "suspect": 1
    }
   },
