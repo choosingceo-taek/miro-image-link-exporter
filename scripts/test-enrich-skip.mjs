@@ -150,7 +150,8 @@ const noneDays = src.match(/const NONE_DAYS = Math\.max\(1, Number\(process\.env
 if (!noneDays) fail("미표기 재시도 기간(NONE_DAYS)이 없다 — 매일 같은 상품을 다시 읽는다");
 else if (Number(noneDays[1]) < 7) fail(`NONE_DAYS 가 ${noneDays[1]}일 — 너무 짧아 곧 다시 헛돈다`);
 
-if (!/o\.none && o\.t && now - o\.t < NONE_DAYS/.test(src)) {
+// 2026-11-30: 렌더링 전 읽기가 적은 예전 미표기는 믿지 않는다(o.t >= NONE_TRUSTED_SINCE).
+if (!/o\.none && o\.t && (?:o\.t >= NONE_TRUSTED_SINCE && )?now - o\.t < NONE_DAYS/.test(src)) {
   fail("미표기 상품을 건너뛰는 조건이 없다");
 }
 // 확인 시각(t)이 없으면 건너뛰면 안 된다 — 언제 확인했는지 모르는 값을 영구
