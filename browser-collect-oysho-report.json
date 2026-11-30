@@ -1,5 +1,5 @@
 {
- "when": "2026-11-29T00:36:32.784Z",
+ "when": "2026-11-30T01:21:19.000Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -11,6 +11,25 @@
   "The upside: Render browser 그룹 브랜드 — 엔진 firefox · 새 창으로 바꿔 돎"
  ],
  "deferred": [],
+ "kvWrites": {
+  "requests": 1,
+  "puts": 1,
+  "deletes": 1,
+  "byKind": {
+   "catalog": {
+    "requests": 1,
+    "puts": 1,
+    "would": 0
+   }
+  },
+  "same": 0,
+  "deferred": 0,
+  "failed": 0,
+  "would": 0,
+  "wouldPuts": 0,
+  "limitHit": "",
+  "blocked": 0
+ },
  "results": [
   {
    "brand": "Oysho",
@@ -35,7 +54,7 @@
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
      "count": 144,
      "productShaped": 144,
-     "note": "",
+     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
      "sample": [
       {
        "name": "Extra-fine regular-fit lyocell-blend t-shirt",
@@ -54,13 +73,13 @@
       }
      ],
      "rej": {
-      "total": 531,
+      "total": 529,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 266,
+      "dup": 264,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 96,
@@ -71,7 +90,7 @@
      "url": "https://www.oysho.com/gb/womens-sports-tops-n5484",
      "count": 62,
      "productShaped": 62,
-     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
+     "note": "",
      "sample": [
       {
        "name": "Comfortlux raglan short-sleeved striped tank top",
@@ -212,7 +231,7 @@
      }
     }
    ],
-   "secs": 2656,
+   "secs": 2671,
    "dropped": 0,
    "cut": false,
    "sample": [
