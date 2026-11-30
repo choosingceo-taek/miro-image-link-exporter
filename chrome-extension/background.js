@@ -852,12 +852,14 @@ const DETAIL_PER_RUN = 100;
 // 혼용률은 0% 로 남았다. 그런 상품만 실제 탭으로 열어 렌더링된 화면에서 읽는다.
 // 탭은 느리므로(상품당 5~10초) 브랜드당 실행마다 상한을 둔다 — 남은 것은 다음 차례에.
 const TAB_PER_RUN = 40;
-// 혼용률이 거의 비어 있는 브랜드(저장된 상품 중 혼용률 있는 것이 20% 미만 — H&M·WHBM·Oysho·Sezane 등)는
+// 혼용률이 덜 찬 브랜드(저장된 상품 중 혼용률 있는 것이 80% 미만 — 1.7.33 전에는 20% 미만 — H&M·WHBM·Oysho·Sezane 등)는
 // 서버로도 fetch 로도 못 읽고 탭으로만 채워지므로, 하룻밤 40개로는 몇 주가 걸린다. 이런 브랜드만 상한을 올린다.
 // 대신 브랜드당 탭 읽기 시간을 묶어 뒤 브랜드의 목록 수집이 마감(06:00)에 밀려나지 않게 하고,
 // 마감이 가까우면(남은 시간 90분 미만) 평소 상한으로 돌아간다.
 const TAB_PER_RUN_LOW = 150;
-const TAB_LOW_COVERAGE = 0.2;
+// 채움률이 이보다 낮으면 탭 상한을 올린다. 0.2 였을 때는 한 번 실행으로 20% 를 넘긴 브랜드(Fatface 37% · Oysho 28% · Chico's 27%)가
+// 다음 실행부터 40개로 떨어져, 남은 수백 개를 채우는 데 열흘 넘게 걸릴 판이었다(2026-11-30). 마감·브랜드당 15분 묶음은 그대로다.
+const TAB_LOW_COVERAGE = 0.8;
 const TAB_LOW_BRAND_MS = 15 * 60 * 1000;
 const TAB_LOW_MIN_LEFT_MS = 90 * 60 * 1000;
 const TAB_GIVEUP = 6;
@@ -1812,6 +1814,10 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
     if (val(o, 'comp') && val(o, 'color')) return true;
     // 쓰레기 값이 박힌 상품은 시도 시각과 무관하게 다시 읽는다.
     if (['comp', 'color'].some((k) => o[k] && !val(o, k))) return false;
+    // 서버(야간 보강)가 막혀서 시각만 찍은 상품(bv·blocked)은 확장이 아직 읽은 것이 아니다 — 확장 자신의 시도 시각(xt)으로만
+    // 재시도 창을 잰다. 예전엔 서버가 매일 막힌 시도로 t 를 새로 찍어, 확장은 그 상품을 '최근에 시도함'으로 보고 계속 건너뛰었다
+    // (2026-11-30 집계: Chico's 414 · Massimo Dutti 344 · Oysho 300 · Fatface 250개가 서버 막힘 기록만 있는 빈 칸).
+    if (!val(o, 'comp') && (o.bv || o.blocked)) return !!(o.xt && now - o.xt < RETRY_MS);
     // 1.7.30 전에는 소재 글이 스크립트로 그려지는 페이지·탭 오류 화면도 '소재 없음'으로 시각을 찍었다.
     // 그때 찍힌 혼용률 빈 표시는 한 번 다시 읽는다(이번엔 탭으로).
     if (!val(o, 'comp') && o.t && o.t < EMPTY_MARK_TRUSTED_SINCE) return false;
@@ -2003,6 +2009,7 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
       else if (cur[k] && !val(cur, k)) delete cur[k];   // 예전에 저장된 쓰레기 값 정리
     }
     cur.t = now;
+    cur.xt = now;   // 확장이 이 상품을 실제로 읽은 시각(서버의 막힌 시도와 구별 — 위 full)
     merged[url] = cur;
     if (n) patched++;
   }
