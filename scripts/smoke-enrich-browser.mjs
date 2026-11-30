@@ -21,6 +21,8 @@ const PORT = 8952;
 let bad = 0;
 const fail = (m) => { console.error("  ❌ " + m); bad++; };
 
+// 미표기 믿는 기준일(2026-11-30)보다 앞선 가짜 시각을 쓰므로, 이 시험에서는 기준을 0 으로 둔다(기존 none 규칙을 본다).
+process.env.NONE_TRUSTED_SINCE = "0";
 const fake = spawn(process.execPath, [join(ROOT, "scripts/fixtures/fake-worker.mjs")],
   { env: { ...process.env, PORT: String(PORT) }, stdio: ["ignore", "ignore", "pipe"] });
 let savedRaw = "";

@@ -439,6 +439,9 @@ for (const c of targets) {
   // 다른 엔진이 적은 none 은 한 번 더 열어 보고, 이 엔진도 소재를 못 찾으면 nv 에 이 엔진을 더한다 —
   // 그 뒤로는 건너뛴다. 엔진마다 상품당 한 번뿐이라 비용이 묶인다.
   const NONE_DAYS = Math.max(1, Number(process.env.NONE_DAYS) || 21);
+  // 2026-11-30 전의 읽기는 스크롤·늦게 그려지는 칸을 기다리지 않아, 소재가 있는데도 미표기로 적은 것이 많다
+  // (실측: Oysho 30개 중 예전 코드 미표기 13 · 껍데기 16 → 새 코드 30개 모두 채움). 그때 적힌 미표기는 믿지 않고 다시 본다.
+  const NONE_TRUSTED_SINCE = process.env.NONE_TRUSTED_SINCE != null ? Number(process.env.NONE_TRUSTED_SINCE) : Date.UTC(2026, 10, 30, 6, 0);
   const now = Date.now();
   let skippedNone = 0, recheckNone = 0;
   const todo = (cat.items || [])
@@ -446,7 +449,7 @@ for (const c of targets) {
       if (!p || !p.productUrl) return false;
       const o = overlay[p.productUrl] || {};
       if (validComp(String(o.comp || "").trim())) return false;
-      if (o.none && o.t && now - o.t < NONE_DAYS * 86400000) {
+      if (o.none && o.t && o.t >= NONE_TRUSTED_SINCE && now - o.t < NONE_DAYS * 86400000) {
         if (noneSeenBy(o, c.engine)) { skippedNone++; return false; }
         recheckNone++;
       }
