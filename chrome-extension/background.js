@@ -852,18 +852,17 @@ const DETAIL_PER_RUN = 100;
 // 혼용률은 0% 로 남았다. 그런 상품만 실제 탭으로 열어 렌더링된 화면에서 읽는다.
 // 탭은 느리므로(상품당 5~10초) 브랜드당 실행마다 상한을 둔다 — 남은 것은 다음 차례에.
 const TAB_PER_RUN = 40;
-// 혼용률이 거의 비어 있는 브랜드(저장된 상품 중 혼용률 있는 것이 20% 미만 — H&M·WHBM·Oysho·Sezane 등)는
+// 혼용률이 덜 찬 브랜드(저장된 상품 중 혼용률 있는 것이 80% 미만 — 1.7.33 전에는 20% 미만 — H&M·WHBM·Oysho·Sezane 등)는
 // 서버로도 fetch 로도 못 읽고 탭으로만 채워지므로, 하룻밤 40개로는 몇 주가 걸린다. 이런 브랜드만 상한을 올린다.
 // 대신 브랜드당 탭 읽기 시간을 묶어 뒤 브랜드의 목록 수집이 마감(06:00)에 밀려나지 않게 하고,
 // 마감이 가까우면(남은 시간 90분 미만) 평소 상한으로 돌아간다.
 const TAB_PER_RUN_LOW = 150;
-const TAB_LOW_COVERAGE = 0.2;
+// 채움률이 이보다 낮으면 탭 상한을 올린다. 0.2 였을 때는 한 번 실행으로 20% 를 넘긴 브랜드(Fatface 37% · Oysho 28% · Chico's 27%)가
+// 다음 실행부터 40개로 떨어져, 남은 수백 개를 채우는 데 열흘 넘게 걸릴 판이었다(2026-11-30). 마감·브랜드당 15분 묶음은 그대로다.
+const TAB_LOW_COVERAGE = 0.8;
 const TAB_LOW_BRAND_MS = 15 * 60 * 1000;
 const TAB_LOW_MIN_LEFT_MS = 90 * 60 * 1000;
-const TAB_GIVEUP = 6;
-// 1.7.31 배포 뒤(12/1 15:00 KST) — 이전의 혼용률 빈 표시는 한 번 다시 읽는다. 1.7.30 의 탭 읽기는 접힌 소재 칸 앞의 추천 상품·판촉 문구에
-// 걸리거나 옛 규칙으로 'Pima Cotton' 표기를 틀려 빈 값을 남길 수 있었다(2026-11-30 실측 10개 브랜드).
-const EMPTY_MARK_TRUSTED_SINCE = Date.UTC(2026, 11, 1, 6, 0);   // 처음 이만큼이 탭으로도 전부 막히면 이 브랜드는 오늘 탭 읽기를 접는다
+const TAB_GIVEUP = 6;   // 처음 이만큼이 탭으로도 전부 막히면 이 브랜드는 오늘 탭 읽기를 접는다
 const CHALLENGE_RX = /access denied|pardon our interruption|are you a human|attention required|verify you are human|unusual traffic|press (and|&) hold|just a moment|enable javascript and cookies|request unsuccessful|incapsula incident|unable to process your request|internal server error/i;
 // fetch 로 받은 HTML 이 상품 페이지를 실제로 읽은 것인가(scripts/enrich-comp.mjs 의 realPage 와 같은 규칙).
 function realPage(html) {
@@ -1309,7 +1308,8 @@ function dtBody(html) {
 // 칸 제목 — 이 제목이 붙은 칸의 글을 상품 디테일로 본다.
 // 이음말: "Fabric & Care" · "Fabric and Care" · "SIZE + FIT" · "Fit/Size"
 const DT_DESC_HEAD = /^(?:product\s+)?(?:description|overview|about\s+(?:this|the)\s+(?:product|style|item|piece)|editor'?s?\s+notes?|the\s+story|design\s+notes?|description\s*(?:&|and|\+|\/)\s*details?)$/i;
-const DT_FEAT_HEAD = /^(?:(?:product|style|design|more|the|key|garment)\s+)?(?:details?|features?|highlights?|specifications?|specs|characteristics)$|^(?:details?\s*(?:&|and|\+|\/)\s*(?:care|fit|fabric|composition)|fit|the\s+fit|fit\s*(?:&|and|\+|\/)\s*(?:size|sizing|measurements?|details?|style)|size\s*(?:&|and|\+|\/)\s*fit|sizing|(?:fabric|fabrics|materials?|composition|content)\s*(?:&|and|\+|\/)\s*(?:care|fit)|care|care\s+(?:instructions|guide)|fabric(?:\s+details)?|materials?|composition)$/i;
+// 2026-11-30 Patagonia: 칸 이름이 'Specs & Features' · 'Materials & Care Instructions' 다(접힌 탭).
+const DT_FEAT_HEAD = /^(?:(?:product|style|design|more|the|key|garment)\s+)?(?:details?|features?|highlights?|specifications?|specs|characteristics)$|^(?:details?\s*(?:&|and|\+|\/)\s*(?:care|fit|fabric|composition)|(?:specs?|specifications?)\s*(?:&|and|\+|\/)\s*(?:features?|details?)|(?:materials?|fabrics?)\s*(?:&|and|\+|\/)\s*care\s+instructions|fit|the\s+fit|fit\s*(?:&|and|\+|\/)\s*(?:size|sizing|measurements?|details?|style)|size\s*(?:&|and|\+|\/)\s*fit|sizing|(?:fabric|fabrics|materials?|composition|content)\s*(?:&|and|\+|\/)\s*(?:care|fit)|care|care\s+(?:instructions|guide)|fabric(?:\s+details)?|materials?|composition)$/i;
 // 이음말로 이은 칸 제목("Fabric & care details" · "Style & Fit + Measurements +" · "Fabric & Details") — 디테일 칸이다.
 const DT_HEADISH_RX = /^(?:[a-z ]{0,30}(?:&|\+|\band\b)\s*)?(?:fabric|care|details?|fit|measurements?|size|style|materials?|composition)(?:\s*(?:&|\+|\band\b)\s*[a-z ]{0,20})?(?:\s+details)?\s*\+?$/i;
 function dtHeadKind(t) {
@@ -1578,7 +1578,10 @@ function compFromPartsJson(html, url) {
       const items = [...pm[2].matchAll(/"material"\s*:\s*"([A-Za-z][A-Za-z ]{1,30})"\s*,\s*"percentage"\s*:\s*"?(\d{1,3}(?:[.,]\d+)?)\s*%?"?/g)]
         .map((c) => ({ material: titleCase(c[1].trim()), percent: Math.round(Number(c[2].replace(',', '.'))) }));
       const sum = items.reduce((n, c) => n + c.percent, 0);
-      if (items.length && sum >= 95 && sum <= 105) lines.push(items);
+      // 같은 구성이 순서만 바꿔 두 부위로 들어 있으면 한 줄이다 — 2026-11-30 Oysho 119개 중 25개가
+      // 'Cotton 95% / Elastane 5%\nElastane 5% / Cotton 95%' 로 저장됐다(부위 두 개에 같은 원단).
+      const lineKey = (l) => l.map((c) => c.material + ' ' + c.percent).sort().join('|');
+      if (items.length && sum >= 95 && sum <= 105 && !lines.some((l) => lineKey(l) === lineKey(items))) lines.push(items);
       if (lines.length >= 2) break;
     }
     if (lines.length) groups.push({ at: m.index, text: lines.map((l) => l.map((c) => c.material + ' ' + c.percent + '%').join(' / ')).join('\n'), lines });
@@ -1809,9 +1812,12 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
     if (val(o, 'comp') && val(o, 'color')) return true;
     // 쓰레기 값이 박힌 상품은 시도 시각과 무관하게 다시 읽는다.
     if (['comp', 'color'].some((k) => o[k] && !val(o, k))) return false;
-    // 1.7.30 전에는 소재 글이 스크립트로 그려지는 페이지·탭 오류 화면도 '소재 없음'으로 시각을 찍었다.
-    // 그때 찍힌 혼용률 빈 표시는 한 번 다시 읽는다(이번엔 탭으로).
-    if (!val(o, 'comp') && o.t && o.t < EMPTY_MARK_TRUSTED_SINCE) return false;
+    // 혼용률이 빈 상품은 확장 자신의 시도 시각(xt)으로만 재시도 창을 잰다. 서버(야간 보강)의 시각(t)은 보지 않는다 —
+    // 확장 담당 브랜드는 서버가 막히거나(bv·blocked) 소재가 그려지기 전 껍데기만 받는데도 t 를 매일 새로 찍어, 확장은 그 상품을
+    // '최근에 시도함'으로 보고 계속 건너뛰었다. 2026-11-30 집계: Chico's 414 · Massimo Dutti 344 · Oysho 300 · Fatface 250개
+    // (서버 막힘), Patagonia 158개(서버가 껍데기를 읽고 막힘 표시 없이 시각만 찍음).
+    if (!val(o, 'comp')) return !!(o.xt && now - o.xt < RETRY_MS);
+    // (1.7.33 전의 확장 시도에는 xt 가 없다 — 그 빈 표시는 한 번 다시 읽는다. 예전 EMPTY_MARK_TRUSTED_SINCE 날짜 규칙은 이것으로 대신한다.)
     // 값이 없어도 최근에 시도했으면 넘긴다 — 안 그러면 컬러를 안 적는 사이트의
     // 상품을 매번 다시 읽느라 정작 손 안 댄 상품까지 차례가 안 온다.
     return o.t && now - o.t < RETRY_MS;
@@ -2000,6 +2006,7 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
       else if (cur[k] && !val(cur, k)) delete cur[k];   // 예전에 저장된 쓰레기 값 정리
     }
     cur.t = now;
+    cur.xt = now;   // 확장이 이 상품을 실제로 읽은 시각(서버의 막힌 시도와 구별 — 위 full)
     merged[url] = cur;
     if (n) patched++;
   }

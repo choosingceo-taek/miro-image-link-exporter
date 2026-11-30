@@ -1735,7 +1735,8 @@ function dtBody(html) {
 // 칸 제목 — 이 제목이 붙은 칸의 글을 상품 디테일로 본다.
 // 이음말: "Fabric & Care" · "Fabric and Care" · "SIZE + FIT" · "Fit/Size"
 const DT_DESC_HEAD = /^(?:product\s+)?(?:description|overview|about\s+(?:this|the)\s+(?:product|style|item|piece)|editor'?s?\s+notes?|the\s+story|design\s+notes?|description\s*(?:&|and|\+|\/)\s*details?)$/i;
-const DT_FEAT_HEAD = /^(?:(?:product|style|design|more|the|key|garment)\s+)?(?:details?|features?|highlights?|specifications?|specs|characteristics)$|^(?:details?\s*(?:&|and|\+|\/)\s*(?:care|fit|fabric|composition)|fit|the\s+fit|fit\s*(?:&|and|\+|\/)\s*(?:size|sizing|measurements?|details?|style)|size\s*(?:&|and|\+|\/)\s*fit|sizing|(?:fabric|fabrics|materials?|composition|content)\s*(?:&|and|\+|\/)\s*(?:care|fit)|care|care\s+(?:instructions|guide)|fabric(?:\s+details)?|materials?|composition)$/i;
+// 2026-11-30 Patagonia: 칸 이름이 'Specs & Features' · 'Materials & Care Instructions' 다(접힌 탭).
+const DT_FEAT_HEAD = /^(?:(?:product|style|design|more|the|key|garment)\s+)?(?:details?|features?|highlights?|specifications?|specs|characteristics)$|^(?:details?\s*(?:&|and|\+|\/)\s*(?:care|fit|fabric|composition)|(?:specs?|specifications?)\s*(?:&|and|\+|\/)\s*(?:features?|details?)|(?:materials?|fabrics?)\s*(?:&|and|\+|\/)\s*care\s+instructions|fit|the\s+fit|fit\s*(?:&|and|\+|\/)\s*(?:size|sizing|measurements?|details?|style)|size\s*(?:&|and|\+|\/)\s*fit|sizing|(?:fabric|fabrics|materials?|composition|content)\s*(?:&|and|\+|\/)\s*(?:care|fit)|care|care\s+(?:instructions|guide)|fabric(?:\s+details)?|materials?|composition)$/i;
 // 이음말로 이은 칸 제목("Fabric & care details" · "Style & Fit + Measurements +" · "Fabric & Details") — 디테일 칸이다.
 const DT_HEADISH_RX = /^(?:[a-z ]{0,30}(?:&|\+|\band\b)\s*)?(?:fabric|care|details?|fit|measurements?|size|style|materials?|composition)(?:\s*(?:&|\+|\band\b)\s*[a-z ]{0,20})?(?:\s+details)?\s*\+?$/i;
 function dtHeadKind(t) {
@@ -2004,7 +2005,10 @@ function compFromPartsJson(html, url) {
       const items = [...pm[2].matchAll(/"material"\s*:\s*"([A-Za-z][A-Za-z ]{1,30})"\s*,\s*"percentage"\s*:\s*"?(\d{1,3}(?:[.,]\d+)?)\s*%?"?/g)]
         .map((c) => ({ material: titleCase(c[1].trim()), percent: Math.round(Number(c[2].replace(',', '.'))) }));
       const sum = items.reduce((n, c) => n + c.percent, 0);
-      if (items.length && sum >= 95 && sum <= 105) lines.push(items);
+      // 같은 구성이 순서만 바꿔 두 부위로 들어 있으면 한 줄이다 — 2026-11-30 Oysho 119개 중 25개가
+      // 'Cotton 95% / Elastane 5%\nElastane 5% / Cotton 95%' 로 저장됐다(부위 두 개에 같은 원단).
+      const lineKey = (l) => l.map((c) => c.material + ' ' + c.percent).sort().join('|');
+      if (items.length && sum >= 95 && sum <= 105 && !lines.some((l) => lineKey(l) === lineKey(items))) lines.push(items);
       if (lines.length >= 2) break;
     }
     if (lines.length) groups.push({ at: m.index, text: lines.map((l) => l.map((c) => c.material + ' ' + c.percent + '%').join(' / ')).join('\n'), lines });

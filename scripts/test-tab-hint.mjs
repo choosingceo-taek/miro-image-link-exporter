@@ -51,9 +51,10 @@ const REC = (t) => `<div class="pdp-carousel"><div class="tile"><a href="/p/x">$
 const ACC = (id, label, body, { render = false, aria = true, twin = false } = {}) => {
   const btn = (n) => `<button id="${id}-b${n}" ${aria ? `aria-expanded="false" aria-controls="${id}-p"` : ""} onclick="tog('${id}', this)">${label}</button>`;
   return `${btn(1)}${twin ? `<div class="mobile">${btn(2).replace('aria-expanded="false" ', "")}</div>` : ""}` +
-    `<div id="${id}-p" style="display:none" data-body="${encodeURIComponent(body)}">${render ? "" : body}</div>` +
+    `<div id="${id}-p" style="display:none" data-render="${render ? 1 : 0}" data-body="${encodeURIComponent(body)}">${render ? "" : body}</div>` +
+    // 한 페이지에 칸이 여럿이어도 칸마다 제 방식(열 때 그리기/숨겨 두기)대로 — tog 는 페이지에 하나뿐이라 칸의 data-render 를 본다.
     `<script>window.tog = window.tog || function (id, b) { var p = document.getElementById(id + '-p'); var open = p.style.display === 'none';` +
-    ` p.style.display = open ? 'block' : 'none'; if (${render}) p.innerHTML = open ? decodeURIComponent(p.dataset.body) : '';` +
+    ` p.style.display = open ? 'block' : 'none'; if (p.dataset.render === '1') p.innerHTML = open ? decodeURIComponent(p.dataset.body) : '';` +
     ` document.querySelectorAll('[aria-controls="' + id + '-p"]').forEach(function (x) { x.setAttribute('aria-expanded', String(open)); }); };</script>`;
 };
 const page = (title, inner) => `<!doctype html><html><head><title>${title}</title></head><body>${MENU}<main><h1>${title}</h1>${PROSE}${inner}</main>` +
@@ -97,6 +98,17 @@ const CASES = [
       '<div class="accordion"><div class="accordion__title">Materials &amp; Care Instructions</div><div class="accordion__body" hidden>' +
       "<p>3.7-oz 52% recycled polyester, 48% lyocell jersey with HeiQ Pure odor control</p></div></div>"),
     want: "Polyester 52% / Lyocell 48%",
+  },
+  {
+    // 2026-11-30 WT 화면 캡처(womens-in-spired-easy-cut-tee/37366): Shipping & Exchanges · Fit · Specs & Features 는 열려 있고,
+    // 소재는 맨 아래 접힌 'Materials & Care Instructions' 탭 안. Specs 의 굵은 제목('100% Organic Cotton Tee')은 소재 칸이 아니다.
+    name: "Patagonia — 'Specs & Features' 열림 · 소재는 접힌 'Materials & Care Instructions' 탭(열 때 그려짐)",
+    html: page("W's In-Spired Easy Cut Tee", ACC("pg1", "Shipping &amp; Exchanges", "<p>Free shipping over $99</p>") +
+      '<button aria-expanded="true">Fit</button><div><ul><li>Relaxed fit</li><li>For more information visit our Size Guide</li></ul></div>' +
+      '<button aria-expanded="true">Specs &amp; Features</button><div><p><b>100% Organic Cotton Tee</b><br>US-grown organic cotton is sourced from member farms</p>' +
+      "<p><b>Crewneck Style</b><br>Crewneck style is classic and versatile</p><p><b>Country of Origin</b><br>Made in Mexico.</p><p><b>Weight</b><br>113 g (4 oz)</p></div>" +
+      ACC("pg2", "Materials &amp; Care Instructions", "<h4>Materials</h4><p>4.4-oz 55% hemp/45% organic cotton jersey</p><h4>Care Instructions</h4><ul><li>Machine wash cold</li></ul>", { render: true })),
+    want: "Hemp 55% / Cotton 45%",
   },
   {
     name: "adidas — 누르기 전엔 JSON 에만 · 'Details' 를 누르면 목록이 그려짐",
