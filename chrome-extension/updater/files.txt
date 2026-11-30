@@ -1,0 +1,17 @@
+# Files the updater (rack-update.ps1) downloads, relative to chrome-extension/. scripts/test-extension-manifest.mjs checks it matches the folder.
+CHANGELOG.md
+DAILY-SCAN.md
+README.md
+background.js
+collector.js
+manifest.json
+popup.html
+popup.js
+research.js
+sidepanel.html
+sidepanel.js
+updater/files.txt
+updater/install-auto-update.bat
+updater/rack-update.ps1
+updater/uninstall-auto-update.bat
+updater/update-now.bat

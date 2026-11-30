@@ -163,7 +163,8 @@ async function selfUpdateCheck() {
     return true;
   } catch (e) { return false; }   // 덮어쓰는 도중(반쯤 쓴 manifest)이면 다음 확인 때
 }
-try { chrome.alarms.create(SELF_UPDATE, { periodInMinutes: 20 }); } catch (e) {}
+// 1분마다 — 폴더의 manifest 를 읽는 것뿐이라 싸다. update-now.bat 을 누르면 1분 안에 새 버전으로 바뀐다(1.7.32 전에는 20분).
+try { chrome.alarms.create(SELF_UPDATE, { periodInMinutes: 1 }); } catch (e) {}
 
 chrome.alarms.onAlarm.addListener(async (alarm) => {
   if (alarm.name === KEEPALIVE) return;   // 깨우는 것 자체가 목적 — 할 일 없음
@@ -2314,6 +2315,8 @@ async function collectActive() {
 
 chrome.runtime.onMessage.addListener((msg, sender, reply) => {
   if (msg.type === 'collectActive') { collectActive().then(reply); return true; }
+  // 팝업을 열면 바로 확인한다 — 업데이트 도우미가 새 파일을 받아 두었으면 그 자리에서 새 버전으로 다시 불러온다.
+  if (msg.type === 'selfUpdateCheck') { selfUpdateCheck().then((r) => reply({ reloading: r, running: !!state.running })); return true; }
   if (msg.type === 'getSched') {
     (async () => {
       const s = await getSched();
