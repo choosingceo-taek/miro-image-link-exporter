@@ -10,6 +10,7 @@ popup.js
 research.js
 sidepanel.html
 sidepanel.js
+updater/bootstrap.ps1
 updater/files.txt
 updater/install-auto-update.bat
 updater/rack-update.ps1

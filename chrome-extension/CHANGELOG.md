@@ -11,6 +11,9 @@
     회사 프록시가 윈도우 로그인을 요구하면 그 인증을 씁니다. 바뀐 파일만 덮어씁니다.
   - 확장이 폴더의 새 버전을 확인하는 간격을 20분 → 1분으로 줄였습니다.
   - 팝업의 '새 버전 있음' 안내가 바로가기·update-now.bat 을 가리킵니다.
+- **`updater` 폴더가 없는 예전 설치본용 첫 설정**: PowerShell 에 한 줄
+  (`irm https://raw.githubusercontent.com/choosingceo-taek/miro-image-link-exporter/main/chrome-extension/updater/bootstrap.ps1 | iex`)을 붙여 넣으면
+  크롬·엣지 설정에서 RACK 확장 폴더를 찾아(못 찾으면 경로를 묻습니다) 업데이트 도구를 깔고, 최신 버전을 받고, 바탕화면 바로가기를 만듭니다.
 
 ## 1.7.31 (2026-11-30)
 - **탭으로 연 상품 페이지에서 혼용률을 소재 칸에서 직접 읽습니다.** 회사 PC 크롬으로 10개 브랜드 상품 페이지를 열어 본 실측(11/30)을 반영했습니다.
