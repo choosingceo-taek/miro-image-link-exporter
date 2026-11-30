@@ -862,10 +862,7 @@ const TAB_PER_RUN_LOW = 150;
 const TAB_LOW_COVERAGE = 0.8;
 const TAB_LOW_BRAND_MS = 15 * 60 * 1000;
 const TAB_LOW_MIN_LEFT_MS = 90 * 60 * 1000;
-const TAB_GIVEUP = 6;
-// 1.7.31 배포 뒤(12/1 15:00 KST) — 이전의 혼용률 빈 표시는 한 번 다시 읽는다. 1.7.30 의 탭 읽기는 접힌 소재 칸 앞의 추천 상품·판촉 문구에
-// 걸리거나 옛 규칙으로 'Pima Cotton' 표기를 틀려 빈 값을 남길 수 있었다(2026-11-30 실측 10개 브랜드).
-const EMPTY_MARK_TRUSTED_SINCE = Date.UTC(2026, 11, 1, 6, 0);   // 처음 이만큼이 탭으로도 전부 막히면 이 브랜드는 오늘 탭 읽기를 접는다
+const TAB_GIVEUP = 6;   // 처음 이만큼이 탭으로도 전부 막히면 이 브랜드는 오늘 탭 읽기를 접는다
 const CHALLENGE_RX = /access denied|pardon our interruption|are you a human|attention required|verify you are human|unusual traffic|press (and|&) hold|just a moment|enable javascript and cookies|request unsuccessful|incapsula incident|unable to process your request|internal server error/i;
 // fetch 로 받은 HTML 이 상품 페이지를 실제로 읽은 것인가(scripts/enrich-comp.mjs 의 realPage 와 같은 규칙).
 function realPage(html) {
@@ -1311,7 +1308,8 @@ function dtBody(html) {
 // 칸 제목 — 이 제목이 붙은 칸의 글을 상품 디테일로 본다.
 // 이음말: "Fabric & Care" · "Fabric and Care" · "SIZE + FIT" · "Fit/Size"
 const DT_DESC_HEAD = /^(?:product\s+)?(?:description|overview|about\s+(?:this|the)\s+(?:product|style|item|piece)|editor'?s?\s+notes?|the\s+story|design\s+notes?|description\s*(?:&|and|\+|\/)\s*details?)$/i;
-const DT_FEAT_HEAD = /^(?:(?:product|style|design|more|the|key|garment)\s+)?(?:details?|features?|highlights?|specifications?|specs|characteristics)$|^(?:details?\s*(?:&|and|\+|\/)\s*(?:care|fit|fabric|composition)|fit|the\s+fit|fit\s*(?:&|and|\+|\/)\s*(?:size|sizing|measurements?|details?|style)|size\s*(?:&|and|\+|\/)\s*fit|sizing|(?:fabric|fabrics|materials?|composition|content)\s*(?:&|and|\+|\/)\s*(?:care|fit)|care|care\s+(?:instructions|guide)|fabric(?:\s+details)?|materials?|composition)$/i;
+// 2026-11-30 Patagonia: 칸 이름이 'Specs & Features' · 'Materials & Care Instructions' 다(접힌 탭).
+const DT_FEAT_HEAD = /^(?:(?:product|style|design|more|the|key|garment)\s+)?(?:details?|features?|highlights?|specifications?|specs|characteristics)$|^(?:details?\s*(?:&|and|\+|\/)\s*(?:care|fit|fabric|composition)|(?:specs?|specifications?)\s*(?:&|and|\+|\/)\s*(?:features?|details?)|(?:materials?|fabrics?)\s*(?:&|and|\+|\/)\s*care\s+instructions|fit|the\s+fit|fit\s*(?:&|and|\+|\/)\s*(?:size|sizing|measurements?|details?|style)|size\s*(?:&|and|\+|\/)\s*fit|sizing|(?:fabric|fabrics|materials?|composition|content)\s*(?:&|and|\+|\/)\s*(?:care|fit)|care|care\s+(?:instructions|guide)|fabric(?:\s+details)?|materials?|composition)$/i;
 // 이음말로 이은 칸 제목("Fabric & care details" · "Style & Fit + Measurements +" · "Fabric & Details") — 디테일 칸이다.
 const DT_HEADISH_RX = /^(?:[a-z ]{0,30}(?:&|\+|\band\b)\s*)?(?:fabric|care|details?|fit|measurements?|size|style|materials?|composition)(?:\s*(?:&|\+|\band\b)\s*[a-z ]{0,20})?(?:\s+details)?\s*\+?$/i;
 function dtHeadKind(t) {
@@ -1814,13 +1812,12 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
     if (val(o, 'comp') && val(o, 'color')) return true;
     // 쓰레기 값이 박힌 상품은 시도 시각과 무관하게 다시 읽는다.
     if (['comp', 'color'].some((k) => o[k] && !val(o, k))) return false;
-    // 서버(야간 보강)가 막혀서 시각만 찍은 상품(bv·blocked)은 확장이 아직 읽은 것이 아니다 — 확장 자신의 시도 시각(xt)으로만
-    // 재시도 창을 잰다. 예전엔 서버가 매일 막힌 시도로 t 를 새로 찍어, 확장은 그 상품을 '최근에 시도함'으로 보고 계속 건너뛰었다
-    // (2026-11-30 집계: Chico's 414 · Massimo Dutti 344 · Oysho 300 · Fatface 250개가 서버 막힘 기록만 있는 빈 칸).
-    if (!val(o, 'comp') && (o.bv || o.blocked)) return !!(o.xt && now - o.xt < RETRY_MS);
-    // 1.7.30 전에는 소재 글이 스크립트로 그려지는 페이지·탭 오류 화면도 '소재 없음'으로 시각을 찍었다.
-    // 그때 찍힌 혼용률 빈 표시는 한 번 다시 읽는다(이번엔 탭으로).
-    if (!val(o, 'comp') && o.t && o.t < EMPTY_MARK_TRUSTED_SINCE) return false;
+    // 혼용률이 빈 상품은 확장 자신의 시도 시각(xt)으로만 재시도 창을 잰다. 서버(야간 보강)의 시각(t)은 보지 않는다 —
+    // 확장 담당 브랜드는 서버가 막히거나(bv·blocked) 소재가 그려지기 전 껍데기만 받는데도 t 를 매일 새로 찍어, 확장은 그 상품을
+    // '최근에 시도함'으로 보고 계속 건너뛰었다. 2026-11-30 집계: Chico's 414 · Massimo Dutti 344 · Oysho 300 · Fatface 250개
+    // (서버 막힘), Patagonia 158개(서버가 껍데기를 읽고 막힘 표시 없이 시각만 찍음).
+    if (!val(o, 'comp')) return !!(o.xt && now - o.xt < RETRY_MS);
+    // (1.7.33 전의 확장 시도에는 xt 가 없다 — 그 빈 표시는 한 번 다시 읽는다. 예전 EMPTY_MARK_TRUSTED_SINCE 날짜 규칙은 이것으로 대신한다.)
     // 값이 없어도 최근에 시도했으면 넘긴다 — 안 그러면 컬러를 안 적는 사이트의
     // 상품을 매번 다시 읽느라 정작 손 안 댄 상품까지 차례가 안 온다.
     return o.t && now - o.t < RETRY_MS;
