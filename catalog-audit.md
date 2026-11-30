@@ -1,13 +1,13 @@
-# 엑셀 4항목 채움률 (2026-11-30T01:51Z)
+# 엑셀 4항목 채움률 (2026-11-30T02:03Z)
 
 보드 스캐너 엑셀에 실제로 찍히는 값이다. 빈 칸은 '확인 필요'로 표시된다.
 
 | 항목 | 채움 | 비율 |
 |---|---:|---:|
-| 가격 | 40107/45460 | 88% |
-| 컬러 | 32371/45460 | 71% |
-| 사이즈 | 19857/45460 | 44% |
-| 혼용률 | 35820/45460 | 79% |
+| 가격 | 40100/45455 | 88% |
+| 컬러 | 32336/45455 | 71% |
+| 사이즈 | 19823/45455 | 44% |
+| 혼용률 | 35782/45455 | 79% |
 
 **가격·혼용률 모두 80% 이상인 브랜드 101개** (시연에 안전)
 
@@ -23,7 +23,7 @@
 | Banana Republic | 578 | 88% | 85% | 0% | 84% |
 | Shopbop | 575 | 100% | 99% | 0% | 99% |
 | vineyardvines | 567 | 84% | 100% | 80% | 99% |
-| Nike | 554 | 100% | 99% | 100% | 95% |
+| Nike | 553 | 100% | 94% | 94% | 90% |
 | Eileen fisher | 545 | 99% | 66% | 0% | 94% |
 | James Perse | 542 | 100% | 99% | 100% | 100% |
 | Nation LTD | 525 | 100% | 100% | 100% | 100% |
@@ -32,7 +32,7 @@
 | Cotton on | 483 | 100% | 98% | 0% | 98% |
 | Gap | 476 | 98% | 98% | 0% | 96% |
 | Frank & Eileen | 471 | 100% | 100% | 99% | 96% |
-| Me+Em | 459 | 100% | 100% | 0% | 99% |
+| Me+Em | 455 | 100% | 100% | 0% | 99% |
 | Lands end | 449 | 85% | 4% | 0% | 85% |
 | Sanctuary | 427 | 100% | 100% | 100% | 100% |
 | Aerie | 425 | 87% | 86% | 0% | 86% |
@@ -103,8 +103,7 @@
 
 <details><summary>정상 36개</summary>
 
-- Seasalt cornwall — 26시간 전 · 266개
-- Prana — 16시간 전 · 109개
+- Prana — 17시간 전 · 109개
 - Fatface — 16시간 전 · 419개
 - Free People — 13시간 전 · 451개
 - The white company — 12시간 전 · 57개
@@ -115,9 +114,9 @@
 - Loft — 12시간 전 · 672개
 - Massimo Dutti — 12시간 전 · 622개
 - Garnet hill — 12시간 전 · 108개
-- Chico's — 11시간 전 · 580개
-- Anthropologie — 11시간 전 · 269개
-- Paige — 11시간 전 · 60개
+- Chico's — 12시간 전 · 580개
+- Anthropologie — 12시간 전 · 269개
+- Paige — 12시간 전 · 60개
 - Eileen fisher — 11시간 전 · 545개
 - Lululemon — 11시간 전 · 479개
 - Abercrombie & Fitch — 11시간 전 · 243개
@@ -128,17 +127,18 @@
 - FP Movement — 3시간 전 · 188개
 - Patagonia — 2시간 전 · 173개
 - Addidas — 2시간 전 · 577개
-- H&M — 1시간 전 · 743개
-- WHBM — 1시간 전 · 459개
+- WHBM — 2시간 전 · 459개
 - Gap — 1시간 전 · 476개
 - Old Navy — 1시간 전 · 678개
 - Athleta — 1시간 전 · 391개
 - Banana Republic — 1시간 전 · 578개
 - Oysho — 1시간 전 · 451개
-- L.L bean — 0시간 전 · 228개
+- L.L bean — 1시간 전 · 228개
 - Arket — 0시간 전 · 375개
 - &Other Stories — 0시간 전 · 492개
 - Wilson — 0시간 전 · 107개
+- H&M — 0시간 전 · 742개
+- Seasalt cornwall — 0시간 전 · 268개
 
 </details>
 
@@ -149,7 +149,7 @@
 
 야간 보강(enrich-comp)과 크롬 확장 1.7 이 미리 채운다 — 스캔 때 사이트 접속 없음.
 
-- 전체 35820/45460개 (79%) · 미완 브랜드 122개
+- 전체 35782/45455개 (79%) · 미완 브랜드 123개
 
 <details><summary>브랜드별 진행도</summary>
 
@@ -200,6 +200,7 @@
 | Good American | server | 613/685 (89%) |
 | rouje | server | 210/237 (89%) |
 | Madewell | extension | 67/75 (89%) |
+| Nike | browser | 496/553 (90%) |
 | Michael Stars | server | 225/251 (90%) |
 | J.mclaughlin | browser | 471/516 (91%) |
 | Buck Mason | server | 112/123 (91%) |
@@ -215,7 +216,6 @@
 | Eileen fisher | extension | 515/545 (94%) |
 | Athleta | extension | 369/391 (94%) |
 | Draper James | server | 187/198 (94%) |
-| Nike | browser | 528/554 (95%) |
 | Phase eight | server | 379/397 (95%) |
 | Bassike | server | 344/364 (95%) |
 | Boden | server | 344/361 (95%) |
@@ -250,7 +250,7 @@
 | Bash | server | 623/635 (98%) |
 | Cotton on | browser | 474/483 (98%) |
 | Xirena | server | 397/407 (98%) |
-| Seasalt cornwall | extension | 260/266 (98%) |
+| Seasalt cornwall | extension | 262/268 (98%) |
 | Gymshark | server | 251/256 (98%) |
 | Z Supply | server | 247/251 (98%) |
 | Faherty | server | 244/249 (98%) |
@@ -259,7 +259,7 @@
 | Greyson | server | 125/128 (98%) |
 | Shopbop | browser | 568/575 (99%) |
 | vineyardvines | server | 562/567 (99%) |
-| Me+Em | browser | 453/459 (99%) |
+| Me+Em | browser | 449/455 (99%) |
 | Damson Madder | server | 420/423 (99%) |
 | ALC | server | 415/420 (99%) |
 | La Ligne | server | 394/399 (99%) |
@@ -270,12 +270,13 @@
 | Dickies | server | 254/256 (99%) |
 | Beyond yoga | server | 242/245 (99%) |
 | The Great | server | 243/245 (99%) |
-| On | browser | 229/232 (99%) |
+| On | browser | 227/230 (99%) |
 | Vuori | server | 217/219 (99%) |
 | Monsoon | server | 193/194 (99%) |
 | Lilla P | server | 175/176 (99%) |
 | Barbour | browser | 168/170 (99%) |
 | Ninety Percent | server | 155/157 (99%) |
+| Lucky Brand | browser | 145/147 (99%) |
 | Gerard darel | browser | 136/138 (99%) |
 
 </details>
@@ -357,9 +358,9 @@
 
 ---
 
-# 저장 카탈로그 점검 — 상품이 아닌 항목 (2026-11-30T01:51Z)
+# 저장 카탈로그 점검 — 상품이 아닌 항목 (2026-11-30T02:03Z)
 
-- 카탈로그 134개 · 상품 45460개 검사 · **문제 항목 34개**
+- 카탈로그 134개 · 상품 45455개 검사 · **문제 항목 34개**
 - 문제가 있는 브랜드 20개
 
 > 출처는 item.src 가 있으면 그대로, 없으면 경로를 카테고리 링크와 대조해 추정한 값입니다.
