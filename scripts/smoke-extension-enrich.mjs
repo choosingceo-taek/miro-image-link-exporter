@@ -214,6 +214,20 @@ if (finalState) {
     fail("SmokeBrand 탭 결과 로그가 기대(6/8, 막힘 1)와 다르다");
   }
 
+  // 자가 진단(1.7.34): 혼용률을 못 얻은 탭은 브랜드당 한 번 diag:<site> 로 올라간다 — 원격에서 원인을 본다.
+  {
+    const dA = rec.diagPosts.filter((o) => o.site === SITE_A);
+    const dB = rec.diagPosts.filter((o) => o.site === SITE_B);
+    const a = dA.length ? dA[dA.length - 1].body : null;
+    const b = dB.length ? dB[dB.length - 1].body : null;
+    const noComp = a && (a.samples || []).find((x) => x.kind === "noComp" && /no-comp/.test(x.url));
+    if (!noComp || !noComp.probe || !(noComp.probe.len > 0) || noComp.probe.at !== -1) fail(`자가 진단 ⑤: SmokeBrand 의 소재 없는 상품 진단이 없다 ${JSON.stringify(a && a.kinds)}`);
+    else ok(`자가 진단: 소재 없는 상품 — 페이지 ${noComp.probe.len}자 · 퍼센트+섬유 없음 · 칸 제목 ${noComp.probe.heads.length}개`);
+    if (!b || b.tabTried !== 6 || b.tabBlocked !== 6 || !(b.samples || []).length || !(b.samples || []).every((x) => /challenge|notThisProduct|noResult|error/.test(x.kind))) fail(`자가 진단 ⑥: GiveupBrand 진단이 기대와 다르다 ${JSON.stringify(b && { kinds: b.kinds, tried: b.tabTried })}`);
+    else ok(`자가 진단: 막힌 브랜드 — ${JSON.stringify(b.kinds)}`);
+    if (rec.diagPosts.length > 2) fail(`자가 진단이 브랜드당 한 번보다 많이 저장됐다(${rec.diagPosts.length}회) — KV 쓰기 예산`);
+  }
+
   // 상품 상세(1.7.24): 막힌 상품(봇 확인 화면)의 상세는 저장하지 않는다. 오버레이에는 상세 칸이 섞이지 않는다.
   if (rec.detailPosts.some((o) => Object.keys(o.body).some((u) => u.includes("/b/item/")))) fail("막힌 상품의 상세가 저장됐다");
   else ok("막힌 상품의 상세는 저장하지 않았다");

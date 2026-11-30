@@ -246,6 +246,17 @@ export default {
         return new Response(raw || '{}', { status: 200, headers: { 'Content-Type': 'application/json', ...cors } });
       }
 
+      // 확장 자가 진단 조회 (GET ?diag=<site>) — 확장이 탭으로 연 상품에서 혼용률을 못 얻었을 때 그 페이지에서 잰 값
+      // (페이지 길이 · 첫 퍼센트+섬유 자리 · 화면 글에 있었나 · 소재 칸 제목 · 누른 버튼 …). 사람이 콘솔에 스크립트를
+      // 넣지 않아도 원격에서 원인을 볼 수 있게 한다(scripts/diag-report.mjs).
+      const diagSite = reqUrl.searchParams.get('diag');
+      if (diagSite) {
+        if (!tokOk) return new Response('unauthorized', { status: 401, headers: cors });
+        if (!env.RACK_CACHE) return json({}, 200, cors);
+        const raw = await env.RACK_CACHE.get('diag:' + diagSite.toLowerCase());
+        return new Response(raw || '{}', { status: 200, headers: { 'Content-Type': 'application/json', ...cors } });
+      }
+
       const catalogSite = reqUrl.searchParams.get('catalog');
       if (catalogSite) {
         if (!tokOk) return new Response('unauthorized', { status: 401, headers: cors });
@@ -357,6 +368,28 @@ export default {
         await env.RACK_CACHE.put('detail:' + site, text);
       } catch (e) {
         return json({ error: 'store=details: ' + String((e && e.message) || e) }, 200, cors);
+      }
+      return json({ ok: true, site, bytes: text.length }, 200, cors);
+    }
+
+    // 확장 자가 진단 저장 (POST ?store=diag&site=) — 브랜드당 실행마다 한 번(실패가 있을 때만), 마지막 실행 것으로 덮는다.
+    // 무료 플랜 KV 쓰기는 하루 1,000회라 상품마다 쓰지 않는다. 크기 상한 1MB.
+    if (reqUrl.searchParams.get('store') === 'diag') {
+      const tokOk = !env.ACCESS_TOKEN ||
+        request.headers.get('x-access-token') === env.ACCESS_TOKEN ||
+        reqUrl.searchParams.get('token') === env.ACCESS_TOKEN;
+      if (!tokOk) return json({ error: 'unauthorized' }, 401, cors);
+      if (!env.RACK_CACHE) return json({ error: 'RACK_CACHE KV not configured' }, 500, cors);
+      const site = String(reqUrl.searchParams.get('site') || '').toLowerCase()
+        .replace(/[^a-z0-9.-]/g, '').slice(0, 80);
+      if (!site) return json({ error: 'missing site' }, 400, cors);
+      const text = await request.text();
+      if (!text || text[0] !== '{') return json({ error: 'body must be a JSON object' }, 400, cors);
+      if (text.length > 1024 * 1024) return json({ error: 'diag too large' }, 413, cors);
+      try {
+        await env.RACK_CACHE.put('diag:' + site, text);
+      } catch (e) {
+        return json({ error: 'store=diag: ' + String((e && e.message) || e) }, 200, cors);
       }
       return json({ ok: true, site, bytes: text.length }, 200, cors);
     }

@@ -862,6 +862,7 @@ const TAB_PER_RUN_LOW = 150;
 const TAB_LOW_COVERAGE = 0.8;
 const TAB_LOW_BRAND_MS = 15 * 60 * 1000;
 const TAB_LOW_MIN_LEFT_MS = 90 * 60 * 1000;
+const DIAG_PER_BRAND = 12;   // 브랜드마다 저장하는 자가 진단 표본 수(혼용률을 못 얻은 탭)
 const TAB_GIVEUP = 6;   // 처음 이만큼이 탭으로도 전부 막히면 이 브랜드는 오늘 탭 읽기를 접는다
 const CHALLENGE_RX = /access denied|pardon our interruption|are you a human|attention required|verify you are human|unusual traffic|press (and|&) hold|just a moment|enable javascript and cookies|request unsuccessful|incapsula incident|unable to process your request|internal server error/i;
 // fetch 로 받은 HTML 이 상품 페이지를 실제로 읽은 것인가(scripts/enrich-comp.mjs 의 realPage 와 같은 규칙).
@@ -1028,13 +1029,32 @@ async function readRenderedPage() {
   } catch (e) {}
   let hint = [];
   try { hint = sections(); } catch (e) {}
+  const outer = document.documentElement.outerHTML;
+  // ⑥ 자가 진단 — 사람이 콘솔에 넣던 점검 스크립트(2026-11-30)와 같은 값. 혼용률을 못 얻었을 때만 저장된다(readByTab).
+  let probe = null;
+  try {
+    const m = outer.match(fibre);
+    const at = m ? m.index : -1;
+    const heads = [];
+    for (const b of document.querySelectorAll('button,[role="button"],[aria-expanded],summary,h2,h3,h4')) {
+      const t = (b.textContent || '').replace(/\s+/g, ' ').trim();
+      if (t && t.length < 60 && rx.test(t)) heads.push(b.tagName + '/' + b.getAttribute('aria-expanded') + '/' + t.slice(0, 40));
+      if (heads.length >= 12) break;
+    }
+    probe = {
+      len: outer.length, at, cut: at > 3000000, inText: fibre.test(text()),
+      sample: m ? outer.slice(Math.max(0, at - 80), at + 120).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 240) : '',
+      heads, clicked: [...clicked].slice(0, 12).map((k) => k.slice(0, 40)),
+      iframes: document.querySelectorAll('iframe').length, shadow: shadow.length, url: location.href.slice(0, 200),
+    };
+  } catch (e) {}
   // 상한 300만 자 — 150만 자에서 자르던 때 H&M 은 소재가 잘려 나갔고, Patagonia 는 페이지가 216만 자(소재는 132만 자 지점),
   // Lululemon 은 144만 자였다(2026-11-30 실측). 소재 칸 글은 hint 로 따로 오므로 잘려도 잃지 않는다.
   return {
     title: document.title,
     head: text().slice(0, 600),
-    hint,
-    html: (document.documentElement.outerHTML + (shadow ? '<div data-rack-shadow>' + shadow + '</div>' : '')).slice(0, 3000000),
+    hint, probe,
+    html: (outer + (shadow ? '<div data-rack-shadow>' + shadow + '</div>' : '')).slice(0, 3000000),
   };
 }
 
@@ -1058,8 +1078,11 @@ async function readByTab(url, winId, name) {
     await sleep(2000);   // JS 챌린지·초기 렌더 여유
     const inj = await chrome.scripting.executeScript({ target: { tabId: tab.id }, func: readRenderedPage });
     const r = (inj && inj[0] && inj[0].result) || null;
-    if (!r) return { blocked: true };
-    if (CHALLENGE_RX.test(r.title + ' ' + r.head)) return { blocked: true };
+    // 자가 진단(diag) — 혼용률을 못 얻은 까닭을 원격에서 볼 수 있게 페이지에서 잰 값을 함께 돌려준다(enrichComps 가 브랜드당 한 번 저장).
+    const dg = (kind, extra) => ({ kind, url, name: String(name || '').slice(0, 80), title: String((r && r.title) || '').slice(0, 120),
+      head: String((r && r.head) || '').replace(/\s+/g, ' ').slice(0, 300), ...(r && r.probe ? { probe: r.probe } : {}), ...(extra || {}) });
+    if (!r) return { blocked: true, diag: { kind: 'noResult', url, name: String(name || '').slice(0, 80) } };
+    if (CHALLENGE_RX.test(r.title + ' ' + r.head)) return { blocked: true, diag: dg('challenge') };
     const bits = jsonLdBits(r.html);
     const isThis = productRead(r.html, name || '');
     // 소재 칸 글(hint)은 이 상품의 본문일 때만 믿는다 — 오류 화면·다른 상품으로 튕긴 화면의 칸이 아니게.
@@ -1067,15 +1090,16 @@ async function readByTab(url, winId, name) {
     // 이 상품 이름도 혼용률도 안 보이는 화면(오류 페이지·홈으로 튕김·빈 껍데기)은 '소재 없음'으로 믿지 않는다.
     // 예전엔 이런 화면도 시도 시각이 찍혀 5일간 다시 안 열었다 — WHBM 의
     // "Sorry, unable to process your request due to an internal server error" 가 그랬다(2026-11-29).
-    if (!comp && !isThis) return { blocked: true };
+    if (!comp && !isThis) return { blocked: true, diag: dg('notThisProduct', { words: nameWords(name).slice(0, 8) }) };
     const det = isThis ? detailOf(r.html, url, null) : {};
     return {
+      ...(comp ? {} : { diag: dg('noComp', { hintN: (r.hint || []).length, hint0: String((r.hint || [])[0] || '').slice(0, 400) }) }),
       comp, color: bits.color || colorFromHtml(r.html),
       sizes: bits.sizes || (det.sizes || []).slice(0, 30).join(', '), price: bits.price || det.price || '', priceOrig: bits.priceOrig || det.priceOrig || '',
       det: isThis ? detailRec(det) : null,
     };
   } catch (e) {
-    return { blocked: true };
+    return { blocked: true, diag: { kind: 'error', url, msg: String((e && e.message) || e).slice(0, 200) } };
   } finally {
     if (tab) { try { await chrome.tabs.remove(tab.id); } catch (e) {} }
   }
@@ -1929,6 +1953,8 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
   const tabCap = tabCapFor(cat.items || [], overlay, stopAt, Date.now(), val);
   const tabUntil = tabCap > TAB_PER_RUN ? Date.now() + TAB_LOW_BRAND_MS : 0;
   let tabTried = 0, tabBlocked = 0, tabOk = 0;
+  const diags = [];   // 혼용률을 못 얻은 탭의 자가 진단(브랜드당 DIAG_PER_BRAND 개까지)
+  const kinds = {};
   for (const { p, got } of tabQueue.slice(0, tabCap)) {
     if (!state.running || (stopAt && Date.now() >= stopAt)) break;
     if (tabUntil && Date.now() >= tabUntil) break;   // 늘린 상한은 브랜드당 시간으로도 묶는다
@@ -1938,6 +1964,7 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
     state.current = g.brand + ' · 탭으로 혼용률 ' + (tabTried + 1) + '/' + Math.min(tabQueue.length, tabCap);
     const r = await readByTab(p.productUrl, winId, p.name);
     tabTried++;
+    if (r.diag) { kinds[r.diag.kind] = (kinds[r.diag.kind] || 0) + 1; if (diags.length < DIAG_PER_BRAND) diags.push(r.diag); }
     if (r.blocked) { tabBlocked++; continue; }   // 막힌 상품은 시도 시각을 찍지 않는다 — 다음에 다시
     for (const k of ['comp', 'color', 'sizes', 'price', 'priceOrig']) if (!got[k] && r[k]) got[k] = r[k];
     if (r.det) got.det = { ...(got.det || {}), ...r.det };
@@ -1967,6 +1994,17 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
     pushLog({ url: g.site, ok: detOk > 0, count: detOk,
       msg: `${g.brand} · 탭으로 디자인 디테일 ${detOk}/${detTried}개` +
         (detQueue.length > detTried ? ` — 남은 ${detQueue.length - detTried}개는 다음 차례` : '') });
+  }
+  // 자가 진단 저장 — 탭으로 열었는데 혼용률을 못 얻은 상품이 있으면 브랜드당 한 번(KV 쓰기 하루 1,000회 — 상품마다 쓰지 않는다).
+  // 원격에서 scripts/diag-report.mjs 로 읽는다. 실패해도 수집은 그대로 간다.
+  if (diags.length) {
+    try {
+      await fetch(cfg.worker + '/?store=diag&site=' + encodeURIComponent(g.site) + tok, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ v: chrome.runtime.getManifest().version, at: Date.now(), brand: g.brand, site: g.site,
+          tabQueued: tabQueue.length, tabTried, tabOk, tabBlocked, kinds, samples: diags }),
+      });
+    } catch (e) {}
   }
   if (tabTried) {
     pushLog({ url: g.site, ok: tabOk > 0, count: tabOk,
