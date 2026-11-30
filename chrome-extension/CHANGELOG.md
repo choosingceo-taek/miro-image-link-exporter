@@ -2,6 +2,22 @@
 
 버전은 `chrome://extensions`(엣지는 `edge://extensions`) 카드에 표시됩니다. 여기 적힌 것보다 낮으면 최신이 아닙니다.
 
+## 1.7.31 (2026-11-30)
+- **탭으로 연 상품 페이지에서 혼용률을 소재 칸에서 직접 읽습니다.** 회사 PC 크롬으로 10개 브랜드 상품 페이지를 열어 본 실측(11/30)을 반영했습니다.
+  - 소재 칸(Materials · Fabric · Composition · Care & Fabric · Fit, fabric & care · Details & Composition · Product Details …)의 글을
+    화면 구조에서 바로 떼어 읽습니다. 접혀 있거나 숨은 칸 글도 읽고, 추천 상품·메뉴·머리/꼬리·리뷰 칸 안의 글은 뺍니다.
+    예전엔 페이지 전체에서 첫 퍼센트+섬유를 찾아 추천 상품 제목(Joules "…100% Cotton T-Shirt"), 마케팅 문구(Patagonia
+    "Made with 50-100% recycled polyester")가 먼저 걸리거나 두 줄로 섞여 비었습니다.
+  - 같은 이름의 칸 버튼이 둘인 사이트(Lululemon "Materials & Care" — 데스크톱·모바일용)에서 둘 다 눌러 칸이 도로 닫히던 것을 고쳤습니다.
+    이름마다 한 번만 누르고, 두 번째 펼치기에서는 분명히 닫힌 칸만 누릅니다.
+  - "Fabric • 100% cotton (organic)"처럼 소재 제목과 값 사이에 글머리 기호·대시가 끼어도 제목으로 봅니다(The White Company · 서버도 같이).
+  - 탭에서 가져오는 페이지 길이 상한을 150만 자 → 300만 자로 올렸습니다(Patagonia 216만 자 · Lululemon 144만 자).
+- **혼용률 규칙을 서버(worker)와 글자 그대로 맞췄습니다.** 확장 복사본은 11/26 규칙이 빠진 옛 판이라
+  "57% Pima Cotton 38% Modal" 을 "Cotton 95% / Modal 5%", "95% Supima Cotton 5% Spandex" 를 "Cotton 100%",
+  "48% TENCEL™ Modal" 을 Lyocell 로 읽었습니다. 이제 서버와 같은 값이 나오고, 두 판이 어긋나면 테스트가 실패합니다.
+- 1.7.31 전에 찍힌 혼용률 빈 표시는 한 번 다시 읽습니다(탭으로).
+- 그대로인 것: Garnet Hill 은 소재를 "Organic pima cotton/TENCEL™ Modal/spandex" 처럼 비율 없이만 적어 혼용률을 만들 수 없습니다(지어내지 않음).
+
 ## 1.7.30 (2026-11-30)
 - **혼용률·디자인 디테일을 실제 화면에서 더 많이 읽습니다.**
   - 페이지는 받았는데 소재 글이 없는 상품도 탭(실제 화면)으로 다시 엽니다. 예전엔 차단된 상품만 탭으로 열어,

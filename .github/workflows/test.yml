@@ -151,6 +151,8 @@ jobs:
           npm i --no-save playwright@1.49.1 exceljs@4.4.0 impit@0.14.9
           npx playwright install --with-deps chromium
           command -v xvfb-run >/dev/null || sudo apt-get install -y xvfb
+      - name: Extension tab reader — composition panel per brand (10 measured page shapes)
+        run: node scripts/test-tab-hint.mjs
       - name: Smoke — collector card images
         run: node scripts/smoke-collector-cards.mjs
       - name: Smoke — headless collector (deadline · fallback · store)
