@@ -10,7 +10,7 @@
 //
 //   /r/...  Render (blocked-brands.json · category-links.json · brands.json)
 //   /w/?..  Worker (catalogs · store=catalog · catalog · comps · store=overlay · details · store=details)
-//   /a/...  SmokeBrand — 경우별 상품 10개
+//   /a/...  SmokeBrand — 경우별 상품 11개
 //   /b/...  GiveupBrand — fetch 는 봇 확인, 탭은 오류 화면(WHBM 문구 · 일반 오류)인 상품 7개 (TAB_GIVEUP 확인용)
 import { createServer } from "node:http";
 
@@ -104,6 +104,16 @@ const A = {
     fetch: { status: 200, body: real("Boxy Cotton Shirt",
       `<div class="detail">Composition: 100% Cotton</div><div id="det"></div>
        <script>document.getElementById("det").innerHTML = "<h2>Det" + "ails</h2><ul><li>Boxy fit with dropped shoulders</li><li>Two chest pockets</li></ul>";</script>`) },
+  },
+  // ⑪ H&M 형: fetch 는 막히고(403), 탭 페이지는 스크립트 데이터만 2MB — 소재는 맨 아래 접힌 칸(hidden)에 있다.
+  //    예전엔 탭이 앞 150만 자만 보내 소재가 잘렸다(2026-11-30, H&M 744개 중 0개).
+  "big-page": {
+    name: "Loose Fit Sweatshirt",
+    fetch: { status: 403, body: "Forbidden" },
+    doc: { status: 200, body: real("Loose Fit Sweatshirt",
+      `<script>window.__DATA__ = "${"x".repeat(2000000)}";</script>
+       <button aria-expanded="false"><span>Material &amp; care</span></button>
+       <div hidden><h3>Composition</h3><ul><li class="a61a52"><span class="fc010ef">Cotton 60%, Polyester 40%</span></li></ul></div>`) },
   },
   // ⑤ fetch 로 읽혔는데 소재가 정말 없다 — 탭으로도 확인한 뒤 시도 시각(t)만 찍힌다.
   "no-comp": {

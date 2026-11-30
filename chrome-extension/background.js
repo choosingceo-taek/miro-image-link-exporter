@@ -694,7 +694,7 @@ const TAB_LOW_COVERAGE = 0.2;
 const TAB_LOW_BRAND_MS = 15 * 60 * 1000;
 const TAB_LOW_MIN_LEFT_MS = 90 * 60 * 1000;
 const TAB_GIVEUP = 6;
-const EMPTY_MARK_TRUSTED_SINCE = Date.UTC(2026, 10, 30, 6, 0);   // 1.7.30 배포 뒤(11/30 15:00 KST) — 이전의 혼용률 빈 표시는 다시 읽는다   // 처음 이만큼이 탭으로도 전부 막히면 이 브랜드는 오늘 탭 읽기를 접는다
+const EMPTY_MARK_TRUSTED_SINCE = Date.UTC(2026, 10, 30, 9, 0);   // 1.7.31 배포 뒤(11/30 18:00 KST) — 이전의 혼용률 빈 표시(잘린 큰 페이지 포함)는 다시 읽는다
 const CHALLENGE_RX = /access denied|pardon our interruption|are you a human|attention required|verify you are human|unusual traffic|press (and|&) hold|just a moment|enable javascript and cookies|request unsuccessful|incapsula incident|unable to process your request|internal server error/i;
 // fetch 로 받은 HTML 이 상품 페이지를 실제로 읽은 것인가(scripts/enrich-comp.mjs 의 realPage 와 같은 규칙).
 function realPage(html) {
@@ -786,10 +786,19 @@ async function readRenderedPage() {
       if (el.shadowRoot && shadow.length < 300000) shadow += el.shadowRoot.innerHTML;
     }
   } catch (e) {}
+  // 큰 페이지(H&M 등 — 페이지 속 스크립트 데이터만 수 MB)는 앞 150만 자만 보내면 아래쪽 소재 칸이 잘린다.
+  // 길면 스크립트 본문을 먼저 비운다(JSON-LD 와 상품 데이터 JSON 은 남김 — 컬러·가격·소재 JSON 을 읽는다).
+  let html = document.documentElement.outerHTML;
+  if (html.length > 1400000) {
+    html = html.replace(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi, (m, attrs, body) =>
+      /ld\+json/i.test(attrs) || (body.length < 200000 && /"(?:composition|materials?|percentage)"/i.test(body)) ? m : '<script' + attrs + '></script>');
+    html = html.replace(/<style\b[\s\S]*?<\/style>/gi, '').replace(/<svg\b[\s\S]*?<\/svg>/gi, '<svg></svg>');
+  }
   return {
     title: document.title,
     head: text().slice(0, 600),
-    html: (document.documentElement.outerHTML + (shadow ? '<div data-rack-shadow>' + shadow + '</div>' : '')).slice(0, 1500000),
+    full: document.documentElement.outerHTML.length,
+    html: (html + (shadow ? '<div data-rack-shadow>' + shadow + '</div>' : '')).slice(0, 1500000),
   };
 }
 

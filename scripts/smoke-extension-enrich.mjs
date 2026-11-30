@@ -127,8 +127,8 @@ if (finalState) {
   // ── 카탈로그가 저장됐는가 ──
   const catA = rec.catalogs[SITE_A] || [];
   const catB = rec.catalogs[SITE_B] || [];
-  if (catA.length !== 10) fail(`SmokeBrand 카탈로그 ${catA.length}개 (기대 10) — ${Object.keys(rec.catalogs).join(", ")}`);
-  else ok("SmokeBrand 카탈로그 10개 저장");
+  if (catA.length !== 11) fail(`SmokeBrand 카탈로그 ${catA.length}개 (기대 11) — ${Object.keys(rec.catalogs).join(", ")}`);
+  else ok("SmokeBrand 카탈로그 11개 저장");
   if (catB.length !== 7) fail(`GiveupBrand 카탈로그 ${catB.length}개 (기대 7)`);
   else ok("GiveupBrand 카탈로그 7개 저장");
   const post = rec.catalogPosts.find((c) => c.body.site === SITE_A);
@@ -143,18 +143,18 @@ if (finalState) {
   const pa = (slug) => `/a/item/${slug}`;
 
   // 모든 상품이 먼저 fetch 로 한 번씩 읽혀야 한다.
-  for (const slug of ["fetch-ok", "challenge-late", "js-shell", "fetch-403", "both-blocked", "no-comp", "js-material", "scroll-mat", "shadow-mat", "js-detail"]) {
+  for (const slug of ["fetch-ok", "challenge-late", "js-shell", "fetch-403", "both-blocked", "no-comp", "js-material", "scroll-mat", "shadow-mat", "js-detail", "big-page"]) {
     if (reqs(pa(slug), "empty") !== 1) fail(`${slug}: fetch 요청 ${reqs(pa(slug), "empty")}회 (기대 1)`);
   }
   // 탭은 fetch 로 혼용률을 못 얻은 상품에만(막힘 · 소재 글 없음), 한 번씩.
-  const tabbedA = ["challenge-late", "js-shell", "fetch-403", "both-blocked", "no-comp", "js-material", "scroll-mat", "shadow-mat", "js-detail"];
+  const tabbedA = ["challenge-late", "js-shell", "fetch-403", "both-blocked", "no-comp", "js-material", "scroll-mat", "shadow-mat", "js-detail", "big-page"];
   for (const slug of tabbedA) {
     if (reqs(pa(slug), "document") !== 1) fail(`${slug}: 탭 열림 ${reqs(pa(slug), "document")}회 (기대 1)`);
   }
   for (const slug of ["fetch-ok"]) {
     if (reqs(pa(slug), "document")) fail(`${slug}: fetch 로 읽혔는데 탭을 열었다`);
   }
-  if (!bad) ok("탭은 혼용률이나 디자인 디테일을 못 얻은 SmokeBrand 상품 9개에만 열렸다(fetch 로 다 얻은 상품은 안 염)");
+  if (!bad) ok("탭은 혼용률이나 디자인 디테일을 못 얻은 SmokeBrand 상품 10개에만 열렸다(fetch 로 다 얻은 상품은 안 염)");
 
   // ── 오버레이에 무엇이 저장됐는가 ──
   const ovA = rec.overlayPosts.filter((o) => o.site === SITE_A);
@@ -180,6 +180,7 @@ if (finalState) {
   else ok(`⑦ 받은 페이지엔 소재 글 없음 → 탭: "${jm.comp}"`);
   expect("scroll-mat", "Linen 100%", undefined, "⑧ 스크롤해야 그려지는 소재 → 탭");
   expect("shadow-mat", "Wool 80% / Silk 20%", undefined, "⑨ 웹 컴포넌트(shadow DOM) 안 소재 → 탭");
+  expect("big-page", "Cotton 60% / Polyester 40%", undefined, "⑪ H&M 형 2MB 페이지 · 맨 아래 접힌 소재 → 탭");
   {
     const dets = Object.assign({}, ...rec.detailPosts.map((o) => o.body));
     const url = Object.keys(dets).find((u) => u.endsWith("/a/item/js-detail"));
@@ -192,7 +193,7 @@ if (finalState) {
   if (!nc || !nc.t || nc.comp) fail(`⑤ 소재 없는 페이지: ${JSON.stringify(nc)} (기대: t 만 있고 comp 없음)`);
   else ok("⑤ 소재 없는 페이지: 탭으로도 확인한 뒤 t 만 찍힘");
   const keys = Object.keys(saved);
-  if (keys.length !== 9) fail(`SmokeBrand 오버레이 항목 ${keys.length}개 (기대 9): ${keys.join(", ")}`);
+  if (keys.length !== 10) fail(`SmokeBrand 오버레이 항목 ${keys.length}개 (기대 10): ${keys.join(", ")}`);
   for (const [u, v] of Object.entries(saved)) {
     for (const k of Object.keys(v)) if (String(v[k]).includes("[object")) fail(`객체가 문자열로 새어 들어감: ${u} ${k}`);
   }
@@ -210,8 +211,8 @@ if (finalState) {
   if (!finalState.log.some((l) => /GiveupBrand · 탭으로 혼용률 0\/6개 \(막힘 6\) — 남은 1개는 다음 차례/.test(l.msg || ""))) {
     fail("GiveupBrand 탭 포기 로그가 없다");
   }
-  if (!finalState.log.some((l) => /SmokeBrand · 탭으로 혼용률 6\/8개 \(막힘 1\)/.test(l.msg || ""))) {
-    fail("SmokeBrand 탭 결과 로그가 기대(6/8, 막힘 1)와 다르다");
+  if (!finalState.log.some((l) => /SmokeBrand · 탭으로 혼용률 7\/9개 \(막힘 1\)/.test(l.msg || ""))) {
+    fail("SmokeBrand 탭 결과 로그가 기대(7/9, 막힘 1)와 다르다");
   }
 
   // 상품 상세(1.7.24): 막힌 상품(봇 확인 화면)의 상세는 저장하지 않는다. 오버레이에는 상세 칸이 섞이지 않는다.
