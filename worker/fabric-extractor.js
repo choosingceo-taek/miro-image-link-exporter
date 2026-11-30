@@ -1462,7 +1462,8 @@ function validColor(s) {
 // 연다. 첫 자리가 메뉴·배너의 조각("100% WOOL | CASHMERE")이고 진짜 소재가 4000자 밖에 있으면
 // 조각 하나만 창에 들어와 그대로 틀린 값이 된다(2026-11-24 Zara 에서 본 모양).
 function compWindow(s) {
-  const COMP_HEAD_RX = /(?:composition|materials?|fabric(?:ation)?|content|outer shell|lining|소재|혼용률?)\s*[:：&a-z ]{0,20}$/i;
+  // 제목과 값 사이에 글머리 기호·대시가 끼는 표기도 제목으로 본다 — The White Company "Fabric • 100% cotton (organic)"(2026-11-30).
+  const COMP_HEAD_RX = /(?:composition|materials?|fabric(?:ation)?|content|outer shell|lining|소재|혼용률?)\s*[:：&a-z \u2022\u00b7|\u2013\u2014-]{0,20}$/i;
   const bare = bareRunAt(s);   // 배지·메뉴 목록에서는 창을 열지 않는다(Splendid)
   let first = null, headed = null;
   for (const m of compMatchAll(s)) {

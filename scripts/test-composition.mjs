@@ -133,11 +133,25 @@ const CASES = [
 // 규칙이 어긋나면 확장 담당 브랜드만 다른 혼용률이 나오므로 여기서 함께 검사한다.
 const extSrc = readFileSync(join(ROOT, "chrome-extension/background.js"), "utf8");
 const em = (() => {
-  const i = extSrc.indexOf("const FIBRES = {");
+  const i = extSrc.indexOf("const WCOMP = (() => {");
   const j = extSrc.indexOf("// 브랜드 저장 후", i);
   if (i < 0 || j < 0) { console.error("❌ background.js 의 혼용률 블록을 찾지 못함"); process.exit(1); }
   return extSrc.slice(i, j);
 })();
+// 확장의 혼용률 블록은 worker 의 'const FIBRES' ~ LABELLED_COMP_RX 를 글자 그대로 옮긴 것이어야 한다(1.7.31 부터).
+// 손으로 옮기면 어긋난다 — 1.7.30 까지 확장은 11/26 규칙이 빠진 옛 복사본이라 Lululemon 형 표기를 틀리게 읽었다.
+{
+  const a = extSrc.indexOf("// ── worker 혼용률 블록 시작\n");
+  const b = extSrc.indexOf("// ── worker 혼용률 블록 끝", a);
+  const wa = src.indexOf("const FIBRES = {");
+  const wb = src.indexOf("// ── 컬러웨이: 상품 페이지의", wa);
+  const extBlock = a < 0 || b < 0 ? null : extSrc.slice(a + "// ── worker 혼용률 블록 시작\n".length, b).trimEnd();
+  const wBlock = src.slice(wa, wb).trimEnd();
+  if (extBlock !== wBlock) {
+    console.error("❌ background.js 의 혼용률 블록이 worker/fabric-extractor.js 와 글자 그대로 같지 않다 — worker 의 'const FIBRES' ~ '// ── 컬러웨이' 앞까지를 다시 옮길 것");
+    process.exit(1);
+  }
+}
 const extComp = new Function(em + "\n return compFromText;")();
 
 // ── compFromHtml: 페이지 HTML 전체에서 뽑기 ──────────────────────────
