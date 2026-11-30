@@ -2004,7 +2004,10 @@ function compFromPartsJson(html, url) {
       const items = [...pm[2].matchAll(/"material"\s*:\s*"([A-Za-z][A-Za-z ]{1,30})"\s*,\s*"percentage"\s*:\s*"?(\d{1,3}(?:[.,]\d+)?)\s*%?"?/g)]
         .map((c) => ({ material: titleCase(c[1].trim()), percent: Math.round(Number(c[2].replace(',', '.'))) }));
       const sum = items.reduce((n, c) => n + c.percent, 0);
-      if (items.length && sum >= 95 && sum <= 105) lines.push(items);
+      // 같은 구성이 순서만 바꿔 두 부위로 들어 있으면 한 줄이다 — 2026-11-30 Oysho 119개 중 25개가
+      // 'Cotton 95% / Elastane 5%\nElastane 5% / Cotton 95%' 로 저장됐다(부위 두 개에 같은 원단).
+      const lineKey = (l) => l.map((c) => c.material + ' ' + c.percent).sort().join('|');
+      if (items.length && sum >= 95 && sum <= 105 && !lines.some((l) => lineKey(l) === lineKey(items))) lines.push(items);
       if (lines.length >= 2) break;
     }
     if (lines.length) groups.push({ at: m.index, text: lines.map((l) => l.map((c) => c.material + ' ' + c.percent + '%').join(' / ')).join('\n'), lines });
