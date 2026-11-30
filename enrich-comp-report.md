@@ -12,7 +12,7 @@
 
 패널은 뽑는 상품들만 보고 열을 연다 — 이 브랜드들은 오늘 뽑으면 컬러웨이·혼용률이 붙는다.
 
-ALC · Aerie · American Eagle · Apiece Apart · Banana Republic · Bash · Beyond yoga · Boldest · Citizens of Humanity · Cotton on · Damson Madder · Dickies · Evereve · Faherty · Frank & Eileen · Gap · Gestuz · Gymshark · Hobbs · J crew · J.jill · James Perse · Jigsaw · LNA · La Ligne · Lucky Brand · Marine Layer · Me+Em · Monsoon · Nation LTD · Nike · Ninety Percent · Old Navy · On · Phase eight · Poetry · Rag & bone · Sanctuary · Seasalt cornwall · Shopbop · Sweaty betty · The Great · Theory · Tuckernuck · Ulla Johnson · Varley · Veronica Beard · Vince · Vuori · Whistles · Wrap · Xirena · vineyardvines
+Lucky Brand · Me+Em · On · Seasalt cornwall · Veronica Beard
 
 전체 평균은 아직입니다 — 혼용률 80% · 컬러웨이 73%.
 기준 95% 까지 10184개, 목표 99% 까지 12003개 더 채워야 합니다.
@@ -30,7 +30,7 @@ ALC · Aerie · American Eagle · Apiece Apart · Banana Republic · Bash · Bey
 백필은 브랜드당 800개·한 회차 40000개 상한이다. 목표 항목이 다 찬 상품과
 5일 안에 시도해 본 상품은 건너뛴다 — 사이트가 안 적는 값을 영원히 다시 읽지 않기 위해서다.
 
-## 브랜드별 채움률 (134) — 낮은 순
+## 브랜드별 채움률 (9) — 낮은 순
 
 | 브랜드 | 엑셀 | 혼용률 | 컬러웨이 | 이번 실행 | 경로 |
 |---|:-:|---:|---:|---:|---|
