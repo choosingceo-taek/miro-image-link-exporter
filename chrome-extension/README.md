@@ -25,6 +25,17 @@
 > 엣지의 **절전 탭**(설정 → 시스템 및 성능)이 수집 탭을 재우면 수집이 비거나 느려질 수 있으니 끄거나 예외에 넣으세요.
 > 크롬과 엣지 **둘 다 설치하지 마세요** — 새벽 예약이 양쪽에서 돌아 같은 브랜드를 두 번 수집합니다.
 
+## 업데이트 (원클릭)
+- **확장 폴더에 `updater` 폴더가 없으면(예전 판으로 설치)** PowerShell 에 아래 한 줄을 붙여 넣으세요. 크롬·엣지 설정에서 RACK 확장 폴더를 찾아
+  업데이트 도구를 깔고, 바로 최신 버전을 받고, 바탕화면 바로가기를 만듭니다. 끝나면 `chrome://extensions` 에서 RACK 카드의 새로고침 ⟳ 한 번.
+  ```
+  irm https://raw.githubusercontent.com/choosingceo-taek/miro-image-link-exporter/main/chrome-extension/updater/bootstrap.ps1 | iex
+  ```
+- **바탕화면의 `RACK update` 바로가기를 두 번 누르면 끝**입니다. 처음 한 번은 이 폴더의 `updater\update-now.bat` 을 두 번 누르세요 — 그때 바로가기가 만들어집니다.
+- GitHub main 의 최신 파일을 이 폴더에 받아 두고, 확장이 **1분 안에** 스스로 새 버전으로 바뀝니다(팝업을 열면 그 자리에서). 수집 중이면 끝난 뒤 바뀝니다.
+- 창에 `[FAILED]` 가 뜨면 그 화면을 캡처해 보내 주세요(이 네트워크가 GitHub 를 막는 경우 등). 기록은 `updater\update-log.txt`.
+- 1시간마다 저절로 받게 하려면 `updater\install-auto-update.bat` 을 한 번 두 번 누릅니다(끄기: `uninstall-auto-update.bat`).
+
 ## 사용
 1. 아이콘 클릭 → 팝업 열기
 2. **브랜드/카테고리 URL**을 한 줄에 하나씩 붙여넣기 (각 사이트의 **상품 목록 페이지** 주소)
