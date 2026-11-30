@@ -439,6 +439,9 @@ for (const c of targets) {
   // 다른 엔진이 적은 none 은 한 번 더 열어 보고, 이 엔진도 소재를 못 찾으면 nv 에 이 엔진을 더한다 —
   // 그 뒤로는 건너뛴다. 엔진마다 상품당 한 번뿐이라 비용이 묶인다.
   const NONE_DAYS = Math.max(1, Number(process.env.NONE_DAYS) || 21);
+  // 2026-11-30 전의 읽기는 스크롤·늦게 그려지는 칸을 기다리지 않아, 소재가 있는데도 미표기로 적은 것이 많다
+  // (실측: Oysho 30개 중 예전 코드 미표기 13 · 껍데기 16 → 새 코드 30개 모두 채움). 그때 적힌 미표기는 믿지 않고 다시 본다.
+  const NONE_TRUSTED_SINCE = process.env.NONE_TRUSTED_SINCE != null ? Number(process.env.NONE_TRUSTED_SINCE) : Date.UTC(2026, 10, 30, 6, 0);
   const now = Date.now();
   let skippedNone = 0, recheckNone = 0;
   const todo = (cat.items || [])
@@ -446,7 +449,7 @@ for (const c of targets) {
       if (!p || !p.productUrl) return false;
       const o = overlay[p.productUrl] || {};
       if (validComp(String(o.comp || "").trim())) return false;
-      if (o.none && o.t && now - o.t < NONE_DAYS * 86400000) {
+      if (o.none && o.t && o.t >= NONE_TRUSTED_SINCE && now - o.t < NONE_DAYS * 86400000) {
         if (noneSeenBy(o, c.engine)) { skippedNone++; return false; }
         recheckNone++;
       }
@@ -478,28 +481,50 @@ for (const c of targets) {
           const status = resp ? resp.status() : 0;
           if (status === 429) { stat.r429++; stopBrand = p.productUrl; console.log(`    !! ${c.brand} 429 — 이 브랜드는 이 실행에서 멈춤`); }
           if (status >= 400) { stat.blocked++; continue; }
-          // 소재 정보가 접힌 탭 안에 있는 사이트가 많다. 펼쳐 두고 읽는다.
-          await page.evaluate(() => {
-            for (const d of document.querySelectorAll("details")) d.open = true;
+          // 실제 화면에서 소재·상세가 그려지도록 돕는다(확장 1.7.30 의 readRenderedPage 와 같은 순서).
+          //   ① 상품 이름이 화면에 그려질 때까지 최대 6초 — 뼈대만 뜬 순간에 읽어 '껍데기'로 세던 것(마시모두띠 74개)
+          //   ② 아래로 천천히 내렸다 올린다 — 스크롤해야 그려지는 상세 칸
+          //   ③ 닫힌 소재·상세 칸만 펼친다(이미 열린 칸은 누르면 닫힌다) · 3초 뒤 한 번 더
+          //   ④ 퍼센트+섬유 글이 보일 때까지 최대 약 8초 · 웹 컴포넌트(shadow DOM) 안 글도 HTML 에 붙인다
+          const nameWords = String(p.name || "").toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length >= 3).slice(0, 4);
+          if (nameWords.length) {
+            await page.waitForFunction((ws) => {
+              const t = ((document.body && document.body.innerText) || "").toLowerCase();
+              return ws.filter((w) => t.includes(w)).length >= Math.ceil(ws.length * 0.6);
+            }, nameWords, { timeout: 6000 }).catch(() => {});
+          }
+          const shadowHtml = await page.evaluate(async () => {
+            const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+            const text = () => (document.body && document.body.innerText) || "";
             const rx = /composition|material|fabric|소재|혼용|content/i;
-            // 상품 상세 칸(Details·Description·Features·Fit …)도 펼친다 — 클릭해야 글이 그려지는 사이트가 있다.
-            const dx = /^(?:product\s+)?(?:details?|description|features?|fit|size\s*(?:&|and)\s*fit|fit\s*(?:&|and)\s*sizing|care|specifications|overview|highlights)\b/i;
-            for (const b of document.querySelectorAll('button,[role="button"],summary,[aria-expanded="false"]')) {
-              const t = (b.textContent || "").trim();
-              if (rx.test(t) || rx.test(b.getAttribute("aria-label") || "") || (t.length < 60 && dx.test(t) && !b.closest("nav,header,footer"))) {
-                try { b.click(); } catch (e) {}
+            const dx = /^(?:product\s+)?(?:details?|description|features?|fit|size\s*(?:&|and)\s*fit|fit\s*(?:&|and)\s*sizing|care|specifications|overview|highlights|product info)\b/i;
+            const expand = () => {
+              for (const d of document.querySelectorAll("details")) d.open = true;
+              for (const b of document.querySelectorAll('button,[role="button"],[aria-expanded="false"]')) {
+                if (b.getAttribute("aria-expanded") === "true" || b.tagName === "SUMMARY") continue;
+                const t = (b.textContent || "").trim();
+                if (rx.test(t) || rx.test(b.getAttribute("aria-label") || "") || (t.length < 60 && dx.test(t) && !b.closest("nav,header,footer"))) {
+                  try { b.click(); } catch (e) {}
+                }
               }
+            };
+            const fibre = /(\d{1,3}\s?%\s*(?:[A-Za-z]+\s)?(cotton|polyester|viscose|wool|linen|silk|nylon|polyamide|elastane|spandex|lyocell|modal|cashmere|acrylic|rayon|leather|hemp|alpaca|mohair))|((cotton|polyester|viscose|wool|linen|silk|nylon|polyamide|elastane|spandex|lyocell|modal|cashmere|acrylic|rayon|hemp)\s*\d{1,3}\s?%)/i;
+            try {
+              const H = Math.max(document.body ? document.body.scrollHeight : 0, 2000);
+              for (let y = 0; y <= H; y += Math.max(600, Math.round(H / 8))) { window.scrollTo(0, y); await wait(150); }
+              window.scrollTo(0, 0);
+            } catch (e) {}
+            expand();
+            for (let k = 0; k < 16; k++) {
+              if (fibre.test(text())) break;
+              if (k === 6) expand();
+              await wait(500);
             }
-          }).catch(() => {});
-          // 소재를 화면에 늦게 그리는 사이트가 있다(Zara·H&M 처럼 페이지가 뜬 뒤 스크립트로
-          // 상세를 불러오는 곳). 예전엔 600ms 만 기다리고 없으면 '미표기'로 적었다 —
-          // 그래서 소재를 분명히 적는 대형 브랜드가 미표기로 분류돼 있었다.
-          // 퍼센트+섬유 이름이 보일 때까지 최대 6초 기다린다(보이면 바로 넘어간다).
-          await page.waitForFunction(() => {
-            const t = (document.body && document.body.innerText) || "";
-            return /\d{1,3}\s?%\s*(?:[A-Za-z]+\s)?(cotton|polyester|viscose|wool|linen|silk|nylon|polyamide|elastane|spandex|lyocell|modal|cashmere|acrylic|rayon|leather)/i.test(t);
-          }, null, { timeout: 6000 }).catch(() => {});
-          const html = await page.content();
+            let sh = "";
+            try { for (const el of document.querySelectorAll("*")) if (el.shadowRoot && sh.length < 300000) sh += el.shadowRoot.innerHTML; } catch (e) {}
+            return sh;
+          }).catch(() => "");
+          const html = (await page.content()) + (shadowHtml ? '<div data-rack-shadow>' + shadowHtml + '</div>' : '');
           const head = (await page.title().catch(() => "")) + " " +
             (await page.locator("body").innerText().catch(() => "")).slice(0, 600);
           if (CHALLENGE_RX.test(head)) { stat.blocked++; continue; }

@@ -694,7 +694,7 @@ const TAB_LOW_COVERAGE = 0.2;
 const TAB_LOW_BRAND_MS = 15 * 60 * 1000;
 const TAB_LOW_MIN_LEFT_MS = 90 * 60 * 1000;
 const TAB_GIVEUP = 6;
-const EMPTY_MARK_TRUSTED_SINCE = Date.UTC(2026, 10, 29, 14, 0);   // 1.7.27 배포 시각 — 이전의 빈 시도 표시는 다시 읽는다   // 처음 이만큼이 탭으로도 전부 막히면 이 브랜드는 오늘 탭 읽기를 접는다
+const EMPTY_MARK_TRUSTED_SINCE = Date.UTC(2026, 10, 30, 6, 0);   // 1.7.30 배포 뒤(11/30 15:00 KST) — 이전의 혼용률 빈 표시는 다시 읽는다   // 처음 이만큼이 탭으로도 전부 막히면 이 브랜드는 오늘 탭 읽기를 접는다
 const CHALLENGE_RX = /access denied|pardon our interruption|are you a human|attention required|verify you are human|unusual traffic|press (and|&) hold|just a moment|enable javascript and cookies|request unsuccessful|incapsula incident|unable to process your request|internal server error/i;
 // fetch 로 받은 HTML 이 상품 페이지를 실제로 읽은 것인가(scripts/enrich-comp.mjs 의 realPage 와 같은 규칙).
 function realPage(html) {
@@ -749,26 +749,47 @@ function productRead(html, name) {
 // ── 이 상품 페이지를 정말 읽었나(none 판정) 끝
 // 소재·상세를 읽기 전에 '이 상품의 본문이 그려진 페이지인가'를 본다(scripts/enrich-comp.mjs 와 글자 그대로 같은 구간).
 
-// 탭 안에서 실행된다(자립 함수여야 한다). 접힌 소재 탭을 펼치고, 퍼센트+섬유가
-// 보일 때까지 최대 6초 기다린 뒤 HTML 을 돌려준다.
+// 탭 안에서 실행된다(자립 함수여야 한다). 실제 화면에서 소재·상세가 그려지도록 돕고 HTML 을 돌려준다.
+//   ① 아래로 천천히 내렸다 올린다 — 스크롤해야 그려지는 상세 칸(Lululemon·Anthropologie 형)
+//   ② 닫힌 소재·상세 칸만 펼친다 — 이미 열린 칸을 다시 눌러 닫지 않게 aria-expanded="true" 는 건너뜀
+//   ③ 퍼센트+섬유 글이 보일 때까지 기다리고, 늦게 그려지면 한 번 더 펼친다(최대 약 8초)
+//   ④ 웹 컴포넌트 안(shadow DOM)에 그려진 글도 HTML 뒤에 붙여 돌려준다
 async function readRenderedPage() {
-  // 상품 상세 칸(Description·Features·Fit·Care …)도 함께 펼친다 — 클릭해야 글이 그려지는 사이트가 있다.
-  const rx = /composition|material|fabric|소재|혼용|content|details|description|features|fit\b|care|specifications|overview|highlights/i;
-  for (const d of document.querySelectorAll('details')) d.open = true;
-  for (const b of document.querySelectorAll('button,[role="button"],summary,[aria-expanded="false"]')) {
-    if (b.closest('nav,header,footer')) continue;
-    const t = (b.textContent || '') + ' ' + (b.getAttribute('aria-label') || '');
-    if (t.length < 80 && rx.test(t)) { try { b.click(); } catch (e) {} }
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const text = () => (document.body && document.body.innerText) || '';
+  const rx = /composition|material|fabric|소재|혼용|content|details|description|features|fit\b|care|specifications|overview|highlights|product info/i;
+  const expand = () => {
+    for (const d of document.querySelectorAll('details')) d.open = true;
+    for (const b of document.querySelectorAll('button,[role="button"],[aria-expanded="false"]')) {
+      if (b.closest('nav,header,footer')) continue;
+      if (b.getAttribute('aria-expanded') === 'true') continue;   // 이미 열림 — 누르면 닫힌다
+      if (b.tagName === 'SUMMARY') continue;                     // details 는 위에서 열었다
+      const t = (b.textContent || '') + ' ' + (b.getAttribute('aria-label') || '');
+      if (t.length < 80 && rx.test(t)) { try { b.click(); } catch (e) {} }
+    }
+  };
+  const fibre = /(\d{1,3}\s?%\s*(?:[A-Za-z]+\s)?(cotton|polyester|viscose|wool|linen|silk|nylon|polyamide|elastane|spandex|lyocell|modal|cashmere|acrylic|rayon|leather|hemp|alpaca|mohair))|((cotton|polyester|viscose|wool|linen|silk|nylon|polyamide|elastane|spandex|lyocell|modal|cashmere|acrylic|rayon|hemp)\s*\d{1,3}\s?%)/i;
+  try {
+    const H = Math.max(document.body ? document.body.scrollHeight : 0, 2000);
+    for (let y = 0; y <= H; y += Math.max(600, Math.round(H / 8))) { window.scrollTo(0, y); await wait(150); }
+    window.scrollTo(0, 0);
+  } catch (e) {}
+  expand();
+  for (let i = 0; i < 16; i++) {
+    if (fibre.test(text())) break;
+    if (i === 6) expand();   // 3초 뒤에도 없으면 늦게 그려진 칸을 한 번 더 펼친다
+    await wait(500);
   }
-  const fibre = /\d{1,3}\s?%\s*(?:[A-Za-z]+\s)?(cotton|polyester|viscose|wool|linen|silk|nylon|polyamide|elastane|spandex|lyocell|modal|cashmere|acrylic|rayon|leather)/i;
-  for (let i = 0; i < 12; i++) {
-    if (fibre.test((document.body && document.body.innerText) || '')) break;
-    await new Promise((r) => setTimeout(r, 500));
-  }
+  let shadow = '';
+  try {
+    for (const el of document.querySelectorAll('*')) {
+      if (el.shadowRoot && shadow.length < 300000) shadow += el.shadowRoot.innerHTML;
+    }
+  } catch (e) {}
   return {
     title: document.title,
-    head: ((document.body && document.body.innerText) || '').slice(0, 600),
-    html: document.documentElement.outerHTML.slice(0, 1500000),
+    head: text().slice(0, 600),
+    html: (document.documentElement.outerHTML + (shadow ? '<div data-rack-shadow>' + shadow + '</div>' : '')).slice(0, 1500000),
   };
 }
 
@@ -1531,8 +1552,9 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
     if (val(o, 'comp') && val(o, 'color')) return true;
     // 쓰레기 값이 박힌 상품은 시도 시각과 무관하게 다시 읽는다.
     if (['comp', 'color'].some((k) => o[k] && !val(o, k))) return false;
-    // 1.7.27 전에는 탭 오류 화면도 '소재 없음'으로 시각을 찍었다. 그때 찍힌 빈 표시(혼용률·컬러 둘 다 없음)는 한 번 다시 읽는다.
-    if (!val(o, 'comp') && !val(o, 'color') && o.t && o.t < EMPTY_MARK_TRUSTED_SINCE) return false;
+    // 1.7.30 전에는 소재 글이 스크립트로 그려지는 페이지·탭 오류 화면도 '소재 없음'으로 시각을 찍었다.
+    // 그때 찍힌 혼용률 빈 표시는 한 번 다시 읽는다(이번엔 탭으로).
+    if (!val(o, 'comp') && o.t && o.t < EMPTY_MARK_TRUSTED_SINCE) return false;
     // 값이 없어도 최근에 시도했으면 넘긴다 — 안 그러면 컬러를 안 적는 사이트의
     // 상품을 매번 다시 읽느라 정작 손 안 댄 상품까지 차례가 안 온다.
     return o.t && now - o.t < RETRY_MS;
@@ -1550,7 +1572,8 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
   const todo = todo0.concat(backfill);
   if (!todo.length) return 0;
   const comps = {};
-  const tabQueue = [];   // fetch 로는 막혀서 탭으로 다시 읽을 상품
+  const tabQueue = [];   // fetch 로 혼용률을 못 얻어 탭으로 다시 읽을 상품(막힘 · 소재 글 없음)
+  const detQueue = [];   // 혼용률은 얻었지만 디자인 디테일이 비어 탭으로 다시 읽을 상품(남은 탭 몫만)
   let done = 0;
   const one = async (p) => {
     if (!state.running) return;
@@ -1615,11 +1638,17 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
           }
         }
       }
-      // fetch 가 막혀 혼용률을 못 얻었으면 탭으로 다시 읽을 차례를 기다린다.
-      // 여기서 시도 시각을 찍으면 5일 동안 다시 안 보므로, 탭 순서가 안 온 상품은 비워 둔다.
-      if (!got.comp && fetchBlocked) { tabQueue.push({ p, got }); }
-      // 빈손이어도 넣는다 — 저장 단계에서 시도 시각만 찍혀 다음 실행이 건너뛴다.
-      else comps[p.productUrl] = got;
+      // 혼용률을 못 얻었으면 탭(실제 화면)으로 다시 읽을 차례를 기다린다 — 막혔을 때뿐 아니라
+      // 페이지는 받았는데 소재 글이 없을 때도. Patagonia·Lululemon·Anthropologie 처럼 소재·디테일을
+      // 페이지가 열린 뒤 스크립트로 그려 넣는 사이트는 내려받은 HTML 에 소재가 없다. 예전엔 이걸
+      // '소재 없음'으로 찍어 5일간 다시 안 봤다(2026-11-30). 탭 순서가 안 온 상품은 비워 둔다(다음 실행에 다시).
+      if (!got.comp) { tabQueue.push({ p, got }); }
+      else {
+        // 빈손이어도 넣는다 — 저장 단계에서 시도 시각만 찍혀 다음 실행이 건너뛴다.
+        comps[p.productUrl] = got;
+        // 혼용률은 얻었는데 디자인 디테일(설명·글머리표)이 비면, 남은 탭 몫으로 실제 화면에서 다시 읽는다.
+        if (!(got.det && (got.det.desc || got.det.feat))) detQueue.push({ p, got });
+      }
     } catch (e) {}
     done++;
     if (done % 5 === 0 || done === todo.length) {
@@ -1652,6 +1681,29 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
     if (got.comp) tabOk++;
     comps[p.productUrl] = got;
     await sleep(1500);   // 사이트 부담·차단 방지 텀
+  }
+  // 혼용률 탭을 다 쓰고 남은 몫으로 디자인 디테일을 채운다. 처음 6개에서 하나도 못 얻으면
+  // 이 사이트는 상세를 화면에 안 그리는 것으로 보고 접는다.
+  let detTried = 0, detOk = 0;
+  for (const { p, got } of detQueue.slice(0, Math.max(0, tabCap - tabTried))) {
+    if (!state.running || (stopAt && Date.now() >= stopAt)) break;
+    if (tabUntil && Date.now() >= tabUntil) break;
+    if (tabTried >= TAB_GIVEUP && tabBlocked === tabTried) break;
+    if (detTried >= TAB_GIVEUP && detOk === 0) break;
+    await waitAway(g.brand, manual);
+    if (!state.running) break;
+    state.current = g.brand + ' · 탭으로 상세 ' + (detTried + 1) + '/' + Math.min(detQueue.length, Math.max(0, tabCap - tabTried));
+    const r = await readByTab(p.productUrl, winId, p.name);
+    detTried++;
+    if (r.blocked) continue;
+    if (r.det && (r.det.desc || r.det.feat)) { got.det = { ...(got.det || {}), ...r.det }; detOk++; }
+    for (const k of ['color', 'sizes', 'price', 'priceOrig']) if (!got[k] && r[k]) got[k] = r[k];
+    await sleep(1500);
+  }
+  if (detTried) {
+    pushLog({ url: g.site, ok: detOk > 0, count: detOk,
+      msg: `${g.brand} · 탭으로 디자인 디테일 ${detOk}/${detTried}개` +
+        (detQueue.length > detTried ? ` — 남은 ${detQueue.length - detTried}개는 다음 차례` : '') });
   }
   if (tabTried) {
     pushLog({ url: g.site, ok: tabOk > 0, count: tabOk,
