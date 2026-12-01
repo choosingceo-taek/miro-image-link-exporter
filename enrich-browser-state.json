@@ -31,10 +31,9 @@
    },
    "firefox": {
     "brand": "Joules",
-    "until": 1796091145339,
-    "at": "2026-11-29",
-    "ratio": 100,
-    "suspect": 1
+    "until": 1797329274435,
+    "at": "2026-12-01",
+    "ratio": 100
    }
   },
   "patagonia.com.patagonia": {
@@ -137,8 +136,8 @@
   "freepeople.com.fpmovement": {
    "playwright": {
     "brand": "FP Movement",
-    "until": 1795658942300,
-    "at": "2026-11-12",
+    "until": 1797329282830,
+    "at": "2026-12-01",
     "ratio": 100
    }
   },
@@ -162,6 +161,13 @@
     "until": 1797127952350,
     "at": "2026-11-29",
     "ratio": 100
+   },
+   "firefox": {
+    "brand": "Free People",
+    "until": 1796292392160,
+    "at": "2026-12-01",
+    "ratio": 100,
+    "suspect": 1
    }
   },
   "eileenfisher.com.eileenfisher": {
@@ -207,8 +213,8 @@
   "adidas.com.addidas": {
    "playwright": {
     "brand": "Addidas",
-    "until": 1795999781041,
-    "at": "2026-11-16",
+    "until": 1797329179100,
+    "at": "2026-12-01",
     "ratio": 100
    },
    "firefox": {
@@ -280,9 +286,17 @@
   "oysho.com.oysho": {
    "playwright": {
     "brand": "Oysho",
-    "until": 1796009651876,
-    "at": "2026-11-28",
-    "ratio": 100,
+    "until": 1797329195036,
+    "at": "2026-12-01",
+    "ratio": 100
+   }
+  },
+  "whitehouseblackmarket.com.whbm": {
+   "firefox": {
+    "brand": "WHBM",
+    "until": 1796292215099,
+    "at": "2026-12-01",
+    "ratio": 90,
     "suspect": 1
    }
   }
