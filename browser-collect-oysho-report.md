@@ -1,4 +1,4 @@
-# 헤드리스 브라우저 수집 테스트 (2026-11-30T01:21Z)
+# 헤드리스 브라우저 수집 테스트 (2026-12-01T09:26Z)
 
 GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 브랜드를 돌린 결과.
 
@@ -10,32 +10,32 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
 
 ## ✅ 자동화 가능 (1)
 
-- **Oysho** [firefox·새 창] — 451개 {"tops":207,"sweatshirts":29,"pants":151,"shirts":16,"dresses":48} (2671s)
+- **Oysho** [firefox·새 창] — 455개 {"tops":205,"sweatshirts":33,"pants":151,"shirts":16,"dresses":50} (2700s)
   - 144개 (상품 주소 모양 144) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764 ← 수집 중 페이지가 다시 떠서 다시 읽음
     - Extra-fine regular-fit lyocell-blend t-shirt — https://www.oysho.com/gb/extrafine-regularfit-lyocellblend-tshirt-l37581348
     - Regular short sleeve cotton blend T-shirt — https://www.oysho.com/gb/regular-short-sleeve-cotton-blend-tshirt-l37141736
-    - Comfortlux cross-back T-shirt — https://www.oysho.com/gb/comfortlux-crossback-tshirt-l32962292
-  - 62개 (상품 주소 모양 62) · https://www.oysho.com/gb/womens-sports-tops-n5484
-    - Comfortlux raglan short-sleeved striped tank top — https://www.oysho.com/gb/comfortlux-raglan-shortsleeved-striped-tank-top-l35780086
-    - Comfortlux smock tank top — https://www.oysho.com/gb/comfortlux-smock-tank-top-l34281906
+    - Cotton blend sleeveless T-shirt — https://www.oysho.com/gb/cotton-blend-sleeveless-tshirt-l30403378
+  - 63개 (상품 주소 모양 63) · https://www.oysho.com/gb/womens-sports-tops-n5484
+    - Short-sleeved marl tank top — https://www.oysho.com/gb/shortsleeved-marl-tank-top-l33110965
+    - Comfortlux smock gingham tank top — https://www.oysho.com/gb/comfortlux-smock-gingham-tank-top-l34281064
     - Halter houndstooth print tank top — https://www.oysho.com/gb/halter-houndstooth-print-tank-top-l35759816
-  - 55개 (상품 주소 모양 55) · https://www.oysho.com/us/womens-sweatshirts-n4922
-    - Half-zip sweatshirt with modal brushed — https://www.oysho.com/us/halfzip-sweatshirt-with-modal-brushed-l36923158
+  - 56개 (상품 주소 모양 56) · https://www.oysho.com/us/womens-sweatshirts-n4922
+    - Polar zip sweatshirt — https://www.oysho.com/us/polar-zip-sweatshirt-l37415602
     - High-neck jacket with modal — https://www.oysho.com/us/highneck-jacket-with-modal-l36900321
     - Cropped piqué utility jacket with belt — https://www.oysho.com/us/cropped-pique-utility-jacket-with-belt-l35506338
-  - 50개 (상품 주소 모양 50) · https://www.oysho.com/gb/dresses-jumpsuits-n4954
+  - 52개 (상품 주소 모양 52) · https://www.oysho.com/gb/dresses-jumpsuits-n4954
     - Long flare Comfortlux fine-strap jumpsuit — https://www.oysho.com/gb/long-flare-comfortlux-finestrap-jumpsuit-l36282332
-    - Comfortlux marl open-back short jumpsuit — https://www.oysho.com/gb/comfortlux-marl-openback-short-jumpsuit-l35042965
+    - Comfortlux short jumpsuit with heathered overlay — https://www.oysho.com/gb/comfortlux-short-jumpsuit-with-heathered-overlay-l35043965
     - Short strappy 100% linen jumpsuit — https://www.oysho.com/gb/short-strappy-100-linen-jumpsuit-l35035119
-  - 170개 (상품 주소 모양 170) · https://www.oysho.com/gb/womens-pants-n4813
-    - Extra warm seamless jogger trousers in a cotton marl blend — https://www.oysho.com/gb/extra-warm-seamless-jogger-trousers-in-a-cotton-marl-blend-l36631398
-    - Mottled wide-leg trousers — https://www.oysho.com/gb/mottled-wideleg-trousers-l36618947
-    - 100% linen straight-leg trousers with turn-up waist — https://www.oysho.com/gb/100-linen-straightleg-trousers-with-turnup-waist-l35615134
+  - 166개 (상품 주소 모양 166) · https://www.oysho.com/gb/womens-pants-n4813
+    - Balloon trousers — https://www.oysho.com/gb/balloon-trousers-l36677670
+    - Cocoon herringbone pleat trousers — https://www.oysho.com/gb/cocoon-herringbone-pleat-trousers-l36665977
+    - 100% linen wide-leg trousers — https://www.oysho.com/gb/100-linen-wideleg-trousers-l34116134
   - 표본: Extra-fine regular-fit lyocell-blend t-shirt — https://www.oysho.com/gb/extrafine-regularfit-lyocellblend-tshirt-l37581348
-  - 표본: Base layers long-sleeved lyocell blend t-shirt — https://www.oysho.com/gb/base-layers-longsleeved-lyocell-blend-tshirt-l37571632
   - 표본: Relaxed fit t-shirt with baker neckline and long sleeve — https://www.oysho.com/gb/relaxed-fit-tshirt-with-baker-neckline-and-long-sleeve-l37585350
   - 표본: Striped relaxed long-sleeved 100% cotton T-shirt — https://www.oysho.com/gb/striped-relaxed-longsleeved-100-cotton-tshirt-l37575172
   - 표본: Brushed relaxed long-sleeved T-shirt — https://www.oysho.com/gb/brushed-relaxed-longsleeved-tshirt-l37573352
+  - 표본: Thermal base layer cable-knit t-shirt — https://www.oysho.com/gb/thermal-base-layer-cableknit-tshirt-l36015795
 
 ## ⛔ 확장 필요(봇 차단) (0)
 
