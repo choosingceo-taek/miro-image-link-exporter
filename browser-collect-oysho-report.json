@@ -1,5 +1,5 @@
 {
- "when": "2026-12-02T15:55:03.909Z",
+ "when": "2026-12-03T20:28:43.018Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -39,47 +39,47 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 466,
-   "stored": 466,
+   "collected": 471,
+   "stored": 471,
    "storeErr": "",
    "cats": {
-    "tops": 212,
+    "tops": 213,
     "sweatshirts": 35,
     "pants": 151,
     "shirts": 16,
-    "dresses": 52
+    "dresses": 56
    },
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
-     "count": 151,
-     "productShaped": 151,
+     "count": 157,
+     "productShaped": 157,
      "note": "",
      "sample": [
       {
-       "name": "Extra-fine regular-fit lyocell-blend t-shirt",
-       "productUrl": "https://www.oysho.com/gb/extrafine-regularfit-lyocellblend-tshirt-l37581348",
+       "name": "Relaxed fit T-shirt with a baker collar and long sleeves",
+       "productUrl": "https://www.oysho.com/gb/relaxed-fit-tshirt-with-a-baker-collar-and-long-sleeves-l37585350",
        "price": ""
       },
       {
-       "name": "Regular-fit cotton blend slogan T-shirt",
-       "productUrl": "https://www.oysho.com/gb/regularfit-cotton-blend-slogan-tshirt-l35979169",
+       "name": "Technical Sleeveless T-shirt",
+       "productUrl": "https://www.oysho.com/gb/technical-sleeveless-tshirt-l35446092",
        "price": ""
       },
       {
-       "name": "Cotton blend double rib effect short sleeve T-shirt",
-       "productUrl": "https://www.oysho.com/gb/cotton-blend-double-rib-effect-short-sleeve-tshirt-l35456359",
+       "name": "Comfortlux cross-back T-shirt",
+       "productUrl": "https://www.oysho.com/gb/comfortlux-crossback-tshirt-l32962292",
        "price": ""
       }
      ],
      "rej": {
-      "total": 563,
+      "total": 583,
       "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 289,
+      "dup": 303,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 97,
@@ -88,8 +88,8 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-sports-tops-n5484",
-     "count": 64,
-     "productShaped": 64,
+     "count": 67,
+     "productShaped": 67,
      "note": "",
      "sample": [
       {
@@ -109,13 +109,13 @@
       }
      ],
      "rej": {
-      "total": 304,
+      "total": 314,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 120,
+      "dup": 127,
       "nonProduct": 8,
       "landing": 0,
       "siteMenu": 97,
@@ -129,8 +129,8 @@
      "note": "",
      "sample": [
       {
-       "name": "Polar zip sweatshirt",
-       "productUrl": "https://www.oysho.com/us/polar-zip-sweatshirt-l37415602",
+       "name": "Brushed cotton zip sweatshirt",
+       "productUrl": "https://www.oysho.com/us/brushed-cotton-zip-sweatshirt-l36927301",
        "price": ""
       },
       {
@@ -160,13 +160,13 @@
     },
     {
      "url": "https://www.oysho.com/gb/dresses-jumpsuits-n4954",
-     "count": 54,
-     "productShaped": 54,
-     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
+     "count": 58,
+     "productShaped": 58,
+     "note": "",
      "sample": [
       {
-       "name": "Long flare Comfortlux jumpsuit with straps",
-       "productUrl": "https://www.oysho.com/gb/long-flare-comfortlux-jumpsuit-with-straps-l36282332",
+       "name": "Semi-transparent mesh long jumpsuit",
+       "productUrl": "https://www.oysho.com/gb/semitransparent-mesh-long-jumpsuit-l36369089",
        "price": ""
       },
       {
@@ -181,13 +181,13 @@
       }
      ],
      "rej": {
-      "total": 274,
+      "total": 286,
       "noImage": 53,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 70,
+      "dup": 78,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 96,
@@ -196,9 +196,9 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
-     "count": 171,
-     "productShaped": 171,
-     "note": "",
+     "count": 176,
+     "productShaped": 176,
+     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
      "sample": [
       {
        "name": "Balloon trousers",
@@ -206,8 +206,8 @@
        "price": ""
       },
       {
-       "name": "Wide-leg houndstooth trousers",
-       "productUrl": "https://www.oysho.com/gb/wideleg-houndstooth-trousers-l35675670",
+       "name": "Balloon fringed trousers",
+       "productUrl": "https://www.oysho.com/gb/balloon-fringed-trousers-l36661920",
        "price": ""
       },
       {
@@ -217,13 +217,13 @@
       }
      ],
      "rej": {
-      "total": 660,
+      "total": 678,
       "noImage": 20,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 353,
+      "dup": 366,
       "nonProduct": 18,
       "landing": 0,
       "siteMenu": 97,
@@ -231,17 +231,17 @@
      }
     }
    ],
-   "secs": 2408,
+   "secs": 2383,
    "dropped": 0,
    "cut": false,
    "sample": [
     {
-     "name": "Extra-fine regular-fit lyocell-blend t-shirt",
-     "productUrl": "https://www.oysho.com/gb/extrafine-regularfit-lyocellblend-tshirt-l37581348"
+     "name": "Relaxed fit T-shirt with a baker collar and long sleeves",
+     "productUrl": "https://www.oysho.com/gb/relaxed-fit-tshirt-with-a-baker-collar-and-long-sleeves-l37585350"
     },
     {
-     "name": "Relaxed fit t-shirt with baker neckline and long sleeve",
-     "productUrl": "https://www.oysho.com/gb/relaxed-fit-tshirt-with-baker-neckline-and-long-sleeve-l37585350"
+     "name": "Extra-fine regular-fit lyocell-blend t-shirt",
+     "productUrl": "https://www.oysho.com/gb/extrafine-regularfit-lyocellblend-tshirt-l37581348"
     },
     {
      "name": "Striped relaxed long-sleeved 100% cotton T-shirt",
@@ -252,8 +252,8 @@
      "productUrl": "https://www.oysho.com/gb/brushed-relaxed-longsleeved-tshirt-l37573352"
     },
     {
-     "name": "Thermal base layer cable-knit t-shirt",
-     "productUrl": "https://www.oysho.com/gb/thermal-base-layer-cableknit-tshirt-l36015795"
+     "name": "Long-sleeved high-neck T-shirt",
+     "productUrl": "https://www.oysho.com/gb/longsleeved-highneck-tshirt-l37590632"
     }
    ],
    "verdict": "자동화 가능"
