@@ -1,264 +1,222 @@
-# 엑셀 항목 보강 결과 (2026-12-03T09:24Z)
+# 엑셀 항목 보강 결과 (2026-12-03T20:54Z)
 
-- 설정: 재시도 창 5일(무시 — RETRY_ALL) · 추출 규칙 판 4ddb6534 · 한 사이트 요청 간격 0ms · Worker 우회 켬 · impit 켬
-- **429 를 받아 이 실행에서 그만 물은 사이트**: paige.com(https://paige.com/products/women-dorian-pant-black.js) · shop.mango.com(https://shop.mango.com/us/en/p/women/t-shirts/short-sleeve/fitted-wrap-effect-t-shirt/37046012/05/00) · www.bassike.com(https://www.bassike.com/products/classic-jersey-pull-on-pant-aw26wjb50-blue-ink.js) · cottoncitizen.com(https://cottoncitizen.com/collections/women-shirts/products/seoul-v-neck-shirt-3-pack-white) · damsonmadder.com(https://damsonmadder.com/en-us/products/damson-madder-gift-card) · www.crewclothing.co.uk(https://www.crewclothing.co.uk/womens/clothing-and-accessories/womens-tops-and-tshirts/grownon-vneck-tee-blue-wye035/) · draperjames.com(https://draperjames.com/products/sadie-midi-dress-in-draper-james-ivory) · www.eddiebauer.com(https://www.eddiebauer.com/products/wr-departure-crew-neck-tank-eb001073w) · evereve.com(https://evereve.com/products/koda-scuba-sweatshirt-lightblue) · www.everlane.com(https://www.everlane.com/products/womens-100-my-body-box-cut-tee-white) · fahertybrand.com(https://fahertybrand.com/products/copy-of-faherty-e-gift-card-good-vibes-for-all) · frame-store.com(https://frame-store.com/products/le-mid-rise-v-tee) · www.frankandeileen.com(https://www.frankandeileen.com/products/ireland-dress-1981-wash-italian-dream-light-denim) · gerarddarel.com(https://gerarddarel.com/en-us/products/robe-cassy_der66e1209100) · www.goodamerican.com(https://www.goodamerican.com/products/always-fits-good-petite-straight-jeans-black) · greysonclothiers.com(https://greysonclothiers.com/products/color-block-leo-dress-1) · www.jamesperse.com(https://www.jamesperse.com/products/gift-card) · leset.com(https://leset.com/products/barb-lace-short-creme) · www.marinelayer.com(https://www.marinelayer.com/products/mari-smocked-dress-1) · www.michaelstars.com(https://www.michaelstars.com/products/brigitte-striped-tee-sf25073es) · mintvelvet.com(https://mintvelvet.com/products/mv-gift-card) · www.monrow.com(https://www.monrow.com/products/brushed-thermal-vintage-sweat) · ninetypercent.com(https://ninetypercent.com/products/hayden-henley-top-in-chalk-aw26) · www.outdoorvoices.com(https://www.outdoorvoices.com/products/w-cloudknit-flared-legging-black) · www.projectsocialt.com(https://www.projectsocialt.com/products/lisbon-tie-front-mini-dress-black) · www.rails.com(https://www.rails.com/products/alixa-top-onyx-blurred-floral) · www.rouje.com(https://www.rouje.com/products/cidalia-knit-top-orange) · www.sanctuaryclothing.com(https://www.sanctuaryclothing.com/products/gift-card) · scotchandsoda.com(https://scotchandsoda.com/products/nixie-sneaker-78-4107-01-d07-d07-brown-blue) · www.scotchandsoda.com(https://www.scotchandsoda.com/products/the-muse-sunglasses-ss5035_119-tortoiseshell) · shopenglishfactory.com(https://shopenglishfactory.com/products/cable-mock-neck-knit-top-ss616t) · shopstateside.us(https://shopstateside.us/products/linen-shirt-in-poppy) · splendid.com(https://splendid.com/products/louisa-lurex-stripe-long-sleeve) · www.splits59.com(https://www.splits59.com/products/serena-french-terry-oversized-sweatpant-3) · sundryclothing.com(https://sundryclothing.com/products/short-sleeve-boxy-tee-in-white) · thisisthegreat.com(https://thisisthegreat.com/products/great-gift-card) · threadandsupply.com(https://threadandsupply.com/products/ora-dress-jun26) · tnuck.com(https://tnuck.com/products/black-sleeveless-bessette-button-down) · ullajohnson.com(https://ullajohnson.com/products/marlene-ls-smocked-blouse-tourmaline) · us.boden.com(https://us.boden.com/products/women-smocked-jersey-dress-french-navy-bohemia-stamp-d1365nar) · velvet-tees.com(https://velvet-tees.com/products/velvet-by-graham-spencer-e-gift-card) · veronicabeard.com(https://veronicabeard.com/products/tobias-wide-leg-pant-navy) · www.wilson.com(https://www.wilson.com/en-us/products/tiebreaker-convertible-dress-we00199) · www.xirena.com(https://www.xirena.com/products/mahogany-rio-pant) · zsupplyclothing.com(https://zsupplyclothing.com/products/the-show-off-high-rise-bowed-2) · global.llbean.com(https://global.llbean.com/llb/shop/127166.html) · nation.la(https://nation.la/collections/sweatshirts/products/jovie-sweatshirt-heather-oatmeal) — 그 뒤 상품은 시도 기록 없이 남겼다
+- 설정: 재시도 창 5일 · 추출 규칙 판 4ddb6534 · 한 사이트 요청 간격 0ms · Worker 우회 켬 · impit 켬
+- **429 를 받아 이 실행에서 그만 물은 사이트**: beyondyoga.com(https://beyondyoga.com/products/luxefleece-2-0-sporty-era-jacket-mountain-green-fresh-snow-00b5s-0002) · paige.com(https://paige.com/products/women-brigida-pant-black.js) · shop.mango.com(https://shop.mango.com/us/en/p/women/t-shirts/basics/plain-boat-neck-t-shirt/37097800/50/00) · www.xirena.com(https://www.xirena.com/products/starry-blue-allyne-shirt.js) — 그 뒤 상품은 시도 기록 없이 남겼다
 
 ## 엑셀 열 개방 판정 (기준 95% · 목표 99%)
 
 > 이 숫자는 **방금 쓴 값을 낙관적으로** 센 것이다 — KV 가 최종 일관성이라 쓴 직후에는
 > 안 읽히는 일이 있어 일부러 그렇게 뒀다. 안정된 뒤의 실제 숫자는 `preflight.md` 를 본다.
 
-**지금 두 열이 다 채워져 나오는 브랜드: 56/134개** (상품 19541/46607개)
+**지금 두 열이 다 채워져 나오는 브랜드: 45/121개** (상품 14877/41277개)
 
 패널은 뽑는 상품들만 보고 열을 연다 — 이 브랜드들은 오늘 뽑으면 컬러웨이·혼용률이 붙는다.
 
-ALC · Aerie · American Eagle · Apiece Apart · Banana Republic · Bash · Beyond yoga · Boldest · Buck Mason · Citizens of Humanity · Cotton on · Damson Madder · Dickies · Evereve · Faherty · Frank & Eileen · Gap · Gestuz · Gymshark · Hobbs · J crew · J.jill · James Perse · Jigsaw · LNA · La Ligne · Lucky Brand · Marine Layer · Me+Em · Monsoon · Nation LTD · Ninety Percent · Old Navy · On · Paige · Phase eight · Poetry · Rag & bone · Sanctuary · Seasalt cornwall · Sezane · Shopbop · Sweaty betty · The Great · Theory · Tuckernuck · Ulla Johnson · Varley · Veronica Beard · Vince · Vuori · Whistles · Wrap · Xirena · Zara · vineyardvines
+ALC · Aerie · American Eagle · Apiece Apart · Banana Republic · Bash · Boldest · Buck Mason · Citizens of Humanity · Damson Madder · Dickies · Evereve · Faherty · Frank & Eileen · Gap · Gymshark · Hobbs · J.jill · James Perse · Jigsaw · LNA · La Ligne · Marine Layer · Monsoon · Nation LTD · Ninety Percent · Old Navy · Paige · Phase eight · Rag & bone · Sanctuary · Seasalt cornwall · Sezane · The Great · The white company · Theory · Tuckernuck · Ulla Johnson · Varley · Veronica Beard · Vince · Vuori · Whistles · Wrap · vineyardvines
 
-전체 평균은 아직입니다 — 혼용률 86% · 컬러웨이 78%.
-기준 95% 까지 8026개, 목표 99% 까지 9890개 더 채워야 합니다.
+전체 평균은 아직입니다 — 혼용률 84% · 컬러웨이 76%.
+기준 95% 까지 7702개, 목표 99% 까지 9353개 더 채워야 합니다.
 (전체가 다 차기를 기다릴 필요는 없다 — 위 브랜드들은 이미 온전히 뽑힌다)
 
-목표 항목: comp · 상품 46607개
+목표 항목: comp · 상품 41277개
 
 | 항목 | 옳은 값 보유 | 채움률 | 이번 실행 |
 |---|---:|---:|---:|
-| 혼용률 | 40032 | 86% | +619 |
-| 컬러웨이 | 36251 | 78% | +657 |
+| 혼용률 | 34831 | 84% | +793 |
+| 컬러웨이 | 31512 | 76% | +745 |
 
-- 검색 인덱스 재구축: 19495개
+- 검색 인덱스 재구축: 19479개
 
 백필은 브랜드당 800개·한 회차 40000개 상한이다. 목표 항목이 다 찬 상품과
 5일 안에 시도해 본 상품은 건너뛴다 — 사이트가 안 적는 값을 영원히 다시 읽지 않기 위해서다.
 
-## 브랜드별 채움률 (134) — 낮은 순
+## 브랜드별 채움률 (121) — 낮은 순
 
 | 브랜드 | 엑셀 | 혼용률 | 컬러웨이 | 이번 실행 | 경로 |
 |---|:-:|---:|---:|---:|---|
-| H&M | — | 0/744 (0%) | 4/744 (1%) | 혼용률 +0 컬러 +0 | 실패 정보없음 42·직접차단 42·보관본없음 12 |
-| Anthropologie | — | 195/700 (28%) | 194/700 (28%) | 혼용률 +10 컬러 +9 | 성공 아카이브 10 / 실패 정보없음 509·직접차단 510·오류 1·보관본없음 29·아카이브거부 1 |
-| Free People | — | 183/607 (30%) | 167/607 (28%) | 혼용률 +12 컬러 +9 | 성공 아카이브 12 / 실패 정보없음 432·직접차단 434·오류 2·보관본없음 17 |
-| Addidas | — | 177/519 (34%) | 198/519 (38%) | 혼용률 +35 컬러 +38 | 성공 페이지 36·impit 36·아카이브 6 / 실패 정보없음 338·직접차단 338·보관본없음 31·아카이브거부 3 |
-| Coldwatercreek | — | 73/207 (35%) | 134/207 (65%) | 혼용률 +0 컬러 +0 | 성공 페이지 138 / 실패 정보없음 1·껍데기 1 |
-| &Other Stories | — | 168/471 (36%) | 110/471 (23%) | 혼용률 +0 컬러 +0 | 실패 정보없음 304·직접차단 304 |
-| FP Movement | — | 180/402 (45%) | 154/402 (38%) | 혼용률 +6 컬러 +5 | 성공 아카이브 6 / 실패 정보없음 228·직접차단 228·보관본없음 3·아카이브거부 1 |
-| Fatface | — | 215/454 (47%) | 221/454 (49%) | 혼용률 +4 컬러 +4 | 성공 아카이브 4 / 실패 정보없음 242·직접차단 242·보관본없음 17 |
-| Joules | — | 145/299 (48%) | 139/299 (46%) | 혼용률 +0 컬러 +0 | 실패 정보없음 154·직접차단 154 |
-| Loft | — | 339/696 (49%) | 368/696 (53%) | 혼용률 +0 컬러 +0 | 미표기 17 / 실패 정보없음 382·껍데기 365 |
-| Chico's | — | 291/595 (49%) | 291/595 (49%) | 혼용률 +13 컬러 +13 | 성공 아카이브 13 / 실패 정보없음 317·직접차단 316·껍데기 1·보관본없음 2·아카이브거부 1 |
-| Garnet hill | — | 64/125 (51%) | 0/125 (0%) | 혼용률 +0 컬러 +0 | 성공 페이지 47·impit 47·우회 23 / 실패 직접차단 23 |
-| Wilson | — | 63/107 (59%) | 88/107 (82%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 7·페이지 8 / 실패 정보없음 1·직접차단 1 / 429 로 멈춤 48 |
-| Oysho | — | 277/466 (59%) | 277/466 (59%) | 혼용률 +0 컬러 +0 | 실패 정보없음 189·직접차단 189 |
-| Arket | — | 244/382 (64%) | 246/382 (64%) | 혼용률 +0 컬러 +0 | 실패 정보없음 162·직접차단 162 |
-| Reformation | — | 514/800 (64%) | 580/800 (73%) | 혼용률 +25 컬러 +25 | 성공 아카이브 25 / 실패 정보없음 300·직접차단 300·보관본없음 4·아카이브거부 1 |
-| Splendid | — | 316/479 (66%) | 444/479 (93%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 8·페이지 8 / 429 로 멈춤 163 |
-| Lululemon | — | 269/381 (71%) | 280/381 (73%) | 혼용률 +224 컬러 +232 | 성공 페이지 240·impit 240 / 실패 정보없음 96·직접차단 96 |
-| Everlane | — | 353/476 (74%) | 305/476 (64%) | 혼용률 +0 컬러 +1 | 성공 쇼피JSON 10·페이지 8·우회 1 / 실패 직접차단 1 / 429 로 멈춤 129 |
-| Mango | — | 578/750 (77%) | 0/750 (0%) | 혼용률 +0 컬러 +0 | 실패 정보없음 8·직접차단 8·보관본없음 8 / 429 로 멈춤 718 |
-| Abercrombie & Fitch | — | 180/224 (80%) | 0/224 (0%) | 혼용률 +0 컬러 +0 | 실패 정보없음 64·직접차단 64·보관본없음 26 |
-| Aritzia | — | 419/520 (81%) | 4/520 (1%) | 혼용률 +0 컬러 +0 | 실패 정보없음 108·직접차단 108·보관본없음 7·아카이브거부 1 |
-| Spanx | — | 64/79 (81%) | 78/79 (99%) | 혼용률 +0 컬러 +0 | 성공 페이지 21 / 실패 정보없음 1·껍데기 1 |
-| Club monaco | — | 140/171 (82%) | 66/171 (39%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 31·페이지 31 |
-| Massimo Dutti | — | 553/670 (83%) | 551/670 (82%) | 혼용률 +0 컬러 +0 | 실패 정보없음 117·직접차단 117 |
-| Splits59 | — | 140/167 (84%) | 111/167 (66%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 8·페이지 8 / 429 로 멈춤 30 |
-| Oasis | — | 145/171 (85%) | 171/171 (100%) | 혼용률 +0 컬러 +0 | 성공 페이지 29 |
-| Leset | — | 197/230 (86%) | 225/230 (98%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 30·페이지 29·우회 1 / 실패 정보없음 1·직접차단 1·껍데기 1 / 429 로 멈춤 14 |
-| Patagonia | — | 171/199 (86%) | 168/199 (84%) | 혼용률 +0 컬러 +0 | 실패 정보없음 28·껍데기 28 |
-| Rails | — | 263/305 (86%) | 235/305 (77%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 8·페이지 8 / 429 로 멈춤 61 |
-| Stateside | — | 303/350 (87%) | 293/350 (84%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 8·페이지 8 / 429 로 멈춤 52 |
-| Cotton citizen | — | 241/275 (88%) | 275/275 (100%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 32·페이지 31 / 실패 정보없음 1·직접차단 1 / 429 로 멈춤 115 |
-| WHBM | — | 386/439 (88%) | 401/439 (91%) | 혼용률 +163 컬러 +171 | 성공 페이지 178·impit 178 / 실패 정보없음 38·직접차단 38 |
-| rouje | — | 199/226 (88%) | 219/226 (97%) | 혼용률 +0 컬러 +0 | 성공 페이지 1 / 실패 정보없음 7·직접차단 5·껍데기 2 / 429 로 멈춤 47 |
-| Good American | — | 614/686 (90%) | 686/686 (100%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 8·페이지 8 / 429 로 멈춤 193 |
-| Michael Stars | — | 224/250 (90%) | 226/250 (90%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 8·페이지 8 / 429 로 멈춤 26 |
-| Lands end | — | 409/455 (90%) | 71/455 (16%) | 혼용률 +14 컬러 +15 | 성공 페이지 19·impit 19 / 실패 정보없음 55·직접차단 55 |
-| Scoth & soda | — | 357/393 (91%) | 390/393 (99%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 7·페이지 10 / 429 로 멈춤 41 |
-| Prana | — | 96/105 (91%) | 96/105 (91%) | 혼용률 +0 컬러 +0 | 실패 정보없음 9·직접차단 9 |
-| J.mclaughlin | — | 482/527 (91%) | 12/527 (2%) | 혼용률 +0 컬러 +0 | 성공 페이지 43 / 실패 정보없음 2·직접차단 2·아카이브거부 2 |
-| Addison bay | — | 127/138 (92%) | 106/138 (77%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 11·페이지 11 |
-| Carlhartt | — | 81/88 (92%) | 0/88 (0%) | 혼용률 +0 컬러 +0 | 성공 페이지 6·아카이브 1 / 미표기 1 / 실패 정보없음 2·직접차단 1 |
-| Ann Taylor | — | 349/377 (93%) | 358/377 (95%) | 혼용률 +0 컬러 +0 | 미표기 1 / 실패 정보없음 28·껍데기 27 |
-| Vanessa bruno | — | 251/271 (93%) | 271/271 (100%) | 혼용률 +0 컬러 +0 | 성공 페이지 20 |
-| Project Social T | — | 278/300 (93%) | 300/300 (100%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 8·페이지 8 / 429 로 멈춤 25 |
-| Outdoorvoices | — | 129/139 (93%) | 123/139 (88%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 8·페이지 8 / 429 로 멈춤 14 |
-| Boden | — | 350/377 (93%) | 237/377 (63%) | 혼용률 +2 컬러 +3 | 성공 쇼피JSON 3·페이지 2 / 실패 정보없음 21·직접차단 1·껍데기 20 / 429 로 멈춤 18 |
-| Alo | — | 236/254 (93%) | 253/254 (100%) | 혼용률 +6 컬러 +3 | 성공 쇼피JSON 53·페이지 53 / 실패 정보없음 7·껍데기 7·아카이브거부 2 |
-| Monrow | — | 200/214 (93%) | 214/214 (100%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 8·페이지 8 / 429 로 멈춤 15 |
-| Frame | — | 233/247 (94%) | 228/247 (92%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 8·페이지 8 / 429 로 멈춤 15 |
-| Nike | ✅ | 527/557 (95%) | 552/557 (99%) | 혼용률 +17 컬러 +17 | 성공 페이지 46 |
-| Madewell | ✅ | 72/76 (95%) | 76/76 (100%) | 혼용률 +0 컬러 +0 | 성공 페이지 4·impit 4 |
-| The white company | ✅ | 74/78 (95%) | 78/78 (100%) | 혼용률 +0 컬러 +0 | 실패 정보없음 4·직접차단 4 |
-| Eileen fisher | ✅ | 521/549 (95%) | 528/549 (96%) | 혼용률 +0 컬러 +0 | 성공 우회 24 / 실패 정보없음 4·직접차단 28·아카이브거부 3 |
-| Sundry | — | 272/286 (95%) | 250/286 (87%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 8·페이지 8 / 429 로 멈춤 19 |
-| Mint velvet | — | 395/415 (95%) | 311/415 (75%) | 혼용률 +6 컬러 +10 | 성공 쇼피JSON 13·페이지 13 / 429 로 멈춤 23 |
-| Marine Layer | ✅ | 179/188 (95%) | 188/188 (100%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 8·페이지 8 / 429 로 멈춤 9 |
-| English factory | — | 259/272 (95%) | 249/272 (92%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 8·페이지 8 / 429 로 멈춤 13 |
-| Jager | — | 383/402 (95%) | 336/402 (84%) | 혼용률 +4 컬러 +4 | 성공 페이지 23 |
-| Seasalt cornwall | ✅ | 283/297 (95%) | 294/297 (99%) | 혼용률 +0 컬러 +0 | 성공 페이지 13·impit 10 / 실패 정보없음 1·껍데기 1 |
-| Varley | ✅ | 283/297 (95%) | 297/297 (100%) | 혼용률 +1 컬러 +0 | 성공 페이지 34 |
-| Draper James | — | 182/191 (95%) | 171/191 (90%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 8·페이지 8 / 429 로 멈춤 10 |
-| Buck Mason | ✅ | 110/115 (96%) | 114/115 (99%) | 혼용률 +0 컬러 +0 | 성공 페이지 5 |
-| Gestuz | ✅ | 625/652 (96%) | 650/652 (100%) | 혼용률 +0 컬러 +0 | 성공 페이지 27 |
-| Tuckernuck | ✅ | 372/388 (96%) | 387/388 (100%) | 혼용률 +2 컬러 +2 | 성공 쇼피JSON 10·페이지 8 / 429 로 멈춤 17 |
-| Phase eight | ✅ | 382/398 (96%) | 398/398 (100%) | 혼용률 +5 컬러 +5 | 성공 페이지 29 |
-| Eddie bauer | — | 205/213 (96%) | 188/213 (88%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 8·페이지 8 / 429 로 멈춤 44 |
-| CCC | — | 772/800 (97%) | 469/800 (59%) | 혼용률 +3 컬러 +3 | 성공 쇼피JSON 11·페이지 23 / 실패 정보없음 4·껍데기 1 / 429 로 멈춤 118 |
-| Frank & Eileen | ✅ | 446/462 (97%) | 462/462 (100%) | 혼용률 +1 컬러 +1 | 성공 쇼피JSON 9·페이지 9 / 429 로 멈춤 21 |
-| J crew | ✅ | 210/217 (97%) | 217/217 (100%) | 혼용률 +0 컬러 +0 | 성공 페이지 8·impit 8 |
-| J.jill | ✅ | 91/94 (97%) | 93/94 (99%) | 혼용률 +0 컬러 +23 | 성공 페이지 26 |
-| Athleta | — | 371/383 (97%) | 357/383 (93%) | 혼용률 +8 컬러 +15 | 성공 페이지 20 |
-| L.L bean | — | 328/338 (97%) | 291/338 (86%) | 혼용률 +0 컬러 +0 | 성공 페이지 26·impit 27 / 미표기 1 / 실패 정보없음 2·직접차단 1 / 429 로 멈춤 36 |
-| Apiece Apart | ✅ | 99/102 (97%) | 101/102 (99%) | 혼용률 +0 컬러 +0 | 성공 페이지 3 |
-| Bassike | — | 341/351 (97%) | 1/351 (0%) | 혼용률 +4 컬러 +0 | 성공 쇼피JSON 36·페이지 34·우회 2 / 실패 직접차단 2 / 429 로 멈춤 39 |
-| Wrap | ✅ | 346/356 (97%) | 351/356 (99%) | 혼용률 +0 컬러 +0 | 성공 페이지 8 / 미표기 2 / 실패 정보없음 2 |
-| Gap | ✅ | 459/472 (97%) | 471/472 (100%) | 혼용률 +0 컬러 +0 | 성공 페이지 13 |
-| Poetry | ✅ | 295/303 (97%) | 299/303 (99%) | 혼용률 +0 컬러 +0 | 성공 페이지 4 / 미표기 4 / 실패 정보없음 4 |
-| Whistles | ✅ | 187/192 (97%) | 191/192 (99%) | 혼용률 +0 컬러 +0 | 성공 페이지 5 |
-| Evereve | ✅ | 487/499 (98%) | 499/499 (100%) | 혼용률 +2 컬러 +0 | 성공 쇼피JSON 9·페이지 8 / 실패 정보없음 1·직접차단 1 / 429 로 멈춤 39 |
-| Greyson | — | 125/128 (98%) | 116/128 (91%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 3·페이지 3 / 429 로 멈춤 3 |
-| Citizens of Humanity | ✅ | 167/171 (98%) | 171/171 (100%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 5·페이지 5 |
-| Bellerose | — | 173/177 (98%) | 148/177 (84%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 4·페이지 4 |
-| Xirena | ✅ | 310/317 (98%) | 317/317 (100%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 6·페이지 7 / 429 로 멈춤 143 |
-| Whitestuff | — | 670/684 (98%) | 365/684 (53%) | 혼용률 +1 컬러 +2 | 성공 페이지 16·impit 17 / 미표기 1 / 실패 정보없음 1 |
-| Theory | ✅ | 386/394 (98%) | 387/394 (98%) | 혼용률 +0 컬러 +0 | 성공 우회 1 / 실패 정보없음 7·직접차단 8 |
-| Ulla Johnson | ✅ | 301/307 (98%) | 307/307 (100%) | 혼용률 +2 컬러 +2 | 성공 쇼피JSON 8·페이지 6 / 429 로 멈춤 16 |
-| Faherty | ✅ | 255/260 (98%) | 259/260 (100%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 5·페이지 5 / 429 로 멈춤 5 |
-| The upside | — | 218/222 (98%) | 135/222 (61%) | 혼용률 +0 컬러 +0 | 실패 정보없음 4·직접차단 4 |
-| Sezane | ✅ | 165/168 (98%) | 165/168 (98%) | 혼용률 +0 컬러 +0 | 실패 정보없음 3·직접차단 3 |
-| La Ligne | ✅ | 234/238 (98%) | 238/238 (100%) | 혼용률 +0 컬러 +0 | 성공 페이지 4 |
-| Z Supply | — | 250/254 (98%) | 230/254 (91%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 4·페이지 4 / 429 로 멈춤 14 |
-| Bash | ✅ | 654/664 (98%) | 661/664 (100%) | 혼용률 +0 컬러 +0 | 성공 페이지 7 / 미표기 4 / 실패 정보없음 4 |
-| Cotton on | ✅ | 475/482 (99%) | 476/482 (99%) | 혼용률 +6 컬러 +6 | 성공 페이지 12 / 미표기 1 / 실패 정보없음 1 |
-| Gerard darel | — | 136/138 (99%) | 85/138 (62%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 2·페이지 2 / 429 로 멈춤 2 |
-| Me+Em | ✅ | 449/455 (99%) | 454/455 (100%) | 혼용률 +0 컬러 +0 | 성공 페이지 6 / 실패 정보없음 1·껍데기 1 |
-| On | ✅ | 229/232 (99%) | 232/232 (100%) | 혼용률 +0 컬러 +0 | 성공 페이지 4 |
-| Ninety Percent | ✅ | 155/157 (99%) | 157/157 (100%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 2·페이지 2 / 429 로 멈춤 2 |
-| Beyond yoga | ✅ | 242/245 (99%) | 244/245 (100%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 3·페이지 3 |
-| ALC | ✅ | 415/420 (99%) | 420/420 (100%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 7·페이지 7 |
-| Barbour | — | 168/170 (99%) | 16/170 (9%) | 혼용률 +0 컬러 +0 | 미표기 2 / 실패 정보없음 2 |
-| vineyardvines | ✅ | 601/608 (99%) | 606/608 (100%) | 혼용률 +1 컬러 +1 | 성공 페이지 8 |
-| Veronica Beard | ✅ | 366/370 (99%) | 370/370 (100%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 4·페이지 4 / 429 로 멈춤 113 |
-| Paige | ✅ | 290/293 (99%) | 291/293 (99%) | 혼용률 +0 컬러 +0 | 실패 정보없음 2·직접차단 2·보관본없음 2 / 429 로 멈춤 5 |
-| Monsoon | ✅ | 218/220 (99%) | 220/220 (100%) | 혼용률 +0 컬러 +0 | 성공 페이지 2 |
-| Boldest | ✅ | 135/136 (99%) | 132/136 (97%) | 혼용률 +0 컬러 +0 | 성공 페이지 1 |
-| LNA | ✅ | 282/284 (99%) | 282/284 (99%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 2·페이지 2 |
-| The Great | ✅ | 304/306 (99%) | 304/306 (99%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 2·페이지 2 / 429 로 멈춤 164 |
-| Thread & supply | — | 348/350 (99%) | 279/350 (80%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 2·페이지 2 / 429 로 멈춤 11 |
-| Lilla P | — | 176/177 (99%) | 146/177 (82%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 1·페이지 1 |
-| Rag & bone | ✅ | 186/187 (99%) | 187/187 (100%) | 혼용률 +0 컬러 +0 | 성공 페이지 1 |
-| Sweaty betty | ✅ | 422/424 (100%) | 423/424 (100%) | 혼용률 +1 컬러 +1 | 성공 페이지 5 / 미표기 1 / 실패 정보없음 1 |
-| Sanctuary | ✅ | 426/428 (100%) | 427/428 (100%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 2·페이지 2 / 429 로 멈춤 3 |
-| Sessun | — | 221/222 (100%) | 0/222 (0%) | 혼용률 +0 컬러 +0 | 성공 페이지 5 |
-| James Perse | ✅ | 543/545 (100%) | 542/545 (99%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 2·페이지 2 / 429 로 멈춤 2 |
-| Damson Madder | ✅ | 305/306 (100%) | 306/306 (100%) | 혼용률 +0 컬러 +0 | 실패 정보없음 1 / 429 로 멈춤 26 |
-| Vince | ✅ | 362/363 (100%) | 363/363 (100%) | 혼용률 +0 컬러 +0 | 성공 페이지 2 |
-| Velvet | — | 397/398 (100%) | 340/398 (85%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 1·페이지 1 / 429 로 멈춤 2 |
-| Shopbop | ✅ | 571/572 (100%) | 572/572 (100%) | 혼용률 +28 컬러 +28 | 성공 페이지 34 |
-| American Eagle | ✅ | 665/665 (100%) | 665/665 (100%) | 혼용률 +0 컬러 +0 |  |
-| Aerie | ✅ | 416/416 (100%) | 416/416 (100%) | 혼용률 +9 컬러 +9 | 성공 페이지 10·impit 10 |
-| Banana Republic | ✅ | 564/564 (100%) | 564/564 (100%) | 혼용률 +0 컬러 +0 |  |
-| Dickies | ✅ | 261/261 (100%) | 261/261 (100%) | 혼용률 +0 컬러 +0 |  |
-| Goldie | — | 150/150 (100%) | 130/150 (87%) | 혼용률 +0 컬러 +0 |  |
-| Hobbs | ✅ | 356/356 (100%) | 356/356 (100%) | 혼용률 +1 컬러 +0 | 성공 페이지 19 |
-| Jigsaw | ✅ | 382/382 (100%) | 382/382 (100%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 2·페이지 2 |
-| Lucky Brand | ✅ | 147/147 (100%) | 147/147 (100%) | 혼용률 +0 컬러 +0 |  |
-| Nation LTD | ✅ | 525/525 (100%) | 525/525 (100%) | 혼용률 +0 컬러 +0 | 성공 쇼피JSON 7·페이지 7 / 실패 정보없음 1·직접차단 1 / 429 로 멈춤 5 |
+| H&M | — | 0/745 (0%) | 4/745 (1%) | 혼용률 +0 컬러 +0 | 실패 정보없음 10·직접차단 10·보관본없음 10 |
+| Anthropologie | — | 205/700 (29%) | 206/700 (29%) | 혼용률 +9 컬러 +9 | 성공 아카이브 9 / 실패 정보없음 52·직접차단 52·보관본없음 31 |
+| Free People | — | 200/613 (33%) | 187/613 (31%) | 혼용률 +0 컬러 +0 | 실패 정보없음 4·직접차단 4·보관본없음 4 |
+| &Other Stories | — | 168/471 (36%) | 111/471 (24%) | 혼용률 +0 컬러 +0 | 실패 정보없음 2·직접차단 2·보관본없음 2 |
+| Coldwatercreek | — | 74/207 (36%) | 132/207 (64%) | 혼용률 +0 컬러 +0 |  |
+| Addidas | — | 188/514 (37%) | 207/514 (40%) | 혼용률 +1 컬러 +1 | 성공 아카이브 1 / 실패 정보없음 10·직접차단 10·보관본없음 9 |
+| FP Movement | — | 181/402 (45%) | 165/402 (41%) | 혼용률 +0 컬러 +0 |  |
+| Chico's | — | 280/583 (48%) | 281/583 (48%) | 혼용률 +0 컬러 +0 |  |
+| Loft | — | 339/696 (49%) | 368/696 (53%) | 혼용률 +0 컬러 +0 |  |
+| Fatface | — | 225/458 (49%) | 231/458 (50%) | 혼용률 +0 컬러 +0 | 실패 정보없음 2·직접차단 2·보관본없음 2 |
+| Joules | — | 151/305 (50%) | 145/305 (48%) | 혼용률 +0 컬러 +0 |  |
+| Garnet hill | — | 66/128 (52%) | 0/128 (0%) | 혼용률 +0 컬러 +0 |  |
+| Wilson | — | 63/109 (58%) | 90/109 (83%) | 혼용률 +0 컬러 +0 |  |
+| Oysho | — | 293/471 (62%) | 293/471 (62%) | 혼용률 +0 컬러 +0 |  |
+| Reformation | — | 500/800 (63%) | 563/800 (70%) | 혼용률 +16 컬러 +16 | 성공 아카이브 16 / 실패 정보없음 58·직접차단 58·보관본없음 20·아카이브거부 3·아카이브오류 1 |
+| Splendid | — | 316/479 (66%) | 444/479 (93%) | 혼용률 +0 컬러 +0 |  |
+| Arket | — | 201/284 (71%) | 202/284 (71%) | 혼용률 +0 컬러 +0 |  |
+| Lululemon | — | 275/388 (71%) | 285/388 (73%) | 혼용률 +0 컬러 +0 | 실패 정보없음 2·직접차단 2·보관본없음 2 |
+| Everlane | — | 355/474 (75%) | 303/474 (64%) | 혼용률 +0 컬러 +0 |  |
+| Abercrombie & Fitch | — | 167/214 (78%) | 1/214 (0%) | 혼용률 +0 컬러 +0 |  |
+| Mango | — | 600/750 (80%) | 0/750 (0%) | 혼용률 +0 컬러 +0 | 실패 정보없음 8·직접차단 8·보관본없음 8 / 429 로 멈춤 108 |
+| Aritzia | — | 427/532 (80%) | 4/532 (1%) | 혼용률 +0 컬러 +0 | 실패 정보없음 2·직접차단 2·보관본없음 1·아카이브거부 1 |
+| Spanx | — | 63/78 (81%) | 77/78 (99%) | 혼용률 +1 컬러 +1 | 성공 페이지 1 |
+| Club monaco | — | 144/176 (82%) | 68/176 (39%) | 혼용률 +0 컬러 +0 |  |
+| Massimo Dutti | — | 553/670 (83%) | 551/670 (82%) | 혼용률 +0 컬러 +0 |  |
+| Oasis | — | 141/170 (83%) | 170/170 (100%) | 혼용률 +1 컬러 +6 | 성공 페이지 6 |
+| Splits59 | — | 140/167 (84%) | 111/167 (66%) | 혼용률 +0 컬러 +0 |  |
+| Xirena | — | 299/354 (84%) | 303/354 (86%) | 혼용률 +32 컬러 +32 | 성공 쇼피JSON 34·페이지 32·우회 4 / 실패 직접차단 4·보관본없음 2 / 429 로 멈춤 51 |
+| Patagonia | — | 170/198 (86%) | 167/198 (84%) | 혼용률 +0 컬러 +0 |  |
+| Stateside | — | 302/350 (86%) | 293/350 (84%) | 혼용률 +0 컬러 +0 |  |
+| Beyond yoga | — | 214/248 (86%) | 214/248 (86%) | 혼용률 +34 컬러 +33 | 성공 쇼피JSON 35·페이지 32·우회 4 / 실패 직접차단 4 / 429 로 멈춤 32 |
+| Rails | — | 264/305 (87%) | 233/305 (76%) | 혼용률 +1 컬러 +1 | 성공 쇼피JSON 1 |
+| WHBM | — | 384/441 (87%) | 399/441 (90%) | 혼용률 +0 컬러 +0 |  |
+| Cotton citizen | — | 237/272 (87%) | 272/272 (100%) | 혼용률 +3 컬러 +4 | 성공 쇼피JSON 4·페이지 1 |
+| Zara | — | 435/497 (88%) | 432/497 (87%) | 혼용률 +3 컬러 +3 | 성공 아카이브 3 / 실패 정보없음 60·직접차단 60·보관본없음 36·아카이브거부 1 |
+| rouje | — | 199/226 (88%) | 219/226 (97%) | 혼용률 +0 컬러 +0 |  |
+| Good American | — | 614/686 (90%) | 686/686 (100%) | 혼용률 +0 컬러 +0 |  |
+| Michael Stars | — | 224/250 (90%) | 226/250 (90%) | 혼용률 +0 컬러 +0 |  |
+| Lands end | — | 410/455 (90%) | 109/455 (24%) | 혼용률 +0 컬러 +0 |  |
+| Scoth & soda | — | 356/392 (91%) | 389/392 (99%) | 혼용률 +12 컬러 +12 | 성공 쇼피JSON 12·페이지 12 |
+| Prana | — | 95/104 (91%) | 95/104 (91%) | 혼용률 +0 컬러 +0 |  |
+| Alo | — | 229/250 (92%) | 248/250 (99%) | 혼용률 +15 컬러 +16 | 성공 쇼피JSON 16·페이지 16 / 실패 정보없음 1·껍데기 1·아카이브거부 1 |
+| Carlhartt | — | 80/87 (92%) | 1/87 (1%) | 혼용률 +0 컬러 +0 |  |
+| Addison bay | — | 127/138 (92%) | 106/138 (77%) | 혼용률 +1 컬러 +1 | 성공 쇼피JSON 1·페이지 1 |
+| Boden | — | 347/375 (93%) | 242/375 (65%) | 혼용률 +1 컬러 +1 | 성공 쇼피JSON 1·페이지 1 / 실패 정보없음 17·껍데기 17·보관본없음 17 |
+| Ann Taylor | — | 349/377 (93%) | 358/377 (95%) | 혼용률 +0 컬러 +0 |  |
+| Vanessa bruno | — | 251/271 (93%) | 271/271 (100%) | 혼용률 +0 컬러 +0 |  |
+| Project Social T | — | 279/301 (93%) | 301/301 (100%) | 혼용률 +1 컬러 +1 | 성공 쇼피JSON 1 |
+| Outdoorvoices | — | 129/139 (93%) | 123/139 (88%) | 혼용률 +0 컬러 +0 |  |
+| Monrow | — | 203/217 (94%) | 217/217 (100%) | 혼용률 +3 컬러 +3 | 성공 쇼피JSON 3 |
+| Frame | — | 232/246 (94%) | 227/246 (92%) | 혼용률 +0 컬러 +0 |  |
+| Eddie bauer | — | 190/201 (95%) | 178/201 (89%) | 혼용률 +0 컬러 +0 |  |
+| Madewell | ✅ | 72/76 (95%) | 76/76 (100%) | 혼용률 +0 컬러 +0 |  |
+| Eileen fisher | ✅ | 521/549 (95%) | 528/549 (96%) | 혼용률 +0 컬러 +0 |  |
+| Sundry | — | 272/286 (95%) | 250/286 (87%) | 혼용률 +0 컬러 +0 |  |
+| The white company | ✅ | 78/82 (95%) | 82/82 (100%) | 혼용률 +0 컬러 +0 |  |
+| Marine Layer | ✅ | 176/185 (95%) | 185/185 (100%) | 혼용률 +0 컬러 +0 |  |
+| Phase eight | ✅ | 378/397 (95%) | 397/397 (100%) | 혼용률 +22 컬러 +23 | 성공 페이지 23 |
+| English factory | — | 259/272 (95%) | 249/272 (92%) | 혼용률 +0 컬러 +0 |  |
+| Varley | ✅ | 282/296 (95%) | 296/296 (100%) | 혼용률 +1 컬러 +1 | 성공 페이지 1 |
+| Draper James | — | 182/191 (95%) | 171/191 (90%) | 혼용률 +0 컬러 +0 |  |
+| Seasalt cornwall | ✅ | 284/298 (95%) | 295/298 (99%) | 혼용률 +0 컬러 +0 |  |
+| Dickies | ✅ | 244/256 (95%) | 256/256 (100%) | 혼용률 +1 컬러 +1 | 성공 쇼피JSON 1·페이지 1 |
+| Mint velvet | — | 396/414 (96%) | 308/414 (74%) | 혼용률 +1 컬러 +1 | 성공 쇼피JSON 1·페이지 1 |
+| Buck Mason | ✅ | 111/116 (96%) | 115/116 (99%) | 혼용률 +0 컬러 +0 |  |
+| Tuckernuck | ✅ | 372/388 (96%) | 387/388 (100%) | 혼용률 +2 컬러 +3 | 성공 쇼피JSON 3·페이지 1 |
+| Jager | — | 386/402 (96%) | 337/402 (84%) | 혼용률 +357 컬러 +313 | 성공 페이지 164·우회 208 / 실패 직접차단 208·보관본없음 7 |
+| CCC | — | 772/800 (97%) | 463/800 (58%) | 혼용률 +7 컬러 +1 | 성공 쇼피JSON 6·페이지 1 |
+| J.jill | ✅ | 90/93 (97%) | 92/93 (99%) | 혼용률 +0 컬러 +0 |  |
+| Gap | ✅ | 456/471 (97%) | 470/471 (100%) | 혼용률 +0 컬러 +0 |  |
+| Apiece Apart | ✅ | 99/102 (97%) | 101/102 (99%) | 혼용률 +0 컬러 +0 |  |
+| L.L bean | — | 331/341 (97%) | 296/341 (87%) | 혼용률 +0 컬러 +0 |  |
+| Bassike | — | 341/351 (97%) | 1/351 (0%) | 혼용률 +0 컬러 +0 |  |
+| Wrap | ✅ | 365/375 (97%) | 370/375 (99%) | 혼용률 +58 컬러 +60 | 성공 페이지 60 |
+| Evereve | ✅ | 488/500 (98%) | 500/500 (100%) | 혼용률 +8 컬러 +8 | 성공 쇼피JSON 8·페이지 8 |
+| Citizens of Humanity | ✅ | 164/168 (98%) | 168/168 (100%) | 혼용률 +1 컬러 +1 | 성공 쇼피JSON 1·페이지 1 |
+| Greyson | — | 125/128 (98%) | 116/128 (91%) | 혼용률 +0 컬러 +0 |  |
+| Bellerose | — | 173/177 (98%) | 148/177 (84%) | 혼용률 +0 컬러 +0 |  |
+| Z Supply | — | 188/192 (98%) | 171/192 (89%) | 혼용률 +0 컬러 +0 |  |
+| Whitestuff | — | 675/689 (98%) | 370/689 (54%) | 혼용률 +7 컬러 +5 | 성공 페이지 7·impit 7 |
+| Theory | ✅ | 386/394 (98%) | 387/394 (98%) | 혼용률 +0 컬러 +0 |  |
+| Frank & Eileen | ✅ | 298/304 (98%) | 304/304 (100%) | 혼용률 +6 컬러 +6 | 성공 쇼피JSON 6·페이지 6 |
+| Ulla Johnson | ✅ | 300/306 (98%) | 306/306 (100%) | 혼용률 +2 컬러 +2 | 성공 쇼피JSON 2 |
+| Faherty | ✅ | 253/258 (98%) | 257/258 (100%) | 혼용률 +0 컬러 +0 |  |
+| Veronica Beard | ✅ | 312/318 (98%) | 318/318 (100%) | 혼용률 +3 컬러 +4 | 성공 쇼피JSON 4·페이지 4 |
+| Athleta | — | 368/375 (98%) | 349/375 (93%) | 혼용률 +0 컬러 +0 |  |
+| Whistles | ✅ | 216/220 (98%) | 219/220 (100%) | 혼용률 +0 컬러 +0 |  |
+| Sezane | ✅ | 165/168 (98%) | 165/168 (98%) | 혼용률 +0 컬러 +0 |  |
+| Bash | ✅ | 657/667 (99%) | 664/667 (100%) | 혼용률 +3 컬러 +3 | 성공 페이지 3 |
+| La Ligne | ✅ | 269/273 (99%) | 273/273 (100%) | 혼용률 +5 컬러 +5 | 성공 페이지 5 |
+| Ninety Percent | ✅ | 155/157 (99%) | 157/157 (100%) | 혼용률 +0 컬러 +0 |  |
+| ALC | ✅ | 414/419 (99%) | 419/419 (100%) | 혼용률 +0 컬러 +0 |  |
+| Barbour | — | 168/170 (99%) | 16/170 (9%) | 혼용률 +0 컬러 +0 |  |
+| vineyardvines | ✅ | 607/614 (99%) | 612/614 (100%) | 혼용률 +6 컬러 +6 | 성공 페이지 6 |
+| The Great | ✅ | 201/203 (99%) | 201/203 (99%) | 혼용률 +3 컬러 +3 | 성공 쇼피JSON 3·페이지 3 |
+| Monsoon | ✅ | 205/207 (99%) | 207/207 (100%) | 혼용률 +0 컬러 +0 |  |
+| Boldest | ✅ | 135/136 (99%) | 132/136 (97%) | 혼용률 +0 컬러 +0 |  |
+| LNA | ✅ | 290/292 (99%) | 290/292 (99%) | 혼용률 +10 컬러 +10 | 성공 쇼피JSON 10 |
+| Paige | ✅ | 292/294 (99%) | 293/294 (100%) | 혼용률 +0 컬러 +0 | 실패 정보없음 1·직접차단 1·보관본없음 1 / 429 로 멈춤 1 |
+| The upside | — | 170/171 (99%) | 122/171 (71%) | 혼용률 +0 컬러 +0 |  |
+| Rag & bone | ✅ | 174/175 (99%) | 174/175 (99%) | 혼용률 +0 컬러 +0 |  |
+| Thread & supply | — | 348/350 (99%) | 281/350 (80%) | 혼용률 +0 컬러 +0 |  |
+| Lilla P | — | 177/178 (99%) | 146/178 (82%) | 혼용률 +2 컬러 +2 | 성공 쇼피JSON 2·페이지 2 |
+| Sanctuary | ✅ | 424/426 (100%) | 425/426 (100%) | 혼용률 +2 컬러 +2 | 성공 쇼피JSON 2 |
+| Sessun | — | 219/220 (100%) | 0/220 (0%) | 혼용률 +2 컬러 +0 | 성공 페이지 2 |
+| James Perse | ✅ | 543/545 (100%) | 542/545 (99%) | 혼용률 +0 컬러 +0 |  |
+| Damson Madder | ✅ | 289/290 (100%) | 290/290 (100%) | 혼용률 +1 컬러 +1 | 성공 쇼피JSON 1·페이지 1 |
+| Hobbs | ✅ | 361/362 (100%) | 362/362 (100%) | 혼용률 +11 컬러 +11 | 성공 페이지 11 |
+| Vince | ✅ | 364/365 (100%) | 365/365 (100%) | 혼용률 +2 컬러 +2 | 성공 페이지 2 |
+| Velvet | — | 397/398 (100%) | 340/398 (85%) | 혼용률 +0 컬러 +0 |  |
+| Aerie | ✅ | 413/414 (100%) | 413/414 (100%) | 혼용률 +12 컬러 +12 | 성공 페이지 12·impit 12 |
+| Banana Republic | ✅ | 579/580 (100%) | 580/580 (100%) | 혼용률 +4 컬러 +5 | 성공 페이지 5 |
+| American Eagle | ✅ | 664/665 (100%) | 665/665 (100%) | 혼용률 +7 컬러 +7 | 성공 페이지 7·impit 7 |
+| Goldie | — | 128/128 (100%) | 93/128 (73%) | 혼용률 +2 컬러 +2 | 성공 쇼피JSON 2 |
+| Jigsaw | ✅ | 385/385 (100%) | 385/385 (100%) | 혼용률 +5 컬러 +5 | 성공 쇼피JSON 5·페이지 5 |
+| Nation LTD | ✅ | 542/542 (100%) | 542/542 (100%) | 혼용률 +17 컬러 +17 | 성공 쇼피JSON 17·페이지 9 |
 | Nylora | — | 238/238 (100%) | 50/238 (21%) | 혼용률 +0 컬러 +0 |  |
-| Oak + Fort | — | 340/340 (100%) | 316/340 (93%) | 혼용률 +0 컬러 +0 |  |
-| Old Navy | ✅ | 683/683 (100%) | 674/683 (99%) | 혼용률 +0 컬러 +0 | 성공 우회 1 / 실패 직접차단 1 |
-| Gymshark | ✅ | 241/241 (100%) | 241/241 (100%) | 혼용률 +2 컬러 +0 | 성공 페이지 10 |
-| Vuori | ✅ | 219/219 (100%) | 219/219 (100%) | 혼용률 +1 컬러 +0 | 성공 페이지 19 |
-| Zara | ✅ | 498/498 (100%) | 495/498 (99%) | 혼용률 +0 컬러 +0 | 실패 정보없음 1·직접차단 1 |
+| Oak + Fort | — | 340/340 (100%) | 316/340 (93%) | 혼용률 +1 컬러 +1 | 성공 쇼피JSON 1·페이지 1 |
+| Old Navy | ✅ | 690/690 (100%) | 665/690 (96%) | 혼용률 +19 컬러 +13 | 성공 페이지 18·우회 1 / 실패 직접차단 1 |
+| Gymshark | ✅ | 262/262 (100%) | 262/262 (100%) | 혼용률 +68 컬러 +68 | 성공 페이지 68 |
+| Vuori | ✅ | 219/219 (100%) | 219/219 (100%) | 혼용률 +1 컬러 +1 | 성공 페이지 1 |
 
-## 상품 상세(설명·디테일·사진 전부·컬러 전부) — 이번 실행에서 읽은 브랜드 80개
+## 상품 상세(설명·디테일·사진 전부·컬러 전부) — 이번 실행에서 읽은 브랜드 51개
 
-별도 저장 칸(detail:<site>)에 쌓인다. 상품 수 대비 — 설명 22232 · 디테일 16580 · 사진 21134 · 컬러 전부 13053 / 29183
+별도 저장 칸(detail:<site>)에 쌓인다. 상품 수 대비 — 설명 16436 · 디테일 11010 · 사진 16333 · 컬러 전부 12604 / 19339
 
 | 브랜드 | 상품 | 설명 | 디테일 | 사진 | 컬러 전부 | 이번 +N | 가드(설명 보류·글머리표 뺌) | 저장 크기 |
 |---|---:|---:|---:|---:|---:|---:|---|---:|
-| CCC | 800 | 690 | 240 | 678 | 0 | +5 | 0·0 | 739KB |
-| Reformation | 800 | 418 | 415 | 401 | 0 | +0 | 0·0 | 628KB |
-| Anthropologie | 700 | 214 | 213 | 214 | 214 | +0 | 0·0 | 290KB |
-| Loft | 696 | 34 | 33 | 34 | 32 | +0 | 0·0 | 37KB |
-| Whitestuff | 684 | 556 | 555 | 556 | 0 | +2 | 0·0 | 357KB |
-| Old Navy | 683 | 678 | 157 | 677 | 674 | +0 | 0·0 | 1223KB |
-| Bash | 664 | 660 | 656 | 656 | 656 | +1 | 0·0 | 994KB |
-| Gestuz | 652 | 7 | 4 | 9 | 9 | +0 | 0·0 | 62KB |
-| vineyardvines | 608 | 493 | 548 | 496 | 492 | +1 | 0·0 | 608KB |
-| Free People | 607 | 107 | 106 | 107 | 106 | +0 | 0·0 | 170KB |
-| Chico's | 595 | 202 | 98 | 202 | 201 | +0 | 0·0 | 328KB |
-| Shopbop | 572 | 90 | 90 | 90 | 90 | +2 | 0·0 | 203KB |
-| Nike | 557 | 557 | 557 | 553 | 543 | +20 | 0·0 | 615KB |
-| Eileen fisher | 549 | 531 | 530 | 528 | 0 | +3 | 0·0 | 890KB |
-| J.mclaughlin | 527 | 266 | 266 | 266 | 0 | +1 | 0·0 | 176KB |
-| Nation LTD | 525 | 513 | 244 | 512 | 472 | +7 | 0·0 | 679KB |
-| Addidas | 519 | 188 | 121 | 173 | 173 | +32 | 0·0 | 391KB |
-| Evereve | 499 | 470 | 335 | 471 | 441 | +2 | 0·0 | 535KB |
-| Cotton on | 482 | 460 | 482 | 0 | 0 | +0 | 0·0 | 316KB |
-| Everlane | 476 | 462 | 191 | 465 | 0 | +3 | 0·0 | 600KB |
-| Gap | 472 | 471 | 360 | 471 | 471 | +0 | 0·0 | 919KB |
-| Frank & Eileen | 462 | 457 | 340 | 457 | 444 | +1 | 0·0 | 747KB |
-| Me+Em | 455 | 449 | 453 | 453 | 453 | +1 | 0·0 | 350KB |
-| Lands end | 455 | 60 | 57 | 60 | 0 | +18 | 0·0 | 65KB |
-| Fatface | 454 | 178 | 178 | 178 | 178 | +0 | 0·0 | 220KB |
-| WHBM | 439 | 394 | 137 | 393 | 394 | +167 | 0·0 | 434KB |
-| Sweaty betty | 424 | 361 | 361 | 361 | 0 | +3 | 0·0 | 364KB |
-| ALC | 420 | 414 | 248 | 414 | 404 | +2 | 0·0 | 490KB |
-| Aerie | 416 | 416 | 416 | 416 | 416 | +3 | 0·0 | 287KB |
-| Mint velvet | 415 | 313 | 0 | 404 | 0 | +10 | 0·0 | 516KB |
-| Jager | 402 | 402 | 400 | 402 | 0 | +5 | 0·0 | 1631KB |
-| FP Movement | 402 | 132 | 132 | 132 | 129 | +0 | 0·0 | 237KB |
-| Phase eight | 398 | 398 | 398 | 398 | 398 | +14 | 0·0 | 1092KB |
-| Theory | 394 | 394 | 387 | 387 | 15 | +0 | 0·0 | 532KB |
-| Tuckernuck | 388 | 387 | 382 | 387 | 377 | +2 | 0·0 | 655KB |
-| Athleta | 383 | 383 | 329 | 357 | 357 | +15 | 0·0 | 461KB |
-| Jigsaw | 382 | 382 | 220 | 382 | 353 | +2 | 0·0 | 388KB |
-| Lululemon | 381 | 25 | 0 | 25 | 25 | +0 | 0·0 | 38KB |
-| Boden | 377 | 348 | 247 | 347 | 0 | +2 | 0·0 | 534KB |
-| Ann Taylor | 377 | 32 | 19 | 32 | 18 | +0 | 0·0 | 40KB |
-| Vince | 363 | 363 | 0 | 363 | 363 | +1 | 0·0 | 393KB |
-| Hobbs | 356 | 356 | 356 | 355 | 356 | +19 | 0·0 | 839KB |
-| Wrap | 356 | 356 | 351 | 0 | 0 | +0 | 0·0 | 211KB |
-| Bassike | 351 | 345 | 345 | 345 | 0 | +18 | 0·0 | 663KB |
-| L.L bean | 338 | 302 | 301 | 301 | 0 | +24 | 0·0 | 714KB |
-| Ulla Johnson | 307 | 297 | 0 | 297 | 297 | +1 | 0·0 | 468KB |
-| Poetry | 303 | 303 | 299 | 0 | 0 | +0 | 0·0 | 177KB |
-| Seasalt cornwall | 297 | 278 | 265 | 261 | 0 | +2 | 0·0 | 258KB |
-| Varley | 297 | 297 | 0 | 297 | 297 | +20 | 0·0 | 210KB |
-| LNA | 284 | 284 | 0 | 284 | 279 | +0 | 0·0 | 276KB |
-| Cotton citizen | 275 | 169 | 167 | 169 | 167 | +10 | 0·0 | 315KB |
-| Vanessa bruno | 271 | 206 | 200 | 227 | 0 | +0 | 0·0 | 238KB |
-| Alo | 254 | 247 | 4 | 247 | 247 | +46 | 0·0 | 411KB |
-| Beyond yoga | 245 | 244 | 233 | 244 | 240 | +0 | 0·0 | 227KB |
-| Gymshark | 241 | 241 | 161 | 241 | 0 | +9 | 0·0 | 384KB |
-| La Ligne | 238 | 218 | 218 | 218 | 216 | +0 | 0·0 | 534KB |
-| On | 232 | 231 | 231 | 231 | 231 | +1 | 0·0 | 326KB |
-| Leset | 230 | 226 | 89 | 226 | 210 | +2 | 0·0 | 386KB |
-| Sessun | 222 | 222 | 222 | 222 | 0 | +4 | 0·0 | 200KB |
-| Monsoon | 220 | 220 | 220 | 220 | 0 | +2 | 0·0 | 384KB |
-| Vuori | 219 | 219 | 219 | 219 | 219 | +19 | 0·0 | 614KB |
-| J crew | 217 | 108 | 107 | 108 | 108 | +0 | 0·0 | 132KB |
-| Coldwatercreek | 207 | 207 | 206 | 206 | 0 | +11 | 0·0 | 146KB |
-| Whistles | 192 | 181 | 181 | 181 | 180 | +1 | 0·0 | 644KB |
-| Rag & bone | 187 | 187 | 187 | 187 | 0 | +0 | 0·0 | 378KB |
-| Bellerose | 177 | 177 | 175 | 177 | 0 | +0 | 0·0 | 436KB |
-| Lilla P | 177 | 177 | 18 | 177 | 176 | +0 | 0·0 | 289KB |
-| Citizens of Humanity | 171 | 171 | 99 | 171 | 168 | +2 | 0·0 | 268KB |
-| Club monaco | 171 | 147 | 146 | 171 | 0 | +1 | 0·0 | 184KB |
-| Oasis | 171 | 171 | 171 | 171 | 171 | +3 | 0·0 | 493KB |
-| Barbour | 170 | 170 | 170 | 170 | 0 | +0 | 0·0 | 220KB |
-| Addison bay | 138 | 138 | 0 | 138 | 136 | +1 | 0·0 | 246KB |
-| Boldest | 136 | 136 | 0 | 136 | 132 | +1 | 0·0 | 74KB |
-| Garnet hill | 125 | 121 | 108 | 121 | 0 | +6 | 0·0 | 159KB |
-| Buck Mason | 115 | 107 | 93 | 107 | 106 | +1 | 0·0 | 130KB |
-| Apiece Apart | 102 | 100 | 0 | 100 | 99 | +0 | 0·0 | 131KB |
-| J.jill | 94 | 94 | 0 | 94 | 0 | +23 | 0·0 | 37KB |
-| Carlhartt | 88 | 83 | 82 | 82 | 0 | +0 | 0·0 | 115KB |
-| Spanx | 79 | 78 | 0 | 78 | 78 | +9 | 0·0 | 171KB |
-| Madewell | 76 | 63 | 51 | 48 | 42 | +2 | 0·0 | 55KB |
+| CCC | 800 | 695 | 241 | 683 | 0 | +7 | 0·0 | 748KB |
+| Reformation | 800 | 418 | 415 | 401 | 0 | +0 | 0·0 | 629KB |
+| Anthropologie | 700 | 224 | 224 | 224 | 224 | +0 | 0·0 | 313KB |
+| Old Navy | 690 | 667 | 196 | 666 | 664 | +13 | 0·0 | 1220KB |
+| Whitestuff | 689 | 559 | 558 | 559 | 0 | +5 | 0·0 | 359KB |
+| Bash | 667 | 663 | 659 | 659 | 659 | +3 | 0·0 | 999KB |
+| American Eagle | 665 | 665 | 665 | 665 | 665 | +7 | 0·0 | 434KB |
+| vineyardvines | 614 | 499 | 554 | 502 | 498 | +6 | 0·0 | 616KB |
+| Banana Republic | 580 | 580 | 260 | 580 | 580 | +5 | 0·0 | 881KB |
+| Nation LTD | 542 | 530 | 252 | 529 | 489 | +17 | 0·0 | 703KB |
+| Addidas | 514 | 201 | 139 | 185 | 183 | +0 | 0·0 | 464KB |
+| Evereve | 500 | 470 | 337 | 471 | 441 | +8 | 0·0 | 543KB |
+| Zara | 497 | 353 | 37 | 353 | 353 | +0 | 0·0 | 816KB |
+| Sanctuary | 426 | 303 | 423 | 423 | 414 | +2 | 0·0 | 558KB |
+| Aerie | 414 | 413 | 413 | 413 | 413 | +12 | 0·0 | 292KB |
+| Mint velvet | 414 | 309 | 0 | 401 | 0 | +1 | 0·0 | 518KB |
+| Jager | 402 | 395 | 393 | 395 | 0 | +372 | 0·0 | 1650KB |
+| Phase eight | 397 | 353 | 353 | 353 | 353 | +23 | 0·0 | 1138KB |
+| Scoth & soda | 392 | 360 | 347 | 362 | 351 | +12 | 0·0 | 442KB |
+| Tuckernuck | 388 | 388 | 383 | 388 | 378 | +3 | 0·0 | 659KB |
+| Jigsaw | 385 | 385 | 224 | 385 | 357 | +5 | 0·0 | 394KB |
+| Wrap | 375 | 375 | 370 | 0 | 0 | +60 | 0·0 | 243KB |
+| Boden | 375 | 340 | 250 | 340 | 0 | +1 | 0·0 | 534KB |
+| Vince | 365 | 365 | 0 | 365 | 365 | +2 | 0·0 | 395KB |
+| Hobbs | 362 | 330 | 330 | 328 | 330 | +11 | 0·0 | 860KB |
+| Xirena | 354 | 198 | 129 | 198 | 196 | +32 | 0·0 | 306KB |
+| Oak + Fort | 340 | 339 | 334 | 339 | 326 | +1 | 0·0 | 572KB |
+| Veronica Beard | 318 | 241 | 140 | 241 | 239 | +4 | 0·0 | 437KB |
+| Ulla Johnson | 306 | 294 | 0 | 294 | 294 | +1 | 0·0 | 469KB |
+| Rails | 305 | 281 | 45 | 281 | 0 | +1 | 0·0 | 299KB |
+| Frank & Eileen | 304 | 293 | 231 | 293 | 284 | +6 | 0·0 | 756KB |
+| Project Social T | 301 | 297 | 27 | 297 | 293 | +1 | 0·0 | 395KB |
+| Varley | 296 | 290 | 0 | 290 | 290 | +1 | 0·0 | 211KB |
+| LNA | 292 | 292 | 0 | 292 | 287 | +10 | 0·0 | 285KB |
+| Damson Madder | 290 | 264 | 140 | 264 | 255 | +1 | 0·0 | 695KB |
+| La Ligne | 273 | 243 | 243 | 243 | 241 | +5 | 0·0 | 539KB |
+| Cotton citizen | 272 | 162 | 160 | 162 | 160 | +4 | 0·0 | 321KB |
+| Gymshark | 262 | 240 | 135 | 240 | 0 | +68 | 0·0 | 467KB |
+| Dickies | 256 | 256 | 187 | 256 | 256 | +1 | 0·0 | 400KB |
+| Alo | 250 | 241 | 15 | 241 | 241 | +16 | 0·0 | 427KB |
+| Beyond yoga | 248 | 202 | 196 | 202 | 199 | +34 | 0·0 | 256KB |
+| Sessun | 220 | 219 | 219 | 219 | 0 | +2 | 0·0 | 201KB |
+| Vuori | 219 | 207 | 207 | 207 | 207 | +1 | 0·0 | 615KB |
+| Monrow | 217 | 106 | 178 | 213 | 203 | +3 | 0·0 | 219KB |
+| The Great | 203 | 190 | 104 | 190 | 184 | +3 | 0·0 | 401KB |
+| Lilla P | 178 | 178 | 20 | 178 | 177 | +2 | 0·2 | 293KB |
+| Oasis | 170 | 167 | 167 | 167 | 167 | +6 | 0·0 | 505KB |
+| Citizens of Humanity | 168 | 167 | 98 | 167 | 164 | +1 | 0·0 | 270KB |
+| Addison bay | 138 | 138 | 0 | 138 | 136 | +1 | 0·0 | 249KB |
+| Goldie | 128 | 14 | 12 | 14 | 11 | +2 | 0·0 | 259KB |
+| Spanx | 78 | 77 | 0 | 77 | 77 | +1 | 0·0 | 171KB |
 
 <details><summary>가드가 뺀 글(브랜드 대부분에 똑같이 붙은 글 — 사이트 공통 문구로 보고 저장하지 않음)</summary>
 
-- Garnet hill · 글머리표 — imported
+- Lilla P · 글머리표 — model is 5 10 and wearing a size small
 
 </details>
 
@@ -266,278 +224,156 @@ ALC · Aerie · American Eagle · Apiece Apart · Banana Republic · Bash · Bey
 
 차단 화면은 아닌데 카탈로그 상품명이 화면 글에 없어 '사이트 미표기(none)'로 적지 않은 페이지.
 
-- ALO Softsculpt Bra Tank - Black — https://www.aloyoga.com/products/w9614r-soft-sculpt-bra-tank-black
+- Airlift High-Waist 7/8 Line Up Legging - Taupe — https://www.aloyoga.com/products/w51154r-airlift-high-waist-7-8-line-up-legging-taupe
   > ALO / Yoga leggings, clothes, and accessories for studio to street · ALO / Yoga leggings, clothes, and accessories for studio to street Skip to content ENJOY COMPLIMENTARY SHIPPING & RETURNS NO TIME L
-- Woman in a short-sleeve green sequin shift dress. — https://www.anntaylor.com/new-arrivals/trends-to-try/cata7000090/
-  >  · 30% OFF YOUR PURCHASE > SHOP NOW TODAY ONLY! EXTRA 70% OFF SALE STYLES > SHOP NOW FREE SHIPPING WITH ORDERS OF $150+! true Order Status Order Status My Account Sign In Sign Up Wallet Track An Order
-- Stack of folded sweaters in mint, cream and green tied with  — https://www.anntaylor.com/new-arrivals/the-gift-shop/cat4730013/
-  >  · 30% OFF YOUR PURCHASE > SHOP NOW TODAY ONLY! EXTRA 70% OFF SALE STYLES > SHOP NOW FREE SHIPPING WITH ORDERS OF $150+! true Order Status Order Status My Account Sign In Sign Up Wallet Track An Order
-- Knit High-Waist Salana Wide Leg Pant - Black — https://www.aloyoga.com/products/w51262r-knit-high-waist-salana-wide-leg-pant-black
-  > ALO / Yoga leggings, clothes, and accessories for studio to street · ALO / Yoga leggings, clothes, and accessories for studio to street Skip to content ENJOY COMPLIMENTARY SHIPPING & RETURNS NO TIME L
-- Woman in a short-sleeve green sequin shift dress. — https://www.anntaylor.com/clothing/all-clothing/cat3630020/
-  >  · 30% OFF YOUR PURCHASE > SHOP NOW TODAY ONLY! EXTRA 70% OFF SALE STYLES > SHOP NOW FREE SHIPPING WITH ORDERS OF $150+! true Order Status Order Status My Account Sign In Sign Up Wallet Track An Order
-- Two women in a green bow blouse with wide-leg trousers and a — https://www.anntaylor.com/new-arrivals/all-new-arrivals/cata00008/
-  >  · 30% OFF YOUR PURCHASE > SHOP NOW TODAY ONLY! EXTRA 70% OFF SALE STYLES > SHOP NOW FREE SHIPPING WITH ORDERS OF $150+! true Order Status Order Status My Account Sign In Sign Up Wallet Track An Order
-- Woman in a black blazer, white shirt and black leather trous — https://www.anntaylor.com/work/all-work/cat4190020/
-  >  · 30% OFF YOUR PURCHASE > SHOP NOW TODAY ONLY! EXTRA 70% OFF SALE STYLES > SHOP NOW FREE SHIPPING WITH ORDERS OF $150+! true Order Status Order Status My Account Sign In Sign Up Wallet Track An Order
-- Woman in a black faux-fur jacket and a sequin maxi skirt. — https://www.anntaylor.com/new-arrivals/the-social-shop/cat5550004/
-  >  · 30% OFF YOUR PURCHASE > SHOP NOW TODAY ONLY! EXTRA 70% OFF SALE STYLES > SHOP NOW FREE SHIPPING WITH ORDERS OF $150+! true Order Status Order Status My Account Sign In Sign Up Wallet Track An Order
-- Woman in a green ribbed turtleneck midi dress with a black b — https://www.anntaylor.com/new-arrivals/shop-by-shade/cat5310001/
-  >  · 30% OFF YOUR PURCHASE > SHOP NOW TODAY ONLY! EXTRA 70% OFF SALE STYLES > SHOP NOW FREE SHIPPING WITH ORDERS OF $150+! true Order Status Order Status My Account Sign In Sign Up Wallet Track An Order
-- points icon — https://www.anntaylor.com/stylerewards
-  >  · 30% OFF YOUR PURCHASE > SHOP NOW TODAY ONLY! EXTRA 70% OFF SALE STYLES > SHOP NOW FREE SHIPPING WITH ORDERS OF $150+! true Order Status Order Status My Account Sign In Sign Up Wallet Track An Order
-- Black satin slingback heels with rosette detail. — https://www.anntaylor.com/shoes/all-shoes/cata000020/
-  >  · 30% OFF YOUR PURCHASE > SHOP NOW TODAY ONLY! EXTRA 70% OFF SALE STYLES > SHOP NOW FREE SHIPPING WITH ORDERS OF $150+! true Order Status Order Status My Account Sign In Sign Up Wallet Track An Order
-- Green and navy plaid sequin clutch with a gold chain strap. — https://www.anntaylor.com/accessories/belts-handbags/cat1860024/
-  >  · 30% OFF YOUR PURCHASE > SHOP NOW TODAY ONLY! EXTRA 70% OFF SALE STYLES > SHOP NOW FREE SHIPPING WITH ORDERS OF $150+! true Order Status Order Status My Account Sign In Sign Up Wallet Track An Order
-
-## 혼용률이 엇갈린 상품 (34)
-
-지금 페이지에서 읽은 값이 이미 있던 값과 다르다. 보관본 값이었으면 지금 페이지 값으로 바꿨고(바꿈),
-지금 페이지에서 읽었던 값이면 그대로 뒀다(유지).
-
-| 브랜드 | 상품 | 있던 값 | 지금 페이지 | 처리 |
-|---|---|---|---|---|
-| Bassike | https://www.bassike.com/products/tailored-pant-ss26wfb68-black | Polyester 57% / Wool 24% / Viscose 15% / Elastane 4% | Polyester 57% / Wool 24% / Viscose 15% / Elastane 4% ‖ Viscose 100% | 유지 |
-| Bassike | https://www.bassike.com/products/relaxed-minimal-pant-ss26wfb146-black | Polyester 77% / Viscose 18% / Elastane 5% / Cotton 100% | Polyester 77% / Viscose 18% / Elastane 5% ‖ Viscose 100% | 유지 |
-| Bassike | https://www.bassike.com/products/crushed-cotton-layered-pant-pc26wfb89-soft-pink | Cotton 98% | Cotton 100% | 유지 |
-| Bassike | https://www.bassike.com/products/worn-canvas-pleat-pant-aw26wfb02-washed-tan | Cotton 98% | Cotton 100% | 유지 |
-| Bassike | https://www.bassike.com/products/pleated-check-pant-aw26wfb30-brown-ink | Wool 65% / Polyester 35% | Wool 65% / Polyester 35% ‖ Viscose 100% | 유지 |
-| Bassike | https://www.bassike.com/products/tailored-pant-aw26wfb63-charcoal | Polyester 60% / Wool 22% / Viscose 18% / Cotton 100% | Polyester 60% / Wool 22% / Viscose 18% ‖ Viscose 100% | 유지 |
-| Bassike | https://www.bassike.com/products/leather-zip-off-pant-aw26wfb22-black | Polyester 100% | Leather 100% ‖ Polyester 100% | 유지 |
-| Bassike | https://www.bassike.com/products/fleece-barrel-leg-trackpant-aw26wfb04-ecru | Cotton 98% | Cotton 100% | 유지 |
-| Bassike | https://www.bassike.com/products/pleated-check-short-aw26wfb40-tan-orange | Wool 65% / Polyester 35% | Wool 65% / Polyester 35% ‖ Viscose 100% | 유지 |
-| Bassike | https://www.bassike.com/products/tab-detail-twill-pant-aw26wfb11-ecru | Cotton 98% | Cotton 100% | 유지 |
-| Bassike | https://www.bassike.com/products/wide-leg-pant-aw26wfb10-grey | Cotton 98% | Cotton 100% | 유지 |
-| J.jill | https://www.jjill.com/product/french-terry-striped-top-354091?color=BZ3 | Cotton 60% / Lyocell 40% | Cotton 60% / Modal 40% | 유지 |
-| J.jill | https://www.jjill.com/product/fit-progress-knit-polo?color=801 | Cotton 95% | Cotton 95% / Elastane 5% | 유지 |
-| J.jill | https://www.jjill.com/product/placed-stripe-top-357281?color=BZ1 | Cotton 60% / Lyocell 40% | Cotton 60% / Modal 40% | 유지 |
-| J.jill | https://www.jjill.com/product/solstice-midi-dress-316611s-1?color=A93 | Cashmere 100% | Polyester 100% | 유지 |
-| J.jill | https://www.jjill.com/product/we-smooth-fit-classic-slim-leg-pants?color=780 | Cashmere 100% | Viscose 87% / Elastane 13% | 유지 |
-| J.jill | https://www.jjill.com/product/soft-knit-herringbone-pants-360901?color=CN5 | Cashmere 100% | Polyester 75% / Viscose 24% / Elastane 1% | 유지 |
-| Old Navy | https://oldnavy.gap.com/my-account/sign-in | Cotton 100% | Cashmere 100% | 유지 |
-| Whitestuff | https://www.whitestuff.com/p/8590/447980-ember-rib-polo/DK_BROWN | Cotton 97% / Elastane 3% ‖ Cotton 100% | Cotton 97% / Elastane 3% | 유지 |
-| Hobbs | https://www.hobbs.com/us/product/gwen-satin-blouse/0226-6616-9934L00-FIG-PURPLE.html | Lyocell 100% | Lyocell Lenzing Tm 100% | 유지 |
-| Hobbs | https://www.hobbs.com/us/product/gwen-satin-blouse/0226-6616-9934L00-DARK-FIR-GREEN.html | Lyocell 100% | Lyocell Lenzing Tm 100% | 유지 |
-| Hobbs | https://www.hobbs.com/us/product/annabella-trim-detailed-dress/0226-5704-1185L00-IVORY-MIDNIGHT.html | Lyocell 69% / Linen 16% / Polyamide 15% | Lyocell Lenzing Tm 69% / Linen 16% / Polyamide 15% | 유지 |
-| L.L bean | https://global.llbean.com/llb/shop/121636.html | Cotton 100% | Polyester 48% / Nylon 43% / Elastane 9% ‖ Polyester 100% | 유지 |
-| L.L bean | https://global.llbean.com/llb/shop/88650.html | Cotton 100% | Cotton 96% / Elastane 4% | 유지 |
-| L.L bean | https://global.llbean.com/llb/shop/5865250.html | Cotton 52% / Lyocell 45% | Cotton 52% / Lyocell 45% / Elastane 3% | 유지 |
-| Me+Em | https://www.meandem.com/us/satin-pintuck-detail-wide-leg-jumpsuit-black | Triacetate 82% / Polyester 18% | Triacetate 82% / Polyester 18% ‖ Viscose 100% | 유지 |
-| Nation LTD | https://nation.la/collections/new-dresses/products/annika-dress-jet-black | Polyester 48% / Lyocell 48% / Elastane 4% | Polyester 48% / Modal 48% / Elastane 4% | 유지 |
-| Shopbop | https://www.shopbop.com/andie-dual-waist-sweatpant-splits59/vp/v=1/1510876340.htm | Modal 95% / Elastane 5% ‖ Nylon 62% / Elastane 38% | Modal 95% / Elastane 5% | 유지 |
-| Shopbop | https://www.shopbop.com/camden-dress-le-bop/vp/v=1/1570016587.htm | Viscose 68% / Nylon 27% / Elastane 5% ‖ Cotton 100% | Viscose 68% / Nylon 27% / Elastane 5% | 유지 |
-| On | https://www.on.com/en-us/products/parachute-pants-w-1wg3194/womens/antler-black-apparel-1WG31945610 | Nylon 100% ‖ Polyester 100% | Nylon 100% | 유지 |
-| Sweaty betty | https://www.sweatybetty.com/us/shop/tops/long-sleeve-tops/breathe-easy-mesh-long-sleeve-tee-SB9911_HeritageBlue.html | Polyester 91% / Elastane 9% ‖ Polyester 93% / Elastane 7% | Polyester 91% / Elastane 9% | 유지 |
-| Sweaty betty | https://www.sweatybetty.com/us/shop/tops/vests/breathe-easy-mesh-run-tank-SB9895_BrackenGreen.html | Polyester 91% / Elastane 9% ‖ Polyester 93% / Elastane 7% | Polyester 91% / Elastane 9% | 유지 |
-| Gymshark | https://row.gymshark.com/products/gymshark-power-oversized-t-shirt-ss-tops-white-aw26 | Cotton 64% / Polyester 33% / Elastane 3% ‖ Cotton 100% | Cotton 64% / Polyester 33% / Elastane 3% | 유지 |
-| Varley | https://www.varley.com/products/floris-wide-leg-pant-32?variant=44801292075181&color=Decadent%20Chocolate&size=XXS | Polyester 100% | Viscose 42% / Polyester 30% / Nylon 20% / Lyocell 8% | 유지 |
+- Campania Cross-back Bikini Top-Bright Cobalt Geo Spectacle — https://us.boden.com/products/women-campania-cross-back-bikini-top-bright-cobalt-geo-spectacle-s0466blu
+  > Boden Clothing for Women and Children
+ / Boden USA · Boden Clothing for Women and Children / Boden USA Skip to content Translation missing: en.accessibility.skip_to_chatbot Free, tracked shipping over
+- Fitted Ponte Shirt-Navy — https://us.boden.com/products/women-fitted-ponte-shirt-navy-t2324nav
+  > Boden Clothing for Women and Children
+ / Boden USA · Boden Clothing for Women and Children / Boden USA Skip to content Translation missing: en.accessibility.skip_to_chatbot Free, tracked shipping over
+- Cutaway Collar Shirt-Ivory, Blue Wide Breton Stripe — https://us.boden.com/products/women-cutaway-collar-shirt-ivory-blue-wide-breton-stripe-t2274dbl
+  > Boden Clothing for Women and Children
+ / Boden USA · Boden Clothing for Women and Children / Boden USA Skip to content Translation missing: en.accessibility.skip_to_chatbot Free, tracked shipping over
+- Campania Cross-back Bikini Top-Navy Rainbow Stripe — https://us.boden.com/products/women-campania-cross-back-bikini-top-navy-rainbow-stripe-s0466mul
+  > Boden Clothing for Women and Children
+ / Boden USA · Boden Clothing for Women and Children / Boden USA Skip to content Translation missing: en.accessibility.skip_to_chatbot Free, tracked shipping over
+- Sienna Cotton Shirt-Pink Heather, Bohemia Stamp — https://us.boden.com/products/women-sienna-cotton-shirt-pink-heather-bohemia-stamp-t2164mix
+  > Boden Clothing for Women and Children
+ / Boden USA · Boden Clothing for Women and Children / Boden USA Skip to content Translation missing: en.accessibility.skip_to_chatbot Free, tracked shipping over
+- Rhodes Cup Sized Bikini Top-Highland Green, Ivory Stripe — https://us.boden.com/products/women-rhodes-cup-sized-bikini-top-highland-green-ivory-stripe-s0377gad
+  > Boden Clothing for Women and Children
+ / Boden USA · Boden Clothing for Women and Children / Boden USA Skip to content Translation missing: en.accessibility.skip_to_chatbot Free, tracked shipping over
+- Sienna Cropped Cotton Shirt-Blue, Red Wide Stripe — https://us.boden.com/products/women-sienna-cropped-cotton-shirt-blue-red-wide-stripe-t2167mbl
+  > Boden Clothing for Women and Children
+ / Boden USA · Boden Clothing for Women and Children / Boden USA Skip to content Translation missing: en.accessibility.skip_to_chatbot Free, tracked shipping over
+- Georgia Jersey Midi Dress-Royal Red, Paisley Elegance — https://us.boden.com/products/women-georgia-jersey-midi-dress-royal-red-paisley-elegance-d1134red
+  > Boden Clothing for Women and Children
+ / Boden USA · Boden Clothing for Women and Children / Boden USA Skip to content Translation missing: en.accessibility.skip_to_chatbot Free, tracked shipping over
+- Callie Ottoman Short Dress-Navy — https://us.boden.com/products/women-callie-ottoman-short-dress-navy-d1934nav
+  > Boden Clothing for Women and Children
+ / Boden USA · Boden Clothing for Women and Children / Boden USA Skip to content Translation missing: en.accessibility.skip_to_chatbot Free, tracked shipping over
+- Jersey Wrap Dress-Navy — https://us.boden.com/products/women-jersey-wrap-dress-navy-d1932nav
+  > Boden Clothing for Women and Children
+ / Boden USA · Boden Clothing for Women and Children / Boden USA Skip to content Translation missing: en.accessibility.skip_to_chatbot Free, tracked shipping over
+- Marla Ottoman Short Dress-Navy — https://us.boden.com/products/women-marla-ottoman-short-dress-navy-d1933nav
+  > Boden Clothing for Women and Children
+ / Boden USA · Boden Clothing for Women and Children / Boden USA Skip to content Translation missing: en.accessibility.skip_to_chatbot Free, tracked shipping over
 
 ## 웹 아카이브 층
 
-조회 250/250개(브랜드당 40) · 요청 365회 · 429 0 · 5xx 0 · 네트워크 오류 19 · 쿼리 포함 주소로만 찾은 것 0
+조회 188/250개(브랜드당 40) · 요청 283회 · 429 0 · 5xx 0 · 네트워크 오류 13 · 쿼리 포함 주소로만 찾은 것 2
 
 | 브랜드 | 시도 상품 | 혼용률(지금 페이지) | 혼용률(보관본) | 보관본 없음 | 보관본 거부 | 주소 거부 | 아카이브 오류 | 상한·최근 물음 | 걸린 시간 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Mango | 718 | 0 | 0 | 8 | 0 | 0 | 0 | 0 | 130s |
-| Anthropologie | 510 | 0 | 10 | 29 | 1 | 1 | 0 | 469 | 1126s |
-| Free People | 434 | 0 | 12 | 17 | 0 | 24 | 0 | 381 | 1044s |
-| Loft | 382 | 0 | 0 | 0 | 0 | 0 | 0 | 365 | 39s |
-| Addidas | 374 | 30 | 6 | 31 | 3 | 12 | 0 | 286 | 695s |
-| Lululemon | 336 | 224 | 0 | 0 | 0 | 0 | 0 | 96 | 32s |
-| Chico's | 317 | 0 | 13 | 2 | 1 | 10 | 0 | 291 | 714s |
-| &Other Stories | 304 | 0 | 0 | 0 | 0 | 0 | 0 | 304 | 65s |
-| Reformation | 300 | 0 | 25 | 4 | 1 | 8 | 0 | 262 | 1116s |
-| Fatface | 242 | 0 | 4 | 17 | 0 | 0 | 0 | 221 | 705s |
-| FP Movement | 228 | 0 | 6 | 3 | 1 | 23 | 0 | 195 | 540s |
-| WHBM | 216 | 163 | 0 | 0 | 0 | 0 | 0 | 38 | 23s |
-| Good American | 193 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Oysho | 189 | 0 | 0 | 0 | 0 | 0 | 0 | 189 | 13s |
-| The Great | 164 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Splendid | 163 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Arket | 162 | 0 | 0 | 0 | 0 | 0 | 0 | 162 | 39s |
-| Joules | 154 | 0 | 0 | 0 | 0 | 0 | 0 | 154 | 34s |
-| Xirena | 143 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Coldwatercreek | 139 | 5 | 0 | 0 | 0 | 0 | 0 | 1 | 9s |
-| Cotton citizen | 139 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5s |
-| CCC | 137 | 3 | 0 | 0 | 0 | 0 | 0 | 1 | 6s |
-| Everlane | 132 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Massimo Dutti | 117 | 0 | 0 | 0 | 0 | 0 | 0 | 117 | 8s |
-| Veronica Beard | 113 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Aritzia | 108 | 0 | 0 | 7 | 1 | 0 | 0 | 100 | 204s |
-| Bassike | 77 | 28 | 0 | 0 | 0 | 0 | 0 | 0 | 4s |
-| Lands end | 74 | 14 | 0 | 0 | 0 | 0 | 0 | 55 | 20s |
-| Garnet hill | 70 | 1 | 0 | 0 | 0 | 23 | 0 | 0 | 3s |
-| Abercrombie & Fitch | 64 | 0 | 0 | 26 | 0 | 0 | 0 | 38 | 198s |
-| L.L bean | 63 | 17 | 0 | 0 | 0 | 0 | 0 | 1 | 5s |
-| Rails | 61 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Alo | 60 | 37 | 0 | 0 | 2 | 0 | 0 | 5 | 129s |
-| Stateside | 52 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Wilson | 49 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 3s |
-| rouje | 47 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 5s |
-| Nike | 46 | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 9s |
-| J.mclaughlin | 45 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 433s |
-| Eddie bauer | 44 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| H&M | 42 | 0 | 0 | 12 | 0 | 0 | 0 | 30 | 282s |
-| Evereve | 41 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Scoth & soda | 41 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Leset | 37 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 7s |
-| Shopbop | 34 | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 5s |
-| Boden | 34 | 3 | 0 | 0 | 0 | 0 | 0 | 21 | 6s |
-| Varley | 34 | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 11s |
-| Mint velvet | 33 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Club monaco | 31 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3s |
-| Splits59 | 30 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Oasis | 29 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 9s |
-| Phase eight | 29 | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 8s |
-| Ann Taylor | 28 | 0 | 0 | 0 | 0 | 1 | 0 | 26 | 3s |
-| Eileen fisher | 28 | 0 | 0 | 0 | 3 | 0 | 0 | 25 | 186s |
-| Patagonia | 28 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 1s |
-| Gestuz | 27 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Damson Madder | 26 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3s |
-| J.jill | 26 | 23 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Michael Stars | 26 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Project Social T | 25 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Jager | 23 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 4s |
-| Frank & Eileen | 22 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Spanx | 22 | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 8s |
-| Athleta | 20 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 8s |
-| Vanessa bruno | 20 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9s |
-| Hobbs | 19 | 19 | 0 | 0 | 0 | 0 | 0 | 0 | 3s |
-| Sundry | 19 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Tuckernuck | 19 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Vuori | 19 | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 3s |
-| Ulla Johnson | 18 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Whitestuff | 17 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 4s |
-| Frame | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Monrow | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Outdoorvoices | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Seasalt cornwall | 14 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 11s |
-| Z Supply | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Cotton on | 13 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 4s |
-| Gap | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7s |
-| English factory | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Nation LTD | 12 | 7 | 0 | 0 | 0 | 0 | 0 | 1 | 3s |
-| Addison bay | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Bash | 11 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Thread & supply | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Aerie | 10 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 3s |
-| Draper James | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Gymshark | 10 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 4s |
-| Wrap | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6s |
-| Marine Layer | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Prana | 9 | 0 | 0 | 0 | 0 | 6 | 0 | 3 | 3s |
-| Carlhartt | 8 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 132s |
-| J crew | 8 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 8s |
-| Poetry | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Theory | 8 | 0 | 0 | 0 | 0 | 3 | 0 | 5 | 5s |
-| vineyardvines | 8 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 6s |
-| ALC | 7 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 3s |
-| Me+Em | 7 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 3s |
-| Sweaty betty | 6 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 4s |
-| Buck Mason | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Citizens of Humanity | 5 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Sessun | 5 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Faherty | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Paige | 5 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 106s |
-| Whistles | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3s |
-| Bellerose | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| La Ligne | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Madewell | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5s |
-| On | 4 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 4s |
-| The upside | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 3s |
-| The white company | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 2s |
-| Apiece Apart | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6s |
-| Beyond yoga | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Greyson | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Sanctuary | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Sezane | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 3s |
-| Barbour | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Gerard darel | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| James Perse | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Jigsaw | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| LNA | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Monsoon | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Ninety Percent | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Velvet | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Vince | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Boldest | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
-| Lilla P | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
-| Old Navy | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 23s |
-| Rag & bone | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3s |
-| Zara | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1s |
+| Jager | 372 | 357 | 0 | 7 | 0 | 0 | 0 | 0 | 184s |
+| Mango | 108 | 0 | 0 | 8 | 0 | 0 | 0 | 0 | 97s |
+| Xirena | 83 | 32 | 0 | 2 | 0 | 0 | 0 | 0 | 134s |
+| Gymshark | 68 | 68 | 0 | 0 | 0 | 0 | 0 | 0 | 14s |
+| Beyond yoga | 66 | 34 | 0 | 0 | 0 | 0 | 0 | 0 | 4s |
+| Wrap | 60 | 58 | 0 | 0 | 0 | 0 | 0 | 0 | 7s |
+| Zara | 60 | 0 | 3 | 36 | 1 | 0 | 0 | 20 | 1025s |
+| Reformation | 58 | 0 | 16 | 20 | 3 | 0 | 1 | 18 | 1259s |
+| Anthropologie | 52 | 0 | 9 | 31 | 0 | 0 | 0 | 12 | 838s |
+| Phase eight | 23 | 22 | 0 | 0 | 0 | 0 | 0 | 0 | 4s |
+| Old Navy | 19 | 19 | 0 | 0 | 0 | 0 | 0 | 0 | 4s |
+| Boden | 18 | 1 | 0 | 17 | 0 | 0 | 0 | 0 | 459s |
+| Alo | 17 | 15 | 0 | 0 | 1 | 0 | 0 | 0 | 114s |
+| Nation LTD | 17 | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
+| Aerie | 12 | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 3s |
+| Scoth & soda | 12 | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
+| Hobbs | 11 | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 6s |
+| Addidas | 10 | 0 | 1 | 9 | 0 | 0 | 0 | 0 | 92s |
+| LNA | 10 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| H&M | 10 | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 271s |
+| Evereve | 8 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| American Eagle | 7 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 3s |
+| CCC | 7 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| Whitestuff | 7 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| Frank & Eileen | 6 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| Oasis | 6 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 3s |
+| vineyardvines | 6 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 3s |
+| Banana Republic | 5 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
+| Jigsaw | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| La Ligne | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 3s |
+| Cotton citizen | 4 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 7s |
+| Free People | 4 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 58s |
+| Veronica Beard | 4 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
+| Bash | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| Monrow | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| The Great | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| Tuckernuck | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
+| Sessun | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| Fatface | 2 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 64s |
+| Goldie | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| Lilla P | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| Aritzia | 2 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 127s |
+| Sanctuary | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| Lululemon | 2 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 101s |
+| Ulla Johnson | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| &Other Stories | 2 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 95s |
+| Vince | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| Addison bay | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
+| Citizens of Humanity | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| Damson Madder | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
+| Dickies | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
+| Mint velvet | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| Oak + Fort | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| Project Social T | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| Rails | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
+| Paige | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 62s |
+| Spanx | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2s |
+| Varley | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 3s |
+| Vuori | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1s |
 
-사유별 개수: 주소: 카테고리 이름 주소 77 · 보관본 없음 158 · 상품 표시 없음 2 · 찾음 77 · 보관본에 혼용률 없음 11 · 주소: 최상위 짧은 경로 2 · 혼용률 여러 벌(목록) 2 · 주소: 카테고리 경로 33 · 주소: 상품이 아닌 경로 1
+사유별 개수: 보관본 없음 152 · 찾음 29 · 보관본에 혼용률 없음 3 · 혼용률 여러 벌(목록) 2 · 보관본도 차단·빈 화면 1 · 아카이브 오류 1
 
 <details><summary>사유별 예시(최대 5개)</summary>
 
-**주소: 카테고리 이름 주소**
-
-- Addidas — https://www.adidas.com/us/women-tank_tops
-- Free People — https://www.freepeople.com/shop/cloud-kiss-pants/
-- Addidas — https://www.adidas.com/us/men-trending
-- Addidas — https://www.adidas.com/us/cyber_monday
-- Addidas — https://www.adidas.com/us/men-prime
-
 **보관본 없음**
 
-- Addidas — https://www.adidas.com/us/essentials-oversized-fleece-hoodie/KS4828.html
-- Addidas — https://www.adidas.com/us/essentials-fleece-half-zip-sweatshirt/KR9165.html
-- Anthropologie — https://www.anthropologie.com/shop/pilcro-teddy-cotton-modal-tissue-tee
-- Anthropologie — https://www.anthropologie.com/shop/pilcro-niki-long-sleeve-bubble-sweatshirt3
-- Anthropologie — https://www.anthropologie.com/shop/mitchell-ness-nfl-lace-trim-sweatshirt
-
-**상품 표시 없음**
-
-- Addidas — https://www.adidas.com/us/women-long_sleeve_shirts — {"rootProducts":0,"listProducts":0,"itemList":0,"og":false,"h1":1,"blocks":0,"prices":141,"carts":0,"sigs":[],"title":"adidas Women&#x27;s Long Sleeve Shirts / adidas US","types":[]}
-- Addidas — https://www.adidas.com/us/women-polo — {"rootProducts":0,"listProducts":0,"itemList":0,"og":false,"h1":1,"blocks":0,"prices":94,"carts":0,"sigs":[],"title":"Women&#x27;s Polos / adidas US","types":[]}
+- Addidas — https://www.adidas.com/us/tennis-climacool-dress/KH4286.html
+- Addidas — https://www.adidas.com/us/ultimate365-plus-knit-crew-sweater/KG4323.html
+- Addidas — https://www.adidas.com/us/skirt/KZ1137.html
+- Addidas — https://www.adidas.com/us/cheetah-barrel-denim-pants/LI8336.html
+- Addidas — https://www.adidas.com/us/zebra-loose-sweat-pants/LI8302.html
 
 **찾음**
 
-- Addidas — https://www.adidas.com/us/mexico-26-home-cropped-jersey/KE9975.html — 20260430 · Polyester 100%
-- Addidas — https://www.adidas.com/us/ultimate365-half-zip-layering-top/IN2547.html — 20251119 · Polyester 75% / Elastane 25%
-- Addidas — https://www.adidas.com/us/ultimate365-half-zip-layering-top/IN2548.html — 20260809 · Polyester 75% / Elastane 25%
-- Anthropologie — https://www.anthropologie.com/shop/maeve-puff-sleeve-sweatshirt-tee — 20251127 · Cotton 100%
-- Anthropologie — https://www.anthropologie.com/shop/pilcro-niki-long-sleeve-bubble-sweatshirt — 20261115 · Cotton 96% / Elastane 4%
+- Addidas — https://www.adidas.com/us/dugout-short-sleeve-hoodie-gender-neutral/IS9770.html — 20260416 · Cotton 56% / Polyester 40% / Elastane 4%
+- Anthropologie — https://www.anthropologie.com/shop/by-anthropologie-goldie-100-cashmere-sweater — 20261104 · Cashmere 100%
+- Anthropologie — https://www.anthropologie.com/shop/maeve-carys-mock-neck-sweater2 — 20261115 · Viscose 50% / Polyester 29% / Nylon 21%
+- Anthropologie — https://www.anthropologie.com/shop/pilcro-relaxed-intarsia-jacquard-sweater — 20261030 · Polyester 57% / Acrylic 19% / Nylon 15% / Wool 8% / Elastane 1%
+- Anthropologie — https://www.anthropologie.com/shop/the-wild-collective-nfl-cardigan — 20261115 · Viscose 50% / Polyester 28% / Nylon 22%
 
 **보관본에 혼용률 없음**
 
-- Anthropologie — https://www.anthropologie.com/shop/by-anthropologie-lace-layering-turtleneck5
-- Reformation — https://www.thereformation.com/products/donna-velvet-dress/1320926BLK.html?dwvar_1320926BLK_color=BLK
-- Alo — https://www.aloyoga.com/products/w9614r-soft-sculpt-bra-tank-black
-- Alo — https://www.aloyoga.com/products/w51262r-knit-high-waist-salana-wide-leg-pant-black
-- Addidas — https://www.adidas.com/us/washington-huskies-2026-legacy-on-lock-on-court-long-sleeve-pregame-t-shirt/KY2396.html
-
-**주소: 최상위 짧은 경로**
-
-- Ann Taylor — https://www.anntaylor.com/stylerewards
-- Seasalt cornwall — https://www.seasaltcornwall.com/gifts-home
+- Alo — https://www.aloyoga.com/products/w51154r-airlift-high-waist-7-8-line-up-legging-taupe
+- Reformation — https://www.thereformation.com/products/hollis-silk-twill-top/1321266FDL.html
+- Reformation — https://www.thereformation.com/products/hollis-silk-twill-top/1321266FDL.html?dwvar_1321266FDL_color=FDL
 
 **혼용률 여러 벌(목록)**
 
-- Aritzia — https://www.aritzia.com/intl/en/product/eleta-linen-mini-dress/125708.html — {"rootProducts":1,"listProducts":0,"itemList":0,"og":false,"h1":1,"blocks":4,"prices":0,"carts":1,"sigs":["leather 100","linen 100","wool 100","cotton 100"],"title":"Eleta Linen Mini Dress / Aritzia INTL","types":["BreadcrumbList","ListItem","ItemList","Product","Brand","Offer"]}
-- FP Movement — https://www.freepeople.com/fpmovement/shop/my-time-lace-tee/ — {"rootProducts":1,"listProducts":0,"itemList":0,"og":true,"h1":2,"blocks":3,"prices":3,"carts":1,"sigs":["cotton 77/nylon 23","cotton 98/elastane 2","cotton 100"],"title":"My Time Lace Tee / Free People","types":["Corporation","ContactPoint","SiteNavigationElement","WebPageElement","BreadcrumbList","ListItem"]}
+- Aritzia — https://www.aritzia.com/intl/en/product/golden-hour-linen-dress/101693.html — {"rootProducts":1,"listProducts":0,"itemList":0,"og":false,"h1":1,"blocks":5,"prices":0,"carts":1,"sigs":["leather 100","polyester 69","elastane 40/linen 100/polyester 60","wool 100"],"title":"Golden Hour Linen Dress / Aritzia INTL","types":["BreadcrumbList","ListItem","ItemList","Product","Brand","Offer"]}
+- Reformation — https://www.thereformation.com/products/evania-dress/1320419BQZ.html — {"rootProducts":1,"listProducts":0,"itemList":0,"og":true,"h1":1,"blocks":3,"prices":10,"carts":0,"sigs":["polyester 100","viscose 51","viscose 49"],"title":"Evania Dress","types":["Product","Brand","Offer"]}
 
-**주소: 카테고리 경로**
+**보관본도 차단·빈 화면**
 
-- Garnet hill — https://www.garnethill.com/dl1961-mara-straight-ankle-jeans/clothing/categories/pants/487714
-- Garnet hill — https://www.garnethill.com/wide-leg-knit-trousers/clothing/categories/pants/605714
-- Garnet hill — https://www.garnethill.com/dl1961-hepburn-wide-leg-high-rise-vintage-jeans/clothing/categories/pants/587451
-- Garnet hill — https://www.garnethill.com/prato-knit-jumpsuit/clothing/categories/pants/648377
-- Garnet hill — https://www.garnethill.com/eileen-fisher-superfine-ponte-wide-leg-ankle-pants/clothing/categories/pants/744635
+- Zara — https://www.zara.com/us/en/v-neck-t-shirt-p04174315.html?v1=618968416
 
-**주소: 상품이 아닌 경로**
+**아카이브 오류**
 
-- Spanx — https://spanx.com/products/gift-card
+- Reformation — https://www.thereformation.com/products/iris-knit-top/1318710HRY.html?dwvar_1318710HRY_color=HRY — fetch failed
 
 </details>
 
 
 ## KV 쓰기 (이번 실행)
 
-- 실행 방식 **full** (auto — 오늘 full 보강 없음) · 1·2·3차 · 재시도 창 무시
-- 보낸 저장 요청 176회(재시도 포함) · **KV put 176** (overlay 95 · details 80 · index 1) · 실패 0
+- 실행 방식 **new** (auto — 오늘 full 보강 있음 #47069753393) · 1차(신상)만 · 재시도 창 지킴
+- 보낸 저장 요청 109회(재시도 포함) · **KV put 109** (overlay 57 · details 51 · index 1) · 실패 0
 - 저장본과 같아 보내지 않음 0 · 오늘 몫이 모자라 미룸 0
-- 예전 방식(1·2·3차마다 저장)이었다면 같은 읽기 결과로 저장 요청 257회
-- 오늘(UTC 2026-12-03) 이 저장소 잡이 쓴 put(장부, 이 실행 전): 0 · 예약분 300(서버 프리페치·크롬 확장·손 실행) · 이 실행에 허용된 몫 700/1000
+- 예전 방식(1·2·3차마다 저장)이었다면 같은 읽기 결과로 저장 요청 109회
+- 오늘(UTC 2026-12-03) 이 저장소 잡이 쓴 put(장부, 이 실행 전): 176 · 예약분 300(서버 프리페치·크롬 확장·손 실행) · 이 실행에 허용된 몫 524/1000
+  - enrich-comp #47069753393 09:24Z — 요청 176 · put 176 · full
 
