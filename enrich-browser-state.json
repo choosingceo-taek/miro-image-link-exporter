@@ -209,8 +209,8 @@
   "stories.com.otherstories": {
    "playwright": {
     "brand": "&Other Stories",
-    "until": 1796349849693,
-    "at": "2026-11-20",
+    "until": 1797590521004,
+    "at": "2026-12-04",
     "ratio": 100
    },
    "firefox": {
@@ -313,6 +313,24 @@
     "until": 1797329195036,
     "at": "2026-12-01",
     "ratio": 100
+   }
+  },
+  "whitehouseblackmarket.com.whbm": {
+   "firefox": {
+    "brand": "WHBM",
+    "until": 1796553615308,
+    "at": "2026-12-04",
+    "ratio": 96,
+    "suspect": 1
+   }
+  },
+  "anntaylor.com.anntaylor": {
+   "firefox": {
+    "brand": "Ann Taylor",
+    "until": 1796554464759,
+    "at": "2026-12-04",
+    "ratio": 100,
+    "suspect": 1
    }
   }
  }
