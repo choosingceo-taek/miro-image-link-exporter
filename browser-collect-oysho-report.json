@@ -1,5 +1,5 @@
 {
- "when": "2026-12-03T20:28:43.018Z",
+ "when": "2026-12-05T02:01:37.688Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -39,22 +39,22 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 471,
-   "stored": 471,
+   "collected": 474,
+   "stored": 474,
    "storeErr": "",
    "cats": {
-    "tops": 213,
-    "sweatshirts": 35,
+    "tops": 214,
+    "sweatshirts": 38,
     "pants": 151,
     "shirts": 16,
-    "dresses": 56
+    "dresses": 55
    },
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
      "count": 157,
      "productShaped": 157,
-     "note": "",
+     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
      "sample": [
       {
        "name": "Relaxed fit T-shirt with a baker collar and long sleeves",
@@ -62,8 +62,8 @@
        "price": ""
       },
       {
-       "name": "Technical Sleeveless T-shirt",
-       "productUrl": "https://www.oysho.com/gb/technical-sleeveless-tshirt-l35446092",
+       "name": "Slim-fit striped cotton and linen T-shirt",
+       "productUrl": "https://www.oysho.com/gb/slimfit-striped-cotton-and-linen-tshirt-l35403957",
        "price": ""
       },
       {
@@ -73,13 +73,13 @@
       }
      ],
      "rej": {
-      "total": 583,
+      "total": 579,
       "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 303,
+      "dup": 299,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 97,
@@ -109,13 +109,13 @@
       }
      ],
      "rej": {
-      "total": 314,
+      "total": 312,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 127,
+      "dup": 125,
       "nonProduct": 8,
       "landing": 0,
       "siteMenu": 97,
@@ -124,8 +124,8 @@
     },
     {
      "url": "https://www.oysho.com/us/womens-sweatshirts-n4922",
-     "count": 58,
-     "productShaped": 58,
+     "count": 62,
+     "productShaped": 62,
      "note": "",
      "sample": [
       {
@@ -134,8 +134,8 @@
        "price": ""
       },
       {
-       "name": "High-neck jacket with modal",
-       "productUrl": "https://www.oysho.com/us/highneck-jacket-with-modal-l36900321",
+       "name": "Knit waffle hooded jacket",
+       "productUrl": "https://www.oysho.com/us/knit-waffle-hooded-jacket-l36521880",
        "price": ""
       },
       {
@@ -145,13 +145,13 @@
       }
      ],
      "rej": {
-      "total": 290,
+      "total": 300,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 110,
+      "dup": 116,
       "nonProduct": 12,
       "landing": 0,
       "siteMenu": 95,
@@ -160,13 +160,13 @@
     },
     {
      "url": "https://www.oysho.com/gb/dresses-jumpsuits-n4954",
-     "count": 58,
-     "productShaped": 58,
+     "count": 57,
+     "productShaped": 57,
      "note": "",
      "sample": [
       {
-       "name": "Semi-transparent mesh long jumpsuit",
-       "productUrl": "https://www.oysho.com/gb/semitransparent-mesh-long-jumpsuit-l36369089",
+       "name": "Long Comfortlux mesh jumpsuit with knot",
+       "productUrl": "https://www.oysho.com/gb/long-comfortlux-mesh-jumpsuit-with-knot-l36364332",
        "price": ""
       },
       {
@@ -181,13 +181,13 @@
       }
      ],
      "rej": {
-      "total": 286,
+      "total": 284,
       "noImage": 53,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 78,
+      "dup": 77,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 96,
@@ -196,9 +196,9 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
-     "count": 176,
-     "productShaped": 176,
-     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
+     "count": 175,
+     "productShaped": 175,
+     "note": "",
      "sample": [
       {
        "name": "Balloon trousers",
@@ -206,8 +206,8 @@
        "price": ""
       },
       {
-       "name": "Balloon fringed trousers",
-       "productUrl": "https://www.oysho.com/gb/balloon-fringed-trousers-l36661920",
+       "name": "Modal-blend soft-touch joggers",
+       "productUrl": "https://www.oysho.com/gb/modalblend-softtouch-joggers-l35603911",
        "price": ""
       },
       {
@@ -217,13 +217,13 @@
       }
      ],
      "rej": {
-      "total": 678,
+      "total": 674,
       "noImage": 20,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 366,
+      "dup": 363,
       "nonProduct": 18,
       "landing": 0,
       "siteMenu": 97,
@@ -231,7 +231,7 @@
      }
     }
    ],
-   "secs": 2383,
+   "secs": 2964,
    "dropped": 0,
    "cut": false,
    "sample": [
