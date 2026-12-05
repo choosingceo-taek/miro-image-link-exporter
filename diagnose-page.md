@@ -1,4 +1,4 @@
-# 목록 페이지 진단 (2026-12-03 20:05Z)
+# 목록 페이지 진단 (2026-12-05 01:35Z)
 
 상품이 0개로 나오는 페이지를 진짜 크롬으로 열어 구조를 뜯어본 결과입니다.
 
@@ -6,7 +6,7 @@
 
 - HTTP **200** · 최종주소 `https://www.luckybrand.com/women/clothing/shirts/blouses`
 - 제목: "Search | Lucky Brand"
-- 링크 514개 · `<img>` 440개 · iframe 10개
+- 링크 512개 · `<img>` 440개 · iframe 10개
 - 링크 중 이미지가 딸린 것 154개 → 그중 주소를 뽑아낸 것 **153개**
 
 | 증상 | 개수 | 뜻 |
@@ -14,7 +14,7 @@
 | img 는 있는데 주소가 비어 있음 | 1 | 지연 로딩. 아래 '못 보던 속성'을 수집기에 추가하면 됩니다 |
 | CSS 배경으로 깔림 | 2 | 스타일시트 배경은 인라인 style 검사로 안 잡힙니다 |
 
-**주소를 찾은 속성**: `src` 140 · `data-src` 13
+**주소를 찾은 속성**: `src` 134 · `data-src` 19
 
 **성공한 카드의 class**: `product-tile__swatch swatch--color swatch--color-small  ` 56 · `product-tile__media-container component-overlay component-ov` 36 · `product-tile__swatch swatch--color swatch--color-small  sele` 33 · `product-tile__body-section product-tile__swatches flex flex-` 14 · `product-tile__swatch swatch--color swatch--color-small displ` 7 · `header-flyout__item level-1` 4 · `header-flyout__tile level-2 content-tile content-tile--size-` 2 · `header__main` 1
 
