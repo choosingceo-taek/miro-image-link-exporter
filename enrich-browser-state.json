@@ -140,10 +140,9 @@
    },
    "firefox": {
     "brand": "FP Movement",
-    "until": 1796403843223,
-    "at": "2026-12-02",
-    "ratio": 100,
-    "suspect": 1
+    "until": 1797649015989,
+    "at": "2026-12-05",
+    "ratio": 97
    }
   },
   "anthropologie.com.anthropologie": {
@@ -283,10 +282,9 @@
    },
    "firefox": {
     "brand": "Chico's",
-    "until": 1796403271972,
-    "at": "2026-12-02",
-    "ratio": 95,
-    "suspect": 1
+    "until": 1797648907608,
+    "at": "2026-12-05",
+    "ratio": 100
    }
   },
   "shop.mango.com.mango": {
@@ -329,6 +327,15 @@
     "brand": "Ann Taylor",
     "until": 1796554464759,
     "at": "2026-12-04",
+    "ratio": 100,
+    "suspect": 1
+   }
+  },
+  "loft.com.loft": {
+   "playwright": {
+    "brand": "Loft",
+    "until": 1796612670295,
+    "at": "2026-12-05",
     "ratio": 100,
     "suspect": 1
    }
