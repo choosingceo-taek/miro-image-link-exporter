@@ -214,10 +214,9 @@
    },
    "firefox": {
     "brand": "&Other Stories",
-    "until": 1796505749167,
-    "at": "2026-12-03",
-    "ratio": 100,
-    "suspect": 1
+    "until": 1797733939485,
+    "at": "2026-12-06",
+    "ratio": 100
    }
   },
   "adidas.com.addidas": {
@@ -251,10 +250,9 @@
    },
    "firefox": {
     "brand": "Abercrombie & Fitch",
-    "until": 1796505678575,
-    "at": "2026-12-03",
-    "ratio": 100,
-    "suspect": 1
+    "until": 1797733451319,
+    "at": "2026-12-06",
+    "ratio": 100
    }
   },
   "theupside.com.theupside": {
@@ -336,6 +334,13 @@
     "brand": "Loft",
     "until": 1796612670295,
     "at": "2026-12-05",
+    "ratio": 100,
+    "suspect": 1
+   },
+   "firefox": {
+    "brand": "Loft",
+    "until": 1796697116394,
+    "at": "2026-12-06",
     "ratio": 100,
     "suspect": 1
    }
