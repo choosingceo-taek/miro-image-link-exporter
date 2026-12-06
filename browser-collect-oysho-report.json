@@ -1,5 +1,5 @@
 {
- "when": "2026-12-05T02:01:37.688Z",
+ "when": "2026-12-06T01:07:11.088Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -39,11 +39,11 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 474,
-   "stored": 474,
+   "collected": 475,
+   "stored": 475,
    "storeErr": "",
    "cats": {
-    "tops": 214,
+    "tops": 215,
     "sweatshirts": 38,
     "pants": 151,
     "shirts": 16,
@@ -88,8 +88,8 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-sports-tops-n5484",
-     "count": 67,
-     "productShaped": 67,
+     "count": 68,
+     "productShaped": 68,
      "note": "",
      "sample": [
       {
@@ -109,13 +109,13 @@
       }
      ],
      "rej": {
-      "total": 312,
+      "total": 314,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 125,
+      "dup": 126,
       "nonProduct": 8,
       "landing": 0,
       "siteMenu": 97,
@@ -196,8 +196,8 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
-     "count": 175,
-     "productShaped": 175,
+     "count": 176,
+     "productShaped": 176,
      "note": "",
      "sample": [
       {
@@ -206,8 +206,8 @@
        "price": ""
       },
       {
-       "name": "Modal-blend soft-touch joggers",
-       "productUrl": "https://www.oysho.com/gb/modalblend-softtouch-joggers-l35603911",
+       "name": "Balloon fringed trousers",
+       "productUrl": "https://www.oysho.com/gb/balloon-fringed-trousers-l36661920",
        "price": ""
       },
       {
@@ -223,7 +223,7 @@
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 363,
+      "dup": 362,
       "nonProduct": 18,
       "landing": 0,
       "siteMenu": 97,
@@ -231,7 +231,7 @@
      }
     }
    ],
-   "secs": 2964,
+   "secs": 2517,
    "dropped": 0,
    "cut": false,
    "sample": [

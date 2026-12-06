@@ -1,4 +1,4 @@
-# 헤드리스 브라우저 수집 테스트 (2026-12-05T02:01Z)
+# 헤드리스 브라우저 수집 테스트 (2026-12-06T01:07Z)
 
 GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 브랜드를 돌린 결과.
 
@@ -10,12 +10,12 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
 
 ## ✅ 자동화 가능 (1)
 
-- **Oysho** [firefox·새 창] — 474개 {"tops":214,"sweatshirts":38,"pants":151,"shirts":16,"dresses":55} (2964s)
+- **Oysho** [firefox·새 창] — 475개 {"tops":215,"sweatshirts":38,"pants":151,"shirts":16,"dresses":55} (2517s)
   - 157개 (상품 주소 모양 157) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764 ← 수집 중 페이지가 다시 떠서 다시 읽음
     - Relaxed fit T-shirt with a baker collar and long sleeves — https://www.oysho.com/gb/relaxed-fit-tshirt-with-a-baker-collar-and-long-sleeves-l37585350
     - Slim-fit striped cotton and linen T-shirt — https://www.oysho.com/gb/slimfit-striped-cotton-and-linen-tshirt-l35403957
     - Comfortlux cross-back T-shirt — https://www.oysho.com/gb/comfortlux-crossback-tshirt-l32962292
-  - 67개 (상품 주소 모양 67) · https://www.oysho.com/gb/womens-sports-tops-n5484
+  - 68개 (상품 주소 모양 68) · https://www.oysho.com/gb/womens-sports-tops-n5484
     - Short-sleeved marl tank top — https://www.oysho.com/gb/shortsleeved-marl-tank-top-l33110965
     - Comfortlux halter crossover strap tank top — https://www.oysho.com/gb/comfortlux-halter-crossover-strap-tank-top-l35718904
     - Halter houndstooth print tank top — https://www.oysho.com/gb/halter-houndstooth-print-tank-top-l35759816
@@ -27,9 +27,9 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
     - Long Comfortlux mesh jumpsuit with knot — https://www.oysho.com/gb/long-comfortlux-mesh-jumpsuit-with-knot-l36364332
     - Comfortlux piping short jumpsuit — https://www.oysho.com/gb/comfortlux-piping-short-jumpsuit-l35049332
     - Short strappy 100% linen jumpsuit — https://www.oysho.com/gb/short-strappy-100-linen-jumpsuit-l35035119
-  - 175개 (상품 주소 모양 175) · https://www.oysho.com/gb/womens-pants-n4813
+  - 176개 (상품 주소 모양 176) · https://www.oysho.com/gb/womens-pants-n4813
     - Balloon trousers — https://www.oysho.com/gb/balloon-trousers-l36677670
-    - Modal-blend soft-touch joggers — https://www.oysho.com/gb/modalblend-softtouch-joggers-l35603911
+    - Balloon fringed trousers — https://www.oysho.com/gb/balloon-fringed-trousers-l36661920
     - 100% linen wide-leg trousers — https://www.oysho.com/gb/100-linen-wideleg-trousers-l34116134
   - 표본: Relaxed fit T-shirt with a baker collar and long sleeves — https://www.oysho.com/gb/relaxed-fit-tshirt-with-a-baker-collar-and-long-sleeves-l37585350
   - 표본: Extra-fine regular-fit lyocell-blend t-shirt — https://www.oysho.com/gb/extrafine-regularfit-lyocellblend-tshirt-l37581348
