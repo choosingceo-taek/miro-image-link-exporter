@@ -284,9 +284,9 @@ ALC · Aerie · American Eagle · Ann Taylor · Apiece Apart · Banana Republic 
 
 </details>
 
-## 껍데기로 센 페이지 예 (12)
+<details><summary>가드가 뺀 글(브랜드 대부분에 똑같이 붙은 글 — 사이트 공통 문구로 보고 저장하지 않음)</summary>
 
-차단 화면은 아닌데 카탈로그 상품명이 화면 글에 없어 '사이트 미표기(none)'로 적지 않은 페이지.
+- Shopbop · 글머리표 — model measurements · view all model measurements · model measurements model measurements
 
 - AloBreezy Wide Leg Pant (Long) - Smoky Quartz — https://www.aloyoga.com/products/w54163r-breezy-wide-leg-pant-smoky-quartz
   > ALO / Yoga leggings, clothes, and accessories for studio to street · ALO / Yoga leggings, clothes, and accessories for studio to street Skip to content SAME-DAY DELIVERY ON US 🎁 SHOP GIFTS ENJOY COMP
@@ -473,6 +473,14 @@ ALC · Aerie · American Eagle · Ann Taylor · Apiece Apart · Banana Republic 
 사유별 개수: 보관본 없음 164 · 찾음 75 · 혼용률 여러 벌(목록) 3 · 보관본에 혼용률 없음 5 · 주소: 카테고리 이름 주소 76 · 주소: 최상위 짧은 경로 1 · 주소: 카테고리 경로 25 · 보관본 열기 실패 2 · 주소: 상품이 아닌 경로 1 · 아카이브 오류 1
 
 <details><summary>사유별 예시(최대 5개)</summary>
+
+**주소: 카테고리 이름 주소**
+
+- Reformation — https://www.thereformation.com/sweaters/novelty-sweaters
+- Reformation — https://www.thereformation.com/sweaters/cashmere-sweaters
+- Reformation — https://www.thereformation.com/sweaters/pullover-sweaters
+- Reformation — https://www.thereformation.com/sweaters/wool-sweaters
+- Reformation — https://www.thereformation.com/sweaters/cardigans
 
 **보관본 없음**
 
