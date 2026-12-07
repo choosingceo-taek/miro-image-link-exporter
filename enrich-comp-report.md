@@ -266,9 +266,9 @@ ALC · Aerie · American Eagle · Ann Taylor · Apiece Apart · Banana Republic 
 
 </details>
 
-## 껍데기로 센 페이지 예 (12)
+<details><summary>가드가 뺀 글(브랜드 대부분에 똑같이 붙은 글 — 사이트 공통 문구로 보고 저장하지 않음)</summary>
 
-차단 화면은 아닌데 카탈로그 상품명이 화면 글에 없어 '사이트 미표기(none)'로 적지 않은 페이지.
+- Shopbop · 글머리표 — model measurements · view all model measurements · model measurements model measurements
 
 - Airlift High-Waist 7/8 Rebel Legging - Charcoal Green — https://www.aloyoga.com/products/w54178r-airlift-high-waist-7-8-rebel-legging-charcoal-green
   > ALO / Yoga leggings, clothes, and accessories for studio to street · ALO / Yoga leggings, clothes, and accessories for studio to street Skip to content SAME-DAY DELIVERY ON US 🎁 SHOP GIFTS ENJOY COMP
