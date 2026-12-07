@@ -1,4 +1,4 @@
-# 목록 페이지 진단 (2026-12-06 00:48Z)
+# 목록 페이지 진단 (2026-12-07 01:02Z)
 
 상품이 0개로 나오는 페이지를 진짜 크롬으로 열어 구조를 뜯어본 결과입니다.
 
@@ -14,7 +14,7 @@
 | img 는 있는데 주소가 비어 있음 | 1 | 지연 로딩. 아래 '못 보던 속성'을 수집기에 추가하면 됩니다 |
 | CSS 배경으로 깔림 | 2 | 스타일시트 배경은 인라인 style 검사로 안 잡힙니다 |
 
-**주소를 찾은 속성**: `src` 136 · `data-src` 17
+**주소를 찾은 속성**: `src` 134 · `data-src` 19
 
 **성공한 카드의 class**: `product-tile__swatch swatch--color swatch--color-small  ` 56 · `product-tile__media-container component-overlay component-ov` 36 · `product-tile__swatch swatch--color swatch--color-small  sele` 33 · `product-tile__body-section product-tile__swatches flex flex-` 14 · `product-tile__swatch swatch--color swatch--color-small displ` 7 · `header-flyout__item level-1` 4 · `header-flyout__tile level-2 content-tile content-tile--size-` 2 · `header__main` 1
 
