@@ -1,6 +1,6 @@
 {
- "when": "2026-12-07T01:47:40.935Z",
- "scanned": 46040,
+ "when": "2026-12-07T01:56:53.571Z",
+ "scanned": 46258,
  "flagged": 27,
  "report": [
   {
@@ -510,217 +510,217 @@
   {
    "name": "The white company",
    "items": 82,
-   "age": 11.742356944444445,
+   "age": 11.895866944444444,
    "missing": false
   },
   {
    "name": "Paige",
    "items": 291,
-   "age": 11.692256944444445,
+   "age": 11.845766944444444,
    "missing": false
   },
   {
    "name": "Eileen fisher",
    "items": 549,
-   "age": 11.60826111111111,
+   "age": 11.761771111111111,
    "missing": false
   },
   {
    "name": "Abercrombie & Fitch",
    "items": 215,
-   "age": 11.556321666666667,
+   "age": 11.709831666666666,
    "missing": false
   },
   {
    "name": "Mango",
    "items": 750,
-   "age": 11.459600277777778,
+   "age": 11.613110277777778,
    "missing": false
   },
   {
    "name": "Lands end",
    "items": 450,
-   "age": 11.275057777777779,
+   "age": 11.428567777777777,
    "missing": false
   },
   {
    "name": "Aritzia",
    "items": 527,
-   "age": 11.152305555555555,
+   "age": 11.305815555555556,
    "missing": false
   },
   {
    "name": "FP Movement",
    "items": 409,
-   "age": 10.97876138888889,
+   "age": 11.132271388888888,
    "missing": false
   },
   {
    "name": "WHBM",
    "items": 443,
-   "age": 10.859835555555556,
+   "age": 11.013345555555556,
    "missing": false
   },
   {
    "name": "Fatface",
    "items": 376,
-   "age": 10.819789444444444,
+   "age": 10.973299444444445,
    "missing": false
   },
   {
    "name": "Sezane",
    "items": 166,
-   "age": 10.757531111111112,
+   "age": 10.91104111111111,
    "missing": false
   },
   {
    "name": "Garnet hill",
    "items": 128,
-   "age": 10.6436725,
+   "age": 10.7971825,
    "missing": false
   },
   {
    "name": "Chico's",
    "items": 581,
-   "age": 10.444095555555556,
+   "age": 10.597605555555555,
    "missing": false
   },
   {
    "name": "Anthropologie",
    "items": 703,
-   "age": 10.329865833333333,
+   "age": 10.483375833333334,
    "missing": false
   },
   {
    "name": "Lululemon",
    "items": 359,
-   "age": 10.196261388888889,
+   "age": 10.34977138888889,
    "missing": false
   },
   {
    "name": "Joules",
    "items": 308,
-   "age": 10.09268638888889,
+   "age": 10.246196388888889,
    "missing": false
   },
   {
    "name": "Patagonia",
    "items": 197,
-   "age": 10.023365,
+   "age": 10.176875,
    "missing": false
   },
   {
    "name": "Addidas",
    "items": 516,
-   "age": 9.975680555555556,
+   "age": 10.129190555555555,
    "missing": false
   },
   {
    "name": "Free People",
    "items": 613,
-   "age": 9.833258055555556,
+   "age": 9.986768055555556,
    "missing": false
   },
   {
    "name": "Theory",
    "items": 396,
-   "age": 8.216860833333334,
+   "age": 8.370370833333334,
    "missing": false
   },
   {
    "name": "Madewell",
    "items": 103,
-   "age": 8.147384444444445,
+   "age": 8.300894444444445,
    "missing": false
   },
   {
    "name": "Ann Taylor",
    "items": 396,
-   "age": 8.092523333333334,
+   "age": 8.246033333333333,
    "missing": false
   },
   {
    "name": "Loft",
    "items": 706,
-   "age": 7.818973055555555,
+   "age": 7.972483055555555,
    "missing": false
   },
   {
    "name": "Massimo Dutti",
    "items": 696,
-   "age": 7.468313333333334,
+   "age": 7.621823333333333,
    "missing": false
   },
   {
    "name": "Prana",
    "items": 103,
-   "age": 7.2983475,
+   "age": 7.4518575,
    "missing": false
   },
   {
    "name": "L.L bean",
    "items": 225,
-   "age": 1.0593997222222222,
+   "age": 1.2129097222222223,
    "missing": false
   },
   {
    "name": "Arket",
    "items": 383,
-   "age": 1.0093997222222222,
+   "age": 1.1629097222222222,
    "missing": false
   },
   {
    "name": "&Other Stories",
    "items": 475,
-   "age": 0.9311094444444444,
+   "age": 1.0846194444444444,
    "missing": false
   },
   {
    "name": "Wilson",
    "items": 109,
-   "age": 0.8861563888888889,
+   "age": 1.0396663888888888,
    "missing": false
   },
   {
    "name": "H&M",
    "items": 746,
-   "age": 0.7583525,
+   "age": 0.9118625,
    "missing": false
   },
   {
    "name": "Seasalt cornwall",
    "items": 278,
-   "age": 0.6707913888888889,
+   "age": 0.8243013888888889,
    "missing": false
   },
   {
    "name": "Gap",
    "items": 468,
-   "age": 0.6399116666666667,
+   "age": 0.7934216666666667,
    "missing": false
   },
   {
    "name": "Old Navy",
    "items": 673,
-   "age": 0.6078088888888888,
+   "age": 0.7613188888888889,
    "missing": false
   },
   {
    "name": "Oysho",
    "items": 475,
-   "age": 0.6062113888888889,
+   "age": 0.7597213888888888,
    "missing": false
   },
   {
    "name": "Athleta",
    "items": 383,
-   "age": 0.579195,
+   "age": 0.732705,
    "missing": false
   },
   {
    "name": "Banana Republic",
    "items": 584,
-   "age": 0.5435105555555556,
+   "age": 0.6970205555555555,
    "missing": false
   }
  ],
@@ -958,6 +958,14 @@
    "sample": "₩ 50,000"
   },
   {
+   "brand": "Aerie",
+   "group": "browser",
+   "total": 415,
+   "withPrice": 405,
+   "pct": 98,
+   "sample": "$33.71"
+  },
+  {
    "brand": "Theory",
    "group": "extension",
    "total": 396,
@@ -1014,6 +1022,22 @@
    "sample": ""
   },
   {
+   "brand": "Whitestuff",
+   "group": "server",
+   "total": 686,
+   "withPrice": 682,
+   "pct": 99,
+   "sample": "£21.00"
+  },
+  {
+   "brand": "American Eagle",
+   "group": "browser",
+   "total": 650,
+   "withPrice": 646,
+   "pct": 99,
+   "sample": "$14.97"
+  },
+  {
    "brand": "Free People",
    "group": "extension",
    "total": 613,
@@ -1054,28 +1078,12 @@
    "sample": "$ 99"
   },
   {
-   "brand": "Whitestuff",
-   "group": "server",
-   "total": 463,
-   "withPrice": 459,
-   "pct": 99,
-   "sample": ""
-  },
-  {
    "brand": "Me+Em",
    "group": "browser",
    "total": 454,
    "withPrice": 451,
    "pct": 99,
    "sample": "$245.00"
-  },
-  {
-   "brand": "Aerie",
-   "group": "browser",
-   "total": 414,
-   "withPrice": 411,
-   "pct": 99,
-   "sample": "$33.71"
   },
   {
    "brand": "Wrap",
@@ -1196,14 +1204,6 @@
    "withPrice": 686,
    "pct": 100,
    "sample": "$33.99"
-  },
-  {
-   "brand": "American Eagle",
-   "group": "browser",
-   "total": 656,
-   "withPrice": 656,
-   "pct": 100,
-   "sample": "$14.97"
   },
   {
    "brand": "Gestuz",
@@ -2313,8 +2313,8 @@
   {
    "brand": "Whitestuff",
    "group": "server",
-   "total": 463,
-   "withComp": 449,
+   "total": 686,
+   "withComp": 668,
    "pct": 97
   },
   {
@@ -2423,6 +2423,13 @@
    "pct": 98
   },
   {
+   "brand": "Aerie",
+   "group": "browser",
+   "total": 415,
+   "withComp": 405,
+   "pct": 98
+  },
+  {
    "brand": "Theory",
    "group": "extension",
    "total": 396,
@@ -2514,6 +2521,13 @@
    "pct": 99
   },
   {
+   "brand": "American Eagle",
+   "group": "browser",
+   "total": 650,
+   "withComp": 646,
+   "pct": 99
+  },
+  {
    "brand": "vineyardvines",
    "group": "server",
    "total": 636,
@@ -2532,13 +2546,6 @@
    "group": "server",
    "total": 420,
    "withComp": 415,
-   "pct": 99
-  },
-  {
-   "brand": "Aerie",
-   "group": "browser",
-   "total": 414,
-   "withComp": 411,
    "pct": 99
   },
   {
@@ -2624,13 +2631,6 @@
    "total": 138,
    "withComp": 136,
    "pct": 99
-  },
-  {
-   "brand": "American Eagle",
-   "group": "browser",
-   "total": 656,
-   "withComp": 656,
-   "pct": 100
   },
   {
    "brand": "Banana Republic",
@@ -2821,6 +2821,15 @@
    "comp": 615
   },
   {
+   "brand": "Whitestuff",
+   "group": "server",
+   "total": 686,
+   "price": 682,
+   "color": 364,
+   "sizes": 0,
+   "comp": 668
+  },
+  {
    "brand": "Old Navy",
    "group": "extension",
    "total": 673,
@@ -2830,15 +2839,6 @@
    "comp": 581
   },
   {
-   "brand": "American Eagle",
-   "group": "browser",
-   "total": 656,
-   "price": 656,
-   "color": 656,
-   "sizes": 0,
-   "comp": 656
-  },
-  {
    "brand": "Gestuz",
    "group": "browser",
    "total": 654,
@@ -2846,6 +2846,15 @@
    "color": 652,
    "sizes": 9,
    "comp": 629
+  },
+  {
+   "brand": "American Eagle",
+   "group": "browser",
+   "total": 650,
+   "price": 646,
+   "color": 646,
+   "sizes": 0,
+   "comp": 646
   },
   {
    "brand": "vineyardvines",
@@ -3028,15 +3037,6 @@
    "comp": 460
   },
   {
-   "brand": "Whitestuff",
-   "group": "server",
-   "total": 463,
-   "price": 459,
-   "color": 274,
-   "sizes": 0,
-   "comp": 449
-  },
-  {
    "brand": "Frank & Eileen",
    "group": "server",
    "total": 461,
@@ -3100,6 +3100,15 @@
    "comp": 415
   },
   {
+   "brand": "Aerie",
+   "group": "browser",
+   "total": 415,
+   "price": 405,
+   "color": 405,
+   "sizes": 0,
+   "comp": 405
+  },
+  {
    "brand": "Mint velvet",
    "group": "server",
    "total": 415,
@@ -3107,15 +3116,6 @@
    "color": 319,
    "sizes": 414,
    "comp": 402
-  },
-  {
-   "brand": "Aerie",
-   "group": "browser",
-   "total": 414,
-   "price": 411,
-   "color": 411,
-   "sizes": 0,
-   "comp": 411
   },
   {
    "brand": "FP Movement",
