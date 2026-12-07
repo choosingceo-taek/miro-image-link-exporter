@@ -1,5 +1,5 @@
 {
- "when": "2026-12-06T01:07:11.088Z",
+ "when": "2026-12-07T01:11:19.553Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -43,18 +43,18 @@
    "stored": 475,
    "storeErr": "",
    "cats": {
-    "tops": 215,
+    "tops": 214,
     "sweatshirts": 38,
     "pants": 151,
     "shirts": 16,
-    "dresses": 55
+    "dresses": 56
    },
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
      "count": 157,
      "productShaped": 157,
-     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
+     "note": "",
      "sample": [
       {
        "name": "Relaxed fit T-shirt with a baker collar and long sleeves",
@@ -62,8 +62,8 @@
        "price": ""
       },
       {
-       "name": "Slim-fit striped cotton and linen T-shirt",
-       "productUrl": "https://www.oysho.com/gb/slimfit-striped-cotton-and-linen-tshirt-l35403957",
+       "name": "Fitted short-sleeved cotton blend rib T-shirt",
+       "productUrl": "https://www.oysho.com/gb/fitted-shortsleeved-cotton-blend-rib-tshirt-l35419359",
        "price": ""
       },
       {
@@ -73,13 +73,13 @@
       }
      ],
      "rej": {
-      "total": 579,
+      "total": 577,
       "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 299,
+      "dup": 297,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 97,
@@ -88,8 +88,8 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-sports-tops-n5484",
-     "count": 68,
-     "productShaped": 68,
+     "count": 67,
+     "productShaped": 67,
      "note": "",
      "sample": [
       {
@@ -109,13 +109,13 @@
       }
      ],
      "rej": {
-      "total": 314,
+      "total": 312,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 126,
+      "dup": 125,
       "nonProduct": 8,
       "landing": 0,
       "siteMenu": 97,
@@ -160,13 +160,13 @@
     },
     {
      "url": "https://www.oysho.com/gb/dresses-jumpsuits-n4954",
-     "count": 57,
-     "productShaped": 57,
+     "count": 58,
+     "productShaped": 58,
      "note": "",
      "sample": [
       {
-       "name": "Long Comfortlux mesh jumpsuit with knot",
-       "productUrl": "https://www.oysho.com/gb/long-comfortlux-mesh-jumpsuit-with-knot-l36364332",
+       "name": "Semi-transparent mesh long jumpsuit",
+       "productUrl": "https://www.oysho.com/gb/semitransparent-mesh-long-jumpsuit-l36369089",
        "price": ""
       },
       {
@@ -181,13 +181,13 @@
       }
      ],
      "rej": {
-      "total": 284,
+      "total": 286,
       "noImage": 53,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 77,
+      "dup": 78,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 96,
@@ -198,7 +198,7 @@
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
      "count": 176,
      "productShaped": 176,
-     "note": "",
+     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
      "sample": [
       {
        "name": "Balloon trousers",
@@ -231,7 +231,7 @@
      }
     }
    ],
-   "secs": 2517,
+   "secs": 2437,
    "dropped": 0,
    "cut": false,
    "sample": [
