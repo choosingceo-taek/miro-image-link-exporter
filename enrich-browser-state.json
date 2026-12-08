@@ -323,19 +323,17 @@
   "anntaylor.com.anntaylor": {
    "firefox": {
     "brand": "Ann Taylor",
-    "until": 1796554464759,
-    "at": "2026-12-04",
-    "ratio": 100,
-    "suspect": 1
+    "until": 1797923769693,
+    "at": "2026-12-08",
+    "ratio": 100
    }
   },
   "loft.com.loft": {
    "playwright": {
     "brand": "Loft",
-    "until": 1796612670295,
-    "at": "2026-12-05",
-    "ratio": 100,
-    "suspect": 1
+    "until": 1797923663804,
+    "at": "2026-12-08",
+    "ratio": 100
    },
    "firefox": {
     "brand": "Loft",
