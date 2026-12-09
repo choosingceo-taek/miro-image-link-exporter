@@ -314,10 +314,9 @@
   "whitehouseblackmarket.com.whbm": {
    "firefox": {
     "brand": "WHBM",
-    "until": 1796553615308,
-    "at": "2026-12-04",
-    "ratio": 96,
-    "suspect": 1
+    "until": 1798003860291,
+    "at": "2026-12-09",
+    "ratio": 100
    }
   },
   "anntaylor.com.anntaylor": {
@@ -337,9 +336,17 @@
    },
    "firefox": {
     "brand": "Loft",
-    "until": 1796697116394,
-    "at": "2026-12-06",
-    "ratio": 100,
+    "until": 1798004328631,
+    "at": "2026-12-09",
+    "ratio": 100
+   }
+  },
+  "us.boden.com.boden": {
+   "firefox": {
+    "brand": "Boden",
+    "until": 1796967594220,
+    "at": "2026-12-09",
+    "ratio": 96,
     "suspect": 1
    }
   }
