@@ -1,5 +1,5 @@
 {
- "when": "2026-12-08T07:39:49.241Z",
+ "when": "2026-12-09T05:17:07.145Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -32,232 +32,6 @@
   "blocked": 0
  },
  "results": [
-  {
-   "brand": "Barbour",
-   "site": "barbour.com.barbour",
-   "engine": "chromium",
-   "engineSource": "default",
-   "fresh": false,
-   "storeMode": "replace",
-   "collected": 170,
-   "stored": 170,
-   "storeErr": "",
-   "cats": {
-    "tops": 36,
-    "sweatshirts": 36,
-    "pants": 35,
-    "shirts": 36,
-    "dresses": 27
-   },
-   "perUrl": [
-    {
-     "url": "https://www.barbour.com/row/womens/womens-clothing/womens-t-shirts",
-     "count": 36,
-     "productShaped": 0,
-     "note": "",
-     "sample": [
-      {
-       "name": "Rosalie T-Shirt White",
-       "productUrl": "https://www.barbour.com/row/rosalie-t-shirt-LTS0730WH11.html",
-       "price": ""
-      },
-      {
-       "name": "Gracefield Oversized T-Shirt White",
-       "productUrl": "https://www.barbour.com/row/gracefield-oversized-t-shirt-LTS0746WH11.html",
-       "price": ""
-      },
-      {
-       "name": "Amesbury Long-Sleeved T-Shirt Cloud",
-       "productUrl": "https://www.barbour.com/row/amesbury-long-sleeved-t-shirt-LTS0750WH71.html",
-       "price": ""
-      }
-     ],
-     "rej": {
-      "total": 429,
-      "noImage": 1,
-      "tinyImage": 0,
-      "shortPath": 0,
-      "samePage": 2,
-      "banner": 0,
-      "dup": 155,
-      "nonProduct": 0,
-      "landing": 0,
-      "siteMenu": 235,
-      "offSite": 0
-     }
-    },
-    {
-     "url": "https://www.barbour.com/row/womens/womens-clothing/womens-sweatshirts-hoodies",
-     "count": 36,
-     "productShaped": 0,
-     "note": "",
-     "sample": [
-      {
-       "name": "Elswith Sweatshirt White",
-       "productUrl": "https://www.barbour.com/row/elswith-sweatshirt-LOL0711WH11.html",
-       "price": ""
-      },
-      {
-       "name": "Conway Quilted Sweatshirt Nutmeg",
-       "productUrl": "https://www.barbour.com/row/conway-quilted-sweatshirt-LQS0073PI15.html",
-       "price": ""
-      },
-      {
-       "name": "Seren Quilted Sweat Oyster",
-       "productUrl": "https://www.barbour.com/row/seren-quilted-sweat-LQS0069CR11.html",
-       "price": ""
-      }
-     ],
-     "rej": {
-      "total": 455,
-      "noImage": 3,
-      "tinyImage": 1,
-      "shortPath": 0,
-      "samePage": 0,
-      "banner": 0,
-      "dup": 180,
-      "nonProduct": 0,
-      "landing": 0,
-      "siteMenu": 235,
-      "offSite": 0
-     }
-    },
-    {
-     "url": "https://www.barbour.com/row/womens/womens-clothing/womens-shirts-blouses",
-     "count": 36,
-     "productShaped": 0,
-     "note": "",
-     "sample": [
-      {
-       "name": "Seren Oversized Denim Shirt Denim Blue",
-       "productUrl": "https://www.barbour.com/row/seren-oversized-denim-shirt-LSH1765BL68.html",
-       "price": ""
-      },
-      {
-       "name": "Kirklees Relaxed Long-Sleeved Shirt Shadow Classic Painted Tartan",
-       "productUrl": "https://www.barbour.com/row/kirklees-relaxed-long-sleeved-shirt-LSH1769TN43.html",
-       "price": ""
-      },
-      {
-       "name": "Alix Overshirt Multi",
-       "productUrl": "https://www.barbour.com/row/alix-overshirt-LOS0100MI11.html",
-       "price": ""
-      }
-     ],
-     "rej": {
-      "total": 456,
-      "noImage": 1,
-      "tinyImage": 1,
-      "shortPath": 0,
-      "samePage": 2,
-      "banner": 0,
-      "dup": 181,
-      "nonProduct": 0,
-      "landing": 0,
-      "siteMenu": 235,
-      "offSite": 0
-     }
-    },
-    {
-     "url": "https://www.barbour.com/row/womens/womens-clothing/womens-dresses",
-     "count": 29,
-     "productShaped": 0,
-     "note": "",
-     "sample": [
-      {
-       "name": "Kenna Maxi Dress Black",
-       "productUrl": "https://www.barbour.com/row/kenna-maxi-dress-LDR1055BK11.html",
-       "price": ""
-      },
-      {
-       "name": "Molina Knitted Midi Dress Black",
-       "productUrl": "https://www.barbour.com/row/molina-knitted-midi-dress-LDR1050BK11.html",
-       "price": ""
-      },
-      {
-       "name": "Carville Midi Dress Muted Tartan",
-       "productUrl": "https://www.barbour.com/row/carville-midi-dress-LDR1042TN91.html",
-       "price": ""
-      }
-     ],
-     "rej": {
-      "total": 411,
-      "noImage": 1,
-      "tinyImage": 0,
-      "shortPath": 0,
-      "samePage": 2,
-      "banner": 0,
-      "dup": 144,
-      "nonProduct": 0,
-      "landing": 0,
-      "siteMenu": 235,
-      "offSite": 0
-     }
-    },
-    {
-     "url": "https://www.barbour.com/row/womens/womens-clothing/womens-trousers",
-     "count": 33,
-     "productShaped": 0,
-     "note": "",
-     "sample": [
-      {
-       "name": "Gabriette Stretch Skinny Jeans Black",
-       "productUrl": "https://www.barbour.com/row/gabriette-stretch-skinny-jeans-LTR0447BK11.html",
-       "price": ""
-      },
-      {
-       "name": "Ellen Cropped Trousers Black",
-       "productUrl": "https://www.barbour.com/row/ellen-cropped-trousers-LTR0452BK11.html",
-       "price": ""
-      },
-      {
-       "name": "Hinton Flared Jeans Original Ecru",
-       "productUrl": "https://www.barbour.com/row/hinton-flared-jeans-LTR0430BE13.html",
-       "price": ""
-      }
-     ],
-     "rej": {
-      "total": 418,
-      "noImage": 1,
-      "tinyImage": 0,
-      "shortPath": 0,
-      "samePage": 2,
-      "banner": 0,
-      "dup": 147,
-      "nonProduct": 0,
-      "landing": 0,
-      "siteMenu": 235,
-      "offSite": 0
-     }
-    }
-   ],
-   "secs": 299,
-   "dropped": 0,
-   "cut": false,
-   "sample": [
-    {
-     "name": "Rosalie T-Shirt White",
-     "productUrl": "https://www.barbour.com/row/rosalie-t-shirt-LTS0730WH11.html"
-    },
-    {
-     "name": "Niamh Logo T-Shirt White",
-     "productUrl": "https://www.barbour.com/row/niamh-logo-t-shirt-LTS0735WH11.html"
-    },
-    {
-     "name": "Colletta T-Shirt Nutmeg",
-     "productUrl": "https://www.barbour.com/row/colletta-t-shirt-LTS0757BR13.html"
-    },
-    {
-     "name": "Barbour x Mul Heaton Oversized T-Shirt White",
-     "productUrl": "https://www.barbour.com/row/barbour-x-mul-heaton-oversized-t-shirt-LTS0740WH11.html"
-    },
-    {
-     "name": "Amaya Logo T-Shirt Black",
-     "productUrl": "https://www.barbour.com/row/amaya-logo-t-shirt-LTS0758BK11.html"
-    }
-   ],
-   "verdict": "자동화 가능"
-  },
   {
    "brand": "Boldest",
    "site": "kolonmall.com.boldest",
@@ -348,7 +122,7 @@
      }
     }
    ],
-   "secs": 71,
+   "secs": 72,
    "dropped": 0,
    "cut": false,
    "sample": [
@@ -386,10 +160,10 @@
    "stored": 800,
    "storeErr": "",
    "cats": {
-    "tops": 43,
-    "sweatshirts": 53,
-    "shirts": 56,
-    "dresses": 39,
+    "tops": 44,
+    "sweatshirts": 52,
+    "shirts": 57,
+    "dresses": 38,
     "pants": 49
    },
    "perUrl": [
@@ -400,32 +174,32 @@
      "note": "",
      "sample": [
       {
-       "name": "Ultimate Breton in Pale Blue, Pink and White Stripes",
-       "productUrl": "https://www.crewclothing.co.uk/products/ultimate-breton-in-pale-blue-pink-and-white-stripes",
+       "name": "Ultimate Breton in Cameo Blue and White Stripes",
+       "productUrl": "https://www.crewclothing.co.uk/products/ultimate-breton-in-cameo-blue-and-white-stripes",
        "price": ""
       },
       {
-       "name": "Perfect Striped Crew Neck Slub T-Shirt in Navy Blue",
-       "productUrl": "https://www.crewclothing.co.uk/products/perfect-striped-crew-neck-slub-t-shirt-in-navy-blue",
+       "name": "Ultimate Breton in Navy and White",
+       "productUrl": "https://www.crewclothing.co.uk/products/ultimate-breton-in-navy-and-white",
        "price": ""
       },
       {
-       "name": "Perfect V Neck Slub T-Shirt in Black",
-       "productUrl": "https://www.crewclothing.co.uk/products/perfect-v-neck-slub-t-shirt-in-black",
+       "name": "Cotton-Slub Perfect Crew Tee in White and Blue Stripe",
+       "productUrl": "https://www.crewclothing.co.uk/products/cotton-slub-perfect-crew-tee-in-white-and-blue-stripe",
        "price": ""
       }
      ],
      "rej": {
-      "total": 510,
-      "noImage": 11,
+      "total": 528,
+      "noImage": 358,
       "tinyImage": 0,
-      "shortPath": 0,
+      "shortPath": 1,
       "samePage": 0,
       "banner": 0,
-      "dup": 94,
-      "nonProduct": 0,
+      "dup": 93,
+      "nonProduct": 2,
       "landing": 0,
-      "siteMenu": 356,
+      "siteMenu": 25,
       "offSite": 1
      }
     },
@@ -446,22 +220,22 @@
        "price": ""
       },
       {
-       "name": "Henley Half-Zip Sweatshirt in Pink",
-       "productUrl": "https://www.crewclothing.co.uk/products/henley-half-zip-sweatshirt-in-pink",
+       "name": "Henley Crew Neck Sweatshirt in Pink",
+       "productUrl": "https://www.crewclothing.co.uk/products/henley-crew-neck-sweatshirt-in-pink",
        "price": ""
       }
      ],
      "rej": {
-      "total": 493,
-      "noImage": 14,
+      "total": 512,
+      "noImage": 361,
       "tinyImage": 0,
-      "shortPath": 0,
+      "shortPath": 1,
       "samePage": 0,
       "banner": 0,
       "dup": 74,
-      "nonProduct": 0,
+      "nonProduct": 2,
       "landing": 0,
-      "siteMenu": 356,
+      "siteMenu": 25,
       "offSite": 1
      }
     },
@@ -477,27 +251,27 @@
        "price": ""
       },
       {
-       "name": "Frill Neck Poplin Blouse in Blue and White Stripes",
-       "productUrl": "https://www.crewclothing.co.uk/products/frill-neck-poplin-blouse-in-blue-and-white-stripes",
+       "name": "Flannel Blouse in Pink and Navy Gingham",
+       "productUrl": "https://www.crewclothing.co.uk/products/flannel-blouse-in-pink-and-navy-gingham",
        "price": ""
       },
       {
-       "name": "Viscose Twill Drapey Shirt in Cerise Floral Print",
-       "productUrl": "https://www.crewclothing.co.uk/products/viscose-twill-drapey-shirt-in-cerise-floral-print",
+       "name": "Classic Fit Lulworth Shirt in Blue Floral",
+       "productUrl": "https://www.crewclothing.co.uk/products/classic-fit-lulworth-shirt-in-blue-floral",
        "price": ""
       }
      ],
      "rej": {
-      "total": 489,
-      "noImage": 11,
+      "total": 504,
+      "noImage": 358,
       "tinyImage": 0,
-      "shortPath": 0,
+      "shortPath": 1,
       "samePage": 0,
       "banner": 0,
-      "dup": 73,
-      "nonProduct": 0,
+      "dup": 69,
+      "nonProduct": 2,
       "landing": 0,
-      "siteMenu": 356,
+      "siteMenu": 25,
       "offSite": 1
      }
     },
@@ -513,27 +287,27 @@
        "price": ""
       },
       {
-       "name": "Mixed Rib Crew Neck Dress in Navy",
-       "productUrl": "https://www.crewclothing.co.uk/products/mixed-rib-crew-neck-dress-in-navy",
+       "name": "Demi Denim Shift Dress in Indigo",
+       "productUrl": "https://www.crewclothing.co.uk/products/demi-denim-shift-dress-in-indigo",
        "price": ""
       },
       {
-       "name": "Long Sleeve Sienna Shirt Dress in Rose Sketch Print",
-       "productUrl": "https://www.crewclothing.co.uk/products/long-sleeve-sienna-shirt-dress-in-rose-sketch-print",
+       "name": "Amelia Linen-Blend Shift Dress in Blue Hibiscus",
+       "productUrl": "https://www.crewclothing.co.uk/products/amelia-linen-blend-shift-dress-in-blue-hibiscus",
        "price": ""
       }
      ],
      "rej": {
-      "total": 477,
-      "noImage": 16,
+      "total": 496,
+      "noImage": 363,
       "tinyImage": 0,
-      "shortPath": 0,
+      "shortPath": 1,
       "samePage": 0,
       "banner": 0,
       "dup": 56,
-      "nonProduct": 0,
+      "nonProduct": 2,
       "landing": 0,
-      "siteMenu": 356,
+      "siteMenu": 25,
       "offSite": 1
      }
     },
@@ -549,39 +323,35 @@
        "price": ""
       },
       {
-       "name": "Barrel-Leg Jeans in Black",
-       "productUrl": "https://www.crewclothing.co.uk/products/barrel-leg-jeans-in-black",
+       "name": "5 Pocket Velvet Straight Trouser in Black",
+       "productUrl": "https://www.crewclothing.co.uk/products/5-pocket-velvet-straight-trouser-in-black",
        "price": ""
       },
       {
-       "name": "Cropped Wide-Leg Viscose-Tencel Trousers in Blue Floral Print",
-       "productUrl": "https://www.crewclothing.co.uk/products/cropped-wide-leg-viscose-tencel-trousers-in-blue-floral-print",
+       "name": "Smart Chino in Blue",
+       "productUrl": "https://www.crewclothing.co.uk/products/smart-chino-in-blue",
        "price": ""
       }
      ],
      "rej": {
-      "total": 503,
-      "noImage": 15,
+      "total": 519,
+      "noImage": 362,
       "tinyImage": 0,
-      "shortPath": 0,
+      "shortPath": 1,
       "samePage": 0,
       "banner": 0,
-      "dup": 83,
-      "nonProduct": 0,
+      "dup": 80,
+      "nonProduct": 2,
       "landing": 0,
-      "siteMenu": 356,
+      "siteMenu": 25,
       "offSite": 1
      }
     }
    ],
-   "secs": 343,
+   "secs": 341,
    "dropped": 0,
    "cut": false,
    "sample": [
-    {
-     "name": "Ultimate Breton in Pale Blue, Pink and White Stripes",
-     "productUrl": "https://www.crewclothing.co.uk/products/ultimate-breton-in-pale-blue-pink-and-white-stripes"
-    },
     {
      "name": "Ultimate Breton in Cameo Blue and White Stripes",
      "productUrl": "https://www.crewclothing.co.uk/products/ultimate-breton-in-cameo-blue-and-white-stripes"
@@ -591,12 +361,16 @@
      "productUrl": "https://www.crewclothing.co.uk/products/ultimate-breton-in-pink-and-navy-stripes"
     },
     {
+     "name": "Ultimate Breton in Pale Blue, Pink and White Stripes",
+     "productUrl": "https://www.crewclothing.co.uk/products/ultimate-breton-in-pale-blue-pink-and-white-stripes"
+    },
+    {
      "name": "Ultimate Breton in Sand and White Stripes",
      "productUrl": "https://www.crewclothing.co.uk/products/ultimate-breton-in-sand-and-white-stripes"
     },
     {
-     "name": "Ultimate Breton in Green and White Stripes",
-     "productUrl": "https://www.crewclothing.co.uk/products/ultimate-breton-in-green-and-white-stripes"
+     "name": "Perfect Crew Cotton-Slub Tee in Cherry Red",
+     "productUrl": "https://www.crewclothing.co.uk/products/perfect-crew-cotton-slub-tee-in-cherry-red"
     }
    ],
    "verdict": "자동화 가능"
@@ -608,14 +382,14 @@
    "engineSource": "default",
    "fresh": false,
    "storeMode": "replace",
-   "collected": 86,
-   "stored": 86,
+   "collected": 87,
+   "stored": 87,
    "storeErr": "",
    "cats": {
     "shirts": 18,
-    "tops": 25,
-    "sweatshirts": 24,
-    "pants": 19
+    "tops": 24,
+    "sweatshirts": 25,
+    "pants": 20
    },
    "perUrl": [
     {
@@ -635,19 +409,19 @@
        "price": "$16.49"
       },
       {
-       "name": "womens force sun defender relaxed t shirt",
-       "productUrl": "https://www.carhartt.com/product/106830/womens-force-sun-defender-relaxed-t-shirt",
-       "price": "$12.49"
+       "name": "womens force sun defender relaxed ls logo t shirt",
+       "productUrl": "https://www.carhartt.com/product/106632/womens-force-sun-defender-relaxed-ls-logo-t-shirt",
+       "price": "$17.49"
       }
      ],
      "rej": {
-      "total": 887,
+      "total": 889,
       "noImage": 711,
       "tinyImage": 24,
       "shortPath": 3,
       "samePage": 0,
       "banner": 0,
-      "dup": 17,
+      "dup": 19,
       "nonProduct": 64,
       "landing": 2,
       "siteMenu": 42,
@@ -774,14 +548,14 @@
        "price": "$64.99"
       },
       {
-       "name": "Women's Ford Coverall",
-       "productUrl": "https://www.carhartt.com/product/107945/womens-ford-coverall",
-       "price": "$134.99"
+       "name": "FR Tiller Jean",
+       "productUrl": "https://www.carhartt.com/product/107228/fr-tiller-jean",
+       "price": "$119.99"
       },
       {
-       "name": "Women's Force Ripstop Shortall",
-       "productUrl": "https://www.carhartt.com/product/107398/womens-force-ripstop-shortall",
-       "price": "$50.99"
+       "name": "Women's TENCEL™ Fiber Series Relaxed Fit Twill Jogger",
+       "productUrl": "https://www.carhartt.com/product/106522/womens-tencel-fiber-series-relaxed-fit-twill-jogger",
+       "price": "$39.99"
       }
      ],
      "rej": {
@@ -799,7 +573,7 @@
      }
     }
    ],
-   "secs": 298,
+   "secs": 300,
    "dropped": 0,
    "cut": false,
    "sample": [
@@ -1025,7 +799,7 @@
      }
     }
    ],
-   "secs": 363,
+   "secs": 359,
    "dropped": 12,
    "cut": false,
    "sample": [
@@ -1059,13 +833,13 @@
    "engineSource": "default",
    "fresh": false,
    "storeMode": "replace",
-   "collected": 483,
-   "stored": 483,
+   "collected": 484,
+   "stored": 484,
    "storeErr": "",
    "cats": {
-    "sweatshirts": 82,
-    "tops": 178,
-    "pants": 181,
+    "sweatshirts": 84,
+    "tops": 179,
+    "pants": 179,
     "shirts": 6,
     "dresses": 36
    },
@@ -1082,19 +856,19 @@
        "price": "$12"
       },
       {
-       "name": "Blake Rib Henley Long Sleeve, COLLEGIATE NAVY",
-       "productUrl": "https://cottonon.com/US/blake-rib-henley-long-sleeve/2061297-03.html",
+       "name": "Hold Me Keyhole Tank, BLACK",
+       "productUrl": "https://cottonon.com/US/hold-me-keyhole-tank/2062411-01.html",
        "price": "$29.99"
       },
       {
-       "name": "Close Knit V-Neck Top, CHARCOAL MINI STRIPE",
-       "productUrl": "https://cottonon.com/US/close-knit-v-neck-top/2061411-07.html",
-       "price": "$29.99"
+       "name": "Blake Rib Scoop Tank, LISA STRIPE VINTAGE WHITE/DARK OAK",
+       "productUrl": "https://cottonon.com/US/blake-rib-scoop-tank/2061776-20.html",
+       "price": "$19.99"
       }
      ],
      "rej": {
-      "total": 782,
-      "noImage": 293,
+      "total": 785,
+      "noImage": 296,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 2,
@@ -1118,19 +892,19 @@
        "price": "$12"
       },
       {
-       "name": "Oversized Zip Through Hoodie, TREETOP GREEN",
-       "productUrl": "https://cottonon.com/US/oversized-zip-through-hoodie/2060862-19.html",
-       "price": "$59.99"
+       "name": "Plush Cropped Bubble Hoodie, PREP SPORT NAVY",
+       "productUrl": "https://cottonon.com/US/plush-cropped-bubble-hoodie/6339823-07.html",
+       "price": "$49.99"
       },
       {
-       "name": "Sculpt Fleece Mini Short, CLOUDY GREY MARLE",
-       "productUrl": "https://cottonon.com/US/sculpt-fleece-mini-short/6340260-03.html",
-       "price": "$15.00"
+       "name": "Quarter Zip Sweatshirt, SHADOWSTONE",
+       "productUrl": "https://cottonon.com/US/quarter-zip-sweatshirt/2061766-07.html",
+       "price": "$24.98"
       }
      ],
      "rej": {
-      "total": 743,
-      "noImage": 254,
+      "total": 744,
+      "noImage": 255,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 2,
@@ -1144,8 +918,8 @@
     },
     {
      "url": "https://cottonon.com/US/co/women/women-clothing/womens-tops/womens-shirts-blouses/",
-     "count": 31,
-     "productShaped": 27,
+     "count": 34,
+     "productShaped": 30,
      "note": "",
      "sample": [
       {
@@ -1154,9 +928,9 @@
        "price": "$12"
       },
       {
-       "name": "Emily Micro Top, LEMON ZEST",
-       "productUrl": "https://cottonon.com/US/emily-micro-top/2059979-05.html",
-       "price": "$10.00"
+       "name": "Maya Rouched Shirt, INDY DITSY PINSTRIPE COSMIC STAR",
+       "productUrl": "https://cottonon.com/US/maya-rouched-shirt/2060694-09.html",
+       "price": "$20.00"
       },
       {
        "name": "personal information policy.html",
@@ -1165,8 +939,8 @@
       }
      ],
      "rej": {
-      "total": 664,
-      "noImage": 206,
+      "total": 672,
+      "noImage": 211,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 2,
@@ -1190,8 +964,8 @@
        "price": "$12"
       },
       {
-       "name": "Rumi Open Knit Mini Dress, OCEAN INK",
-       "productUrl": "https://cottonon.com/US/rumi-open-knit-mini-dress/6339364-02.html",
+       "name": "Rumi Open Knit Mini Dress, ESPRESSO",
+       "productUrl": "https://cottonon.com/US/rumi-open-knit-mini-dress/6339364-04.html",
        "price": "$20.00"
       },
       {
@@ -1226,13 +1000,13 @@
        "price": "$12"
       },
       {
-       "name": "Cloud Soft Wide Leg Flannel Pant, ISLA MICRO CHECK DAYDREAM BLUE",
-       "productUrl": "https://cottonon.com/US/cloud-soft-wide-leg-flannel-pant/6340136-01.html",
-       "price": "$25.00"
+       "name": "Haven Wide Leg Pant, BLACK",
+       "productUrl": "https://cottonon.com/US/haven-wide-leg-pant/2058429-01.html",
+       "price": "$49.99"
       },
       {
-       "name": "Curvy Flare Jean, ONYX BLACK",
-       "productUrl": "https://cottonon.com/US/curvy-flare-jean/2056532-08.html",
+       "name": "Curvy Stretch Straight Jean, PALM BLUE RIP",
+       "productUrl": "https://cottonon.com/US/curvy-stretch-straight-jean/2056530-04.html",
        "price": "$20.00"
       }
      ],
@@ -1251,10 +1025,14 @@
      }
     }
    ],
-   "secs": 530,
+   "secs": 539,
    "dropped": 4,
    "cut": false,
    "sample": [
+    {
+     "name": "Softest Luxe Off Shoulder Knit, RUSSET CLAY MINI STRIPE",
+     "productUrl": "https://cottonon.com/US/softest-luxe-off-shoulder-knit/2061154-24.html"
+    },
     {
      "name": "Softest Luxe Off Shoulder Knit, PORCELAIN",
      "productUrl": "https://cottonon.com/US/softest-luxe-off-shoulder-knit/2061154-16.html"
@@ -1264,16 +1042,12 @@
      "productUrl": "https://cottonon.com/US/everyday-smooth-long-sleeve/2061863-02.html"
     },
     {
-     "name": "90S Vee 3/4 Sleeve, BLACK",
-     "productUrl": "https://cottonon.com/US/90s-vee-3%2F4-sleeve/2062410-02.html"
-    },
-    {
      "name": "Hold Me Cami, BLACK",
      "productUrl": "https://cottonon.com/US/hold-me-cami/2060406-07.html"
     },
     {
-     "name": "Softest Luxe Off Shoulder Knit, RUSSET CLAY MINI STRIPE",
-     "productUrl": "https://cottonon.com/US/softest-luxe-off-shoulder-knit/2061154-24.html"
+     "name": "Everyday Smooth Long Sleeve, DARK OAK",
+     "productUrl": "https://cottonon.com/US/everyday-smooth-long-sleeve/2061863-04.html"
     }
    ],
    "verdict": "자동화 가능"
@@ -1318,15 +1092,15 @@
      ],
      "rej": {
       "total": 204,
-      "noImage": 16,
+      "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
       "dup": 0,
-      "nonProduct": 1,
+      "nonProduct": 0,
       "landing": 0,
-      "siteMenu": 187,
+      "siteMenu": 189,
       "offSite": 0
      }
     },
@@ -1354,15 +1128,15 @@
      ],
      "rej": {
       "total": 204,
-      "noImage": 16,
+      "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
       "dup": 0,
-      "nonProduct": 1,
+      "nonProduct": 0,
       "landing": 0,
-      "siteMenu": 187,
+      "siteMenu": 189,
       "offSite": 0
      }
     },
@@ -1390,15 +1164,15 @@
      ],
      "rej": {
       "total": 204,
-      "noImage": 16,
+      "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
       "dup": 0,
-      "nonProduct": 1,
+      "nonProduct": 0,
       "landing": 0,
-      "siteMenu": 187,
+      "siteMenu": 189,
       "offSite": 0
      }
     },
@@ -1419,27 +1193,27 @@
        "price": ""
       },
       {
-       "name": "pantalon combi short mora dep40e0862100",
-       "productUrl": "https://gerarddarel.com/en-us/products/pantalon-combi-short-mora_dep40e0862100",
+       "name": "pantalon combi short mio dep48e0769100",
+       "productUrl": "https://gerarddarel.com/en-us/products/pantalon-combi-short-mio_dep48e0769100",
        "price": ""
       }
      ],
      "rej": {
       "total": 204,
-      "noImage": 16,
+      "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
       "dup": 0,
-      "nonProduct": 1,
+      "nonProduct": 0,
       "landing": 0,
-      "siteMenu": 187,
+      "siteMenu": 189,
       "offSite": 0
      }
     }
    ],
-   "secs": 248,
+   "secs": 246,
    "dropped": 0,
    "cut": false,
    "sample": [
@@ -1477,11 +1251,11 @@
    "stored": 654,
    "storeErr": "",
    "cats": {
-    "tops": 205,
+    "tops": 206,
     "shirts": 156,
     "sweatshirts": 46,
     "dresses": 148,
-    "pants": 99
+    "pants": 98
    },
    "perUrl": [
     {
@@ -1558,8 +1332,8 @@
     },
     {
      "url": "https://www.gestuz.com/en-us/shop/knitwear-cardigans",
-     "count": 117,
-     "productShaped": 117,
+     "count": 118,
+     "productShaped": 118,
      "note": "",
      "sample": [
       {
@@ -1568,8 +1342,8 @@
        "price": "$270.00"
       },
       {
-       "name": "AlphaGZ Cardigan LOOKBOOK FRONT 10905931-104685",
-       "productUrl": "https://www.gestuz.com/en-us/alphagz-cardigan--10905931-104685",
+       "name": "AlphaGZ Cardigan LOOKBOOK FRONT 10905931-100493",
+       "productUrl": "https://www.gestuz.com/en-us/alphagz-cardigan--10905931-100493",
        "price": "$230.00"
       },
       {
@@ -1640,24 +1414,24 @@
        "price": "$400.003"
       },
       {
-       "name": "GZzebba Dress LOOKBOOK FRONT 10910342-107873",
-       "productUrl": "https://www.gestuz.com/en-us/gzzebba-dress--10910342-107873",
-       "price": "$92.50"
+       "name": "GZdemia Dress LOOKBOOK FRONT 10910411-107880",
+       "productUrl": "https://www.gestuz.com/en-us/gzdemia-dress--10910411-107880",
+       "price": "$100.00"
       },
       {
-       "name": "JillyGZ Dress LOOKBOOK FRONT 10908867-105507",
-       "productUrl": "https://www.gestuz.com/en-us/jillygz-dress--10908867-105507",
+       "name": "MessiGZ Dress LOOKBOOK FRONT 10909340-100017",
+       "productUrl": "https://www.gestuz.com/en-us/messigz-dress--10909340-100017",
        "price": "$100.00"
       }
      ],
      "rej": {
-      "total": 214,
+      "total": 218,
       "noImage": 18,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 29,
+      "dup": 33,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 106,
@@ -1666,8 +1440,8 @@
     },
     {
      "url": "https://www.gestuz.com/en-us/shop/trousers",
-     "count": 99,
-     "productShaped": 99,
+     "count": 98,
+     "productShaped": 98,
      "note": "",
      "sample": [
       {
@@ -1701,7 +1475,7 @@
      }
     }
    ],
-   "secs": 196,
+   "secs": 190,
    "dropped": 0,
    "cut": false,
    "sample": [
@@ -1735,21 +1509,21 @@
    "engineSource": "default",
    "fresh": false,
    "storeMode": "replace",
-   "collected": 204,
-   "stored": 204,
+   "collected": 214,
+   "stored": 214,
    "storeErr": "",
    "cats": {
-    "sweatshirts": 24,
-    "tops": 37,
-    "pants": 105,
-    "shirts": 37,
-    "dresses": 1
+    "sweatshirts": 4,
+    "tops": 28,
+    "pants": 96,
+    "shirts": 38,
+    "dresses": 48
    },
    "perUrl": [
     {
      "url": "https://www.jcrew.com/plp/womens/categories/clothing/tees-and-tanks",
-     "count": 30,
-     "productShaped": 26,
+     "count": 31,
+     "productShaped": 27,
      "note": "",
      "sample": [
       {
@@ -1758,9 +1532,9 @@
        "price": "$34.50"
       },
       {
-       "name": "CT029",
-       "productUrl": "https://www.jcrew.com/p/womens/categories/clothing/tees-and-tanks/CT029",
-       "price": "$22.50"
+       "name": "CX180",
+       "productUrl": "https://www.jcrew.com/p/womens/categories/clothing/tees-and-tanks/CX180",
+       "price": "$46.50"
       },
       {
        "name": "accessories",
@@ -1769,29 +1543,29 @@
       }
      ],
      "rej": {
-      "total": 591,
-      "noImage": 21,
+      "total": 596,
+      "noImage": 23,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 4,
       "banner": 0,
-      "dup": 152,
+      "dup": 151,
       "nonProduct": 1,
       "landing": 0,
-      "siteMenu": 383,
+      "siteMenu": 386,
       "offSite": 0
      }
     },
     {
      "url": "https://www.jcrew.com/plp/womens/categories/clothing/sweatshirts-and-sweatpants",
-     "count": 36,
-     "productShaped": 32,
+     "count": 37,
+     "productShaped": 33,
      "note": "",
      "sample": [
       {
-       "name": "CZ856",
-       "productUrl": "https://www.jcrew.com/p/womens/categories/clothing/sweatshirts-and-sweatpants/matching-sets/waffle-knit-contrast-stitch-henley/CZ856",
-       "price": "$98"
+       "name": "DA897",
+       "productUrl": "https://www.jcrew.com/p/womens/categories/clothing/sweatshirts-and-sweatpants/zipups/us-ski-amp-snowboard-by-jcrew-sherpa-zip-up-jacket/DA897",
+       "price": "$228"
       },
       {
        "name": "DA162",
@@ -1805,23 +1579,23 @@
       }
      ],
      "rej": {
-      "total": 539,
+      "total": 541,
       "noImage": 28,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 3,
       "banner": 0,
-      "dup": 88,
+      "dup": 86,
       "nonProduct": 1,
       "landing": 0,
-      "siteMenu": 383,
+      "siteMenu": 386,
       "offSite": 0
      }
     },
     {
      "url": "https://www.jcrew.com/plp/womens/categories/clothing/shirts-and-tops",
-     "count": 46,
-     "productShaped": 41,
+     "count": 47,
+     "productShaped": 42,
      "note": "",
      "sample": [
       {
@@ -1830,9 +1604,9 @@
        "price": "$59.50"
       },
       {
-       "name": "MQ214",
-       "productUrl": "https://www.jcrew.com/m/womens/categories/clothing/shirts-and-tops/MQ214",
-       "price": "$148"
+       "name": "CX335",
+       "productUrl": "https://www.jcrew.com/p/womens/categories/clothing/shirts-and-tops/CX335",
+       "price": "$168"
       },
       {
        "name": "accessories",
@@ -1841,34 +1615,34 @@
       }
      ],
      "rej": {
-      "total": 590,
-      "noImage": 43,
+      "total": 594,
+      "noImage": 44,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 4,
       "banner": 0,
-      "dup": 113,
+      "dup": 112,
       "nonProduct": 1,
       "landing": 0,
-      "siteMenu": 383,
+      "siteMenu": 386,
       "offSite": 0
      }
     },
     {
      "url": "https://www.jcrew.com/plp/womens/categories/clothing/dresses-and-jumpsuits",
-     "count": 49,
-     "productShaped": 45,
+     "count": 52,
+     "productShaped": 47,
      "note": "",
      "sample": [
       {
-       "name": "CZ835",
-       "productUrl": "https://www.jcrew.com/p/womens/categories/clothing/tees-and-tanks/CZ835",
-       "price": "$39.50"
+       "name": "CX657",
+       "productUrl": "https://www.jcrew.com/p/womens/categories/clothing/dresses-and-jumpsuits/mini-zip-up-shirt-dress-with-embellishments/CX657",
+       "price": "$198"
       },
       {
-       "name": "CX603",
-       "productUrl": "https://www.jcrew.com/p/womens/categories/clothing/sweatshirts-and-sweatpants/pullovers/CX603",
-       "price": "$64.50"
+       "name": "CZ479",
+       "productUrl": "https://www.jcrew.com/p/womens/categories/clothing/dresses-and-jumpsuits/tie-back-midi-dress-in-tartan-jacquard/CZ479",
+       "price": "$198"
       },
       {
        "name": "accessories",
@@ -1877,34 +1651,34 @@
       }
      ],
      "rej": {
-      "total": 584,
-      "noImage": 28,
+      "total": 568,
+      "noImage": 41,
       "tinyImage": 0,
       "shortPath": 0,
-      "samePage": 0,
+      "samePage": 5,
       "banner": 0,
-      "dup": 123,
+      "dup": 83,
       "nonProduct": 1,
       "landing": 0,
-      "siteMenu": 383,
+      "siteMenu": 386,
       "offSite": 0
      }
     },
     {
      "url": "https://www.jcrew.com/plp/womens/categories/clothing/pants",
-     "count": 70,
-     "productShaped": 66,
+     "count": 69,
+     "productShaped": 65,
      "note": "",
      "sample": [
       {
-       "name": "DA111",
-       "productUrl": "https://www.jcrew.com/p/womens/categories/clothing/pants/barrel/luna-pant-in-satin-jacquard/DA111",
+       "name": "CZ618",
+       "productUrl": "https://www.jcrew.com/p/womens/categories/clothing/pants/barrel/exaggerated-barrel-pant-in-wide-wale-corduroy/CZ618",
        "price": "$168"
       },
       {
-       "name": "CP954",
-       "productUrl": "https://www.jcrew.com/p/womens/categories/clothing/pants/relaxed/cosmo-pant-in-stripe/CP954",
-       "price": "$145.99"
+       "name": "CP436",
+       "productUrl": "https://www.jcrew.com/p/womens/categories/clothing/pants/flare/kaya-pant-in-four-season-stretch/CP436",
+       "price": "$98.50"
       },
       {
        "name": "ME771",
@@ -1913,21 +1687,21 @@
       }
      ],
      "rej": {
-      "total": 485,
+      "total": 489,
       "noImage": 26,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 5,
       "banner": 0,
-      "dup": 47,
+      "dup": 49,
       "nonProduct": 1,
       "landing": 0,
-      "siteMenu": 383,
+      "siteMenu": 386,
       "offSite": 0
      }
     }
    ],
-   "secs": 221,
+   "secs": 186,
    "dropped": 4,
    "cut": false,
    "sample": [
@@ -1961,12 +1735,12 @@
    "engineSource": "default",
    "fresh": false,
    "storeMode": "replace",
-   "collected": 215,
+   "collected": 216,
    "stored": 531,
    "storeErr": "",
    "cats": {
     "tops": 6,
-    "pants": 153,
+    "pants": 154,
     "sweatshirts": 1,
     "shirts": 12,
     "dresses": 43
@@ -1989,14 +1763,14 @@
        "price": "$178.00"
       },
       {
-       "name": "Woman wearing a nautical navy Kate Sleeveless Ruffle Top by J.McLaughlin, showcasing effortlessly stylish design and enduring elegance in a sleeveless",
-       "productUrl": "https://www.jmclaughlin.com/products/kate-sleeveless-ruffle-top-solid-nautical-navy",
-       "price": "$138.00"
+       "name": "A woman wearing a white Robin Tank by J.McLaughlin, styled with a woven belt and layered necklaces, showcasing effortlessly stylish and enduring desig",
+       "productUrl": "https://www.jmclaughlin.com/products/robin-tank-solid-white",
+       "price": "$68.00"
       }
      ],
      "rej": {
-      "total": 204,
-      "noImage": 161,
+      "total": 186,
+      "noImage": 143,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
@@ -2015,14 +1789,14 @@
      "note": "",
      "sample": [
       {
-       "name": "Barrett Sequin Shirt by J.McLaughlin in rich Bordeaux red with shimmering sequins long sleeves and button front styled with blue jeans",
-       "productUrl": "https://www.jmclaughlin.com/products/barrett-sequin-shirt-solid-bordeaux",
+       "name": "J.McLaughlin Victoria Cotton Sateen Shirt in white with hidden placket and softly flared stand collar styled with dark sequined trousers",
+       "productUrl": "https://www.jmclaughlin.com/products/victoria-shirt-solid-white",
        "price": ""
       },
       {
-       "name": "J.McLaughlin Vienna Silk Blend Blouse in Heritage Paisley modeled with scarf tie neckline and softly voluminous sleeves styled with dark pants",
-       "productUrl": "https://www.jmclaughlin.com/products/vienna-silk-blend-blouse-heritage-paisley-wine-purple-orange",
-       "price": "$248.00"
+       "name": "Woman wearing a blue Lois Chambray Shirt by J.McLaughlin paired with white pants, showcasing a classic, effortlessly stylish look with enduring design",
+       "productUrl": "https://www.jmclaughlin.com/products/lois-chambray-shirt-solid-chambray",
+       "price": "$198.00"
       },
       {
        "name": "Woman wearing a brown Theodora Shirt by J.McLaughlin, featuring a classic button-up design made from innovative fabrics that reflect enduring designs ",
@@ -2031,13 +1805,13 @@
       }
      ],
      "rej": {
-      "total": 209,
-      "noImage": 165,
+      "total": 189,
+      "noImage": 147,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 2,
+      "dup": 1,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 40,
@@ -2056,9 +1830,9 @@
        "price": ""
       },
       {
-       "name": "J.McLaughlin Catalyst Bouclé Dress in textured gray bouclé with long sleeves and a flattering shaped silhouette",
-       "productUrl": "https://www.jmclaughlin.com/products/catalyst-boucle-dress-solid-black-off-white",
-       "price": "$278.00"
+       "name": "J.McLaughlin Cally Silk Blend Dress in Heritage Paisley with long blouson sleeves scarf necktie and flowing paisley midi silhouette",
+       "productUrl": "https://www.jmclaughlin.com/products/cally-silk-blend-dress-heritage-paisley-wine-purple-orange",
+       "price": "$348.00"
       },
       {
        "name": "Woman wearing a Winslet Chambray Dress by J.McLaughlin styled with a patterned scarf belt and flats, embodying effortlessly stylish and enduring desig",
@@ -2067,8 +1841,8 @@
       }
      ],
      "rej": {
-      "total": 204,
-      "noImage": 161,
+      "total": 186,
+      "noImage": 143,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
@@ -2082,8 +1856,8 @@
     },
     {
      "url": "https://www.jmclaughlin.com/collections/women-pants",
-     "count": 76,
-     "productShaped": 76,
+     "count": 77,
+     "productShaped": 77,
      "note": "",
      "sample": [
       {
@@ -2092,9 +1866,9 @@
        "price": ""
       },
       {
-       "name": "Woman wearing black Rylie Pants by J.McLaughlin paired with a light blue shirt and gray sweater draped over shoulders, showcasing effortlessly stylish",
-       "productUrl": "https://www.jmclaughlin.com/products/rylie-pants-solid-black",
-       "price": "$178.00"
+       "name": "J.McLaughlin Millbrook Dupioni Cotton Pants in cream styled with a bow blouse and patterned coat for an effortlessly polished look",
+       "productUrl": "https://www.jmclaughlin.com/products/millbrook-dupioni-cotton-pants-solid-champagne",
+       "price": "$228.00"
       },
       {
        "name": "Woman wearing pink Lenni Velvet Jeans by J.McLaughlin paired with a white cable-knit sweater and loafers, showcasing effortlessly stylish, enduring de",
@@ -2103,13 +1877,13 @@
       }
      ],
      "rej": {
-      "total": 213,
-      "noImage": 165,
+      "total": 197,
+      "noImage": 147,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 4,
+      "dup": 5,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 40,
@@ -2117,7 +1891,7 @@
      }
     }
    ],
-   "secs": 110,
+   "secs": 108,
    "dropped": 0,
    "cut": false,
    "sample": [
@@ -2373,7 +2147,7 @@
      }
     }
    ],
-   "secs": 251,
+   "secs": 249,
    "dropped": 0,
    "cut": false,
    "sample": [
@@ -2407,12 +2181,12 @@
    "engineSource": "default",
    "fresh": false,
    "storeMode": "replace",
-   "collected": 145,
-   "stored": 145,
+   "collected": 141,
+   "stored": 141,
    "storeErr": "",
    "cats": {
-    "tops": 49,
-    "sweatshirts": 58,
+    "tops": 47,
+    "sweatshirts": 56,
     "pants": 11,
     "dresses": 27
    },
@@ -2429,8 +2203,8 @@
        "price": ""
       },
       {
-       "name": "RUGBY POLO KNIT TOP, image 4",
-       "productUrl": "https://www.luckybrand.com/rugby-polo-knit-top/173794.html",
+       "name": "RUFFLE FLYAWAY KNIT TOP, image 4",
+       "productUrl": "https://www.luckybrand.com/ruffle-flyaway-knit-top/169193.html",
        "price": ""
       },
       {
@@ -2440,23 +2214,23 @@
       }
      ],
      "rej": {
-      "total": 567,
+      "total": 569,
       "noImage": 364,
-      "tinyImage": 50,
+      "tinyImage": 51,
       "shortPath": 18,
       "samePage": 0,
       "banner": 0,
       "dup": 48,
       "nonProduct": 4,
       "landing": 1,
-      "siteMenu": 46,
+      "siteMenu": 47,
       "offSite": 2
      }
     },
     {
      "url": "https://www.luckybrand.com/women/clothing/sweaters",
-     "count": 97,
-     "productShaped": 91,
+     "count": 96,
+     "productShaped": 90,
      "note": "수집 중 다른 페이지로 넘어가 여기까지만 씀(https://www.luckybrand.com/plaid-button-down-shirt/169962.html?dwvar_169962_color=463&catid=w-clothi)",
      "sample": [
       {
@@ -2470,22 +2244,22 @@
        "price": ""
       },
       {
-       "name": "LUCKY BRAND ROSE HEART CLASSIC CREW, image 3",
-       "productUrl": "https://www.luckybrand.com/lucky-brand-rose-heart-classic-crew/183535.html",
+       "name": "LONG SLEEVE HENLEY, image 4",
+       "productUrl": "https://www.luckybrand.com/long-sleeve-henley/179274.html",
        "price": ""
       }
      ],
      "rej": {
-      "total": 567,
+      "total": 569,
       "noImage": 364,
-      "tinyImage": 50,
+      "tinyImage": 51,
       "shortPath": 18,
       "samePage": 0,
       "banner": 0,
       "dup": 48,
       "nonProduct": 4,
       "landing": 1,
-      "siteMenu": 46,
+      "siteMenu": 47,
       "offSite": 2
      }
     },
@@ -2498,8 +2272,8 @@
     },
     {
      "url": "https://www.luckybrand.com/women/clothing/dresses",
-     "count": 71,
-     "productShaped": 65,
+     "count": 70,
+     "productShaped": 64,
      "note": "수집 중 다른 페이지로 넘어가 여기까지만 씀(https://www.luckybrand.com/plaid-button-down-shirt/169962.html?dwvar_169962_color=463&catid=w-clothi)",
      "sample": [
       {
@@ -2508,27 +2282,27 @@
        "price": ""
       },
       {
-       "name": "PRINTED EYELET TIERED MIDI DRESS, image 4",
-       "productUrl": "https://www.luckybrand.com/printed-eyelet-tiered-midi-dress/163807.html",
+       "name": "privacy policy.html",
+       "productUrl": "https://www.luckybrand.com/privacy-policy.html",
        "price": ""
       },
       {
-       "name": "LUCKY BRAND ROSE HEART CLASSIC CREW, image 3",
-       "productUrl": "https://www.luckybrand.com/lucky-brand-rose-heart-classic-crew/183535.html",
+       "name": "LONG SLEEVE HENLEY, image 4",
+       "productUrl": "https://www.luckybrand.com/long-sleeve-henley/179274.html",
        "price": ""
       }
      ],
      "rej": {
-      "total": 567,
+      "total": 569,
       "noImage": 364,
-      "tinyImage": 50,
+      "tinyImage": 51,
       "shortPath": 18,
       "samePage": 0,
       "banner": 0,
       "dup": 48,
       "nonProduct": 4,
       "landing": 1,
-      "siteMenu": 46,
+      "siteMenu": 47,
       "offSite": 2
      }
     },
@@ -2544,32 +2318,32 @@
        "price": ""
       },
       {
-       "name": "LACE TRIM SHORT SLEEVE MIDI DRESS, image 4",
-       "productUrl": "https://www.luckybrand.com/lace-trim-short-sleeve-midi-dress/174355.html",
+       "name": "QUILTED BOMBER JACKET, image 4",
+       "productUrl": "https://www.luckybrand.com/quilted-bomber-jacket/179239.html",
        "price": ""
       },
       {
-       "name": "LUCKY BRAND ROSE HEART CLASSIC CREW, image 3",
-       "productUrl": "https://www.luckybrand.com/lucky-brand-rose-heart-classic-crew/183535.html",
+       "name": "LONG SLEEVE HENLEY, image 4",
+       "productUrl": "https://www.luckybrand.com/long-sleeve-henley/179274.html",
        "price": ""
       }
      ],
      "rej": {
-      "total": 567,
+      "total": 569,
       "noImage": 364,
-      "tinyImage": 50,
+      "tinyImage": 51,
       "shortPath": 18,
       "samePage": 0,
       "banner": 0,
       "dup": 48,
       "nonProduct": 4,
       "landing": 1,
-      "siteMenu": 46,
+      "siteMenu": 47,
       "offSite": 2
      }
     }
    ],
-   "secs": 475,
+   "secs": 463,
    "dropped": 34,
    "cut": false,
    "sample": [
@@ -2603,20 +2377,20 @@
    "engineSource": "default",
    "fresh": false,
    "storeMode": "replace",
-   "collected": 456,
-   "stored": 456,
+   "collected": 376,
+   "stored": 376,
    "storeErr": "",
    "cats": {
-    "tops": 110,
-    "sweatshirts": 15,
-    "shirts": 53,
-    "dresses": 132,
-    "pants": 146
+    "tops": 99,
+    "sweatshirts": 11,
+    "shirts": 50,
+    "dresses": 84,
+    "pants": 132
    },
    "perUrl": [
     {
      "url": "https://www.meandem.com/us/tops/t-shirts",
-     "count": 48,
+     "count": 34,
      "productShaped": 0,
      "note": "",
      "sample": [
@@ -2628,7 +2402,7 @@
       {
        "name": "Summer Tee",
        "productUrl": "https://www.meandem.com/us/cheesecloth-t-shirt-pomegranate-red",
-       "price": "$115.00"
+       "price": ""
       },
       {
        "name": "ME+EM lookbook with model sat on a red sofa wearing a matching red suit with knit and white shirt underneath.",
@@ -2698,24 +2472,24 @@
        "price": ""
       },
       {
-       "name": "Smart Cuff Layering Top",
-       "productUrl": "https://www.meandem.com/us/shirt-cuff-layering-top-light-cream",
-       "price": ""
+       "name": "Barely There Sweater",
+       "productUrl": "https://www.meandem.com/us/barely-there-contrast-trim-jumper-mid-grey-melange-soft-white",
+       "price": "$225.00"
       },
       {
-       "name": "Base Layer Cami",
-       "productUrl": "https://www.meandem.com/us/fashion-first-aid-cami-nude",
-       "price": "$40.00"
+       "name": "Winter Blouse",
+       "productUrl": "https://www.meandem.com/us/super-soft-micro-cord-blouse-navy",
+       "price": "$265.00"
       }
      ],
      "rej": {
       "total": 421,
       "noImage": 11,
-      "tinyImage": 56,
+      "tinyImage": 49,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 88,
+      "dup": 95,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 191,
@@ -2724,6 +2498,42 @@
     },
     {
      "url": "https://www.meandem.com/us/dresses",
+     "count": 88,
+     "productShaped": 0,
+     "note": "",
+     "sample": [
+      {
+       "name": "Heritage DNA",
+       "productUrl": "https://www.meandem.com/us/the-heritage-capsule",
+       "price": ""
+      },
+      {
+       "name": "Draped Full-Length Dress",
+       "productUrl": "https://www.meandem.com/us/draped-neckline-straight-full-length-dress-black",
+       "price": ""
+      },
+      {
+       "name": "Belted Full-Length Dress",
+       "productUrl": "https://www.meandem.com/us/beautifully-draped-full-length-dress-eden-green",
+       "price": ""
+      }
+     ],
+     "rej": {
+      "total": 421,
+      "noImage": 10,
+      "tinyImage": 65,
+      "shortPath": 0,
+      "samePage": 0,
+      "banner": 0,
+      "dup": 77,
+      "nonProduct": 0,
+      "landing": 0,
+      "siteMenu": 195,
+      "offSite": 0
+     }
+    },
+    {
+     "url": "https://www.meandem.com/us/pants",
      "count": 136,
      "productShaped": 0,
      "note": "",
@@ -2734,60 +2544,24 @@
        "price": ""
       },
       {
-       "name": "Asymmetric Hem Dress",
-       "productUrl": "https://www.meandem.com/us/cord-velour-handkerchief-hem-midi-dress-merlot-red",
-       "price": "$425.00"
-      },
-      {
-       "name": "Belted Full-Length Dress",
-       "productUrl": "https://www.meandem.com/us/beautifully-draped-full-length-dress-eden-green",
-       "price": "$945.00"
-      }
-     ],
-     "rej": {
-      "total": 419,
-      "noImage": 10,
-      "tinyImage": 65,
-      "shortPath": 0,
-      "samePage": 0,
-      "banner": 0,
-      "dup": 75,
-      "nonProduct": 0,
-      "landing": 0,
-      "siteMenu": 195,
-      "offSite": 0
-     }
-    },
-    {
-     "url": "https://www.meandem.com/us/pants",
-     "count": 183,
-     "productShaped": 0,
-     "note": "",
-     "sample": [
-      {
-       "name": "Heritage DNA",
-       "productUrl": "https://www.meandem.com/us/the-heritage-capsule",
-       "price": ""
-      },
-      {
-       "name": "Pleat Barrel Pant",
-       "productUrl": "https://www.meandem.com/us/exaggerated-taper-bronzed-olive",
+       "name": "Slim Crop Pant",
+       "productUrl": "https://www.meandem.com/us/slim-crop-grey-multi",
        "price": "$445.00"
       },
       {
-       "name": "Exaggerated Crop Jean",
-       "productUrl": "https://www.meandem.com/us/cropped-exaggerated-tapered-jean-authentic-dark-blue-wash",
-       "price": "$295.00"
+       "name": "Slim Crop Jean",
+       "productUrl": "https://www.meandem.com/us/ankle-length-skinny-jean-authentic-mid-blue-wash",
+       "price": ""
       }
      ],
      "rej": {
-      "total": 323,
+      "total": 418,
       "noImage": 10,
-      "tinyImage": 32,
+      "tinyImage": 64,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 46,
+      "dup": 76,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 193,
@@ -2795,7 +2569,7 @@
      }
     }
    ],
-   "secs": 173,
+   "secs": 163,
    "dropped": 3,
    "cut": false,
    "sample": [
@@ -2804,20 +2578,20 @@
      "productUrl": "https://www.meandem.com/us/modal-fitted-tee-rich-olive-green"
     },
     {
+     "name": "Ultimate Raglan Tee",
+     "productUrl": "https://www.meandem.com/us/ultimate-raglan-tee-bright-white"
+    },
+    {
+     "name": "Sheer Sleeve Layering Top",
+     "productUrl": "https://www.meandem.com/us/short-sleeve-lace-insert-tulle-layering-tee-cream"
+    },
+    {
+     "name": "Oversized Tee",
+     "productUrl": "https://www.meandem.com/us/oversized-tee-fresh-white"
+    },
+    {
      "name": "Fitted Crew Neck Tee",
      "productUrl": "https://www.meandem.com/us/ultimate-fitted-rib-crew-neck-tee-bright-white"
-    },
-    {
-     "name": "Straight Tee",
-     "productUrl": "https://www.meandem.com/us/cotton-slub-tee-fresh-white"
-    },
-    {
-     "name": "Fitted Tee",
-     "productUrl": "https://www.meandem.com/us/modal-fitted-tee-charcoal-melange"
-    },
-    {
-     "name": "Shrunken Layering Tee",
-     "productUrl": "https://www.meandem.com/us/shrunken-layering-tee-light-cream"
     }
    ],
    "verdict": "자동화 가능"
@@ -2829,14 +2603,14 @@
    "engineSource": "default",
    "fresh": false,
    "storeMode": "replace",
-   "collected": 555,
-   "stored": 555,
+   "collected": 554,
+   "stored": 554,
    "storeErr": "",
    "cats": {
-    "tops": 140,
-    "shirts": 26,
+    "tops": 141,
+    "shirts": 23,
     "sweatshirts": 80,
-    "pants": 277,
+    "pants": 278,
     "dresses": 32
    },
    "perUrl": [
@@ -2852,24 +2626,24 @@
        "price": ""
       },
       {
-       "name": "IH8038 100",
-       "productUrl": "https://www.nike.com/t/sportswear-classic-womens-oversized-t-shirt-plus-size-R8QM92HB/IH8038-100",
-       "price": "$30.97"
+       "name": "Nike Sportswear Chill Knit Women's Slim Cropped T-Shirt (Plus Size)",
+       "productUrl": "https://www.nike.com/t/sportswear-chill-knit-womens-slim-cropped-t-shirt-plus-size-kwAe4qka/II3660-461",
+       "price": "$24.97"
       },
       {
-       "name": "Nike Sportswear T-Shirt",
-       "productUrl": "https://www.nike.com/t/sportswear-t-shirt-t7mFK69L/HV0178-010",
-       "price": "$22.97"
+       "name": "Nike Sportswear Women's Oversized Long-Sleeve Polo (Plus Size)",
+       "productUrl": "https://www.nike.com/t/sportswear-womens-oversized-long-sleeve-polo-plus-size-bPaKhIdL/IF0359-100",
+       "price": "$67.97"
       }
      ],
      "rej": {
-      "total": 1379,
-      "noImage": 137,
-      "tinyImage": 462,
+      "total": 1393,
+      "noImage": 140,
+      "tinyImage": 476,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 83,
+      "dup": 80,
       "nonProduct": 11,
       "landing": 0,
       "siteMenu": 470,
@@ -2883,25 +2657,25 @@
      "note": "",
      "sample": [
       {
-       "name": "Nike Studio Fleece Medium Weight Women's High-Rise Oversized Cuffed Pants",
-       "productUrl": "https://www.nike.com/t/studio-fleece-medium-weight-womens-high-rise-oversized-cuffed-pants-Jgqk8fxy/IM8074-051",
+       "name": "Nike Studio Fleece Medium Weight Women's Oversized Full-Zip Hoodie",
+       "productUrl": "https://www.nike.com/t/studio-fleece-medium-weight-womens-oversized-full-zip-hoodie-qILECumF/IM8084-051",
        "price": ""
       },
       {
-       "name": "Nike Sportswear Club Fleece Women's Mid-Rise Shorts",
-       "productUrl": "https://www.nike.com/t/sportswear-club-fleece-womens-mid-rise-shorts-tZltwb0Y/DQ5802-690",
-       "price": "$34.97"
+       "name": "Nike Studio Fleece Sport Women's Dri-FIT Full-Zip Hoodie",
+       "productUrl": "https://www.nike.com/t/studio-fleece-sport-womens-dri-fit-full-zip-hoodie-SbGsHwYo/IO0431-010",
+       "price": "$72.97"
       },
       {
-       "name": "Nike Sportswear Tech Fleece Women's Oversized Hoodie",
-       "productUrl": "https://www.nike.com/t/sportswear-tech-fleece-womens-oversized-hoodie-z3jxn1/FV6322-013",
-       "price": "$110.97"
+       "name": "Jordan Sport Crossover Women's Dri-FIT Fleece Pants",
+       "productUrl": "https://www.nike.com/t/jordan-sport-crossover-womens-dri-fit-fleece-pants-2pHpRs/IB2504-484",
+       "price": "$45.97"
       }
      ],
      "rej": {
-      "total": 1549,
+      "total": 1546,
       "noImage": 173,
-      "tinyImage": 673,
+      "tinyImage": 670,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
@@ -2914,7 +2688,7 @@
     },
     {
      "url": "https://www.nike.com/w/womens-skirts-and-dresses-5e1x6z8y3qp",
-     "count": 132,
+     "count": 131,
      "productShaped": 0,
      "note": "",
      "sample": [
@@ -2924,14 +2698,14 @@
        "price": ""
       },
       {
-       "name": "Jordan Sport Essentials Women's Dri-FIT Skirt",
-       "productUrl": "https://www.nike.com/t/jordan-sport-essentials-womens-dri-fit-skirt-vbFIi52a/IH4565-631",
-       "price": "$32.97"
+       "name": "IQ0088 010",
+       "productUrl": "https://www.nike.com/t/sportswear-chill-knit-womens-tight-ribbed-tank-dress-yCFQCrk4/IQ0088-010",
+       "price": "$44.97"
       },
       {
-       "name": "Nike Free Run 5.0",
-       "productUrl": "https://www.nike.com/t/free-run-5-mens-road-running-shoes-Xp40hf/CZ1884-007",
-       "price": "$52.97"
+       "name": "Nike Tech",
+       "productUrl": "https://www.nike.com/t/tech-mens-fleece-windrunner-full-zip-jacket-HqUykgjE/HV0949-010",
+       "price": "$140.00"
       }
      ],
      "rej": {
@@ -2960,24 +2734,24 @@
        "price": "$95"
       },
       {
-       "name": "Nike Zenvy Women's Mid-Rise Wide-Leg Pants",
-       "productUrl": "https://www.nike.com/t/zenvy-womens-mid-rise-wide-leg-pants-E7tmCcqD/IV4958-303",
-       "price": "$95.97"
+       "name": "Nike 24.7 PerfectStretch Women's Dri-FIT High-Waisted Loose Barrel-Leg Pants",
+       "productUrl": "https://www.nike.com/t/24-7-perfectstretch-womens-dri-fit-high-waisted-loose-barrel-leg-pants-KRLVtD/HM8847-010",
+       "price": "$84.97"
       },
       {
-       "name": "Nike One Women's High-Waisted 7/8 Leggings",
-       "productUrl": "https://www.nike.com/t/one-womens-high-waisted-7-8-leggings-4wGHHm/HV2292-010",
-       "price": "$59.97"
+       "name": "Nike Pro Sculpt Women's Therma-FIT High-Waisted Leggings",
+       "productUrl": "https://www.nike.com/t/pro-sculpt-womens-therma-fit-high-waisted-leggings-OROvCcUA/IM9749-010",
+       "price": "$68.97"
       }
      ],
      "rej": {
-      "total": 1431,
-      "noImage": 155,
-      "tinyImage": 516,
+      "total": 1426,
+      "noImage": 153,
+      "tinyImage": 511,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 75,
+      "dup": 77,
       "nonProduct": 9,
       "landing": 0,
       "siteMenu": 460,
@@ -2985,7 +2759,7 @@
      }
     }
    ],
-   "secs": 288,
+   "secs": 286,
    "dropped": 0,
    "cut": false,
    "sample": [
@@ -3047,9 +2821,9 @@
        "price": ""
       },
       {
-       "name": "Weather Jacket Insulated",
-       "productUrl": "https://www.on.com/en-us/products/weather-jacket-insulated-1we3008/womens/black-apparel-1WE30080553",
-       "price": "$250.00"
+       "name": "Endurance Bra",
+       "productUrl": "https://www.on.com/en-us/products/endurance-bra-w-1we1021/womens/black-apparel-1WE10210553",
+       "price": "$85.00"
       }
      ],
      "rej": {
@@ -3059,7 +2833,7 @@
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 125,
+      "dup": 126,
       "nonProduct": 0,
       "landing": 1,
       "siteMenu": 200,
@@ -3068,8 +2842,8 @@
     },
     {
      "url": "https://www.on.com/en-us/shop/womens/apparel/hoodies-sweatshirts",
-     "count": 63,
-     "productShaped": 63,
+     "count": 65,
+     "productShaped": 65,
      "note": "",
      "sample": [
       {
@@ -3078,14 +2852,14 @@
        "price": "$150.00"
       },
       {
-       "name": "On Focus Tech Zip Hoodie Black Women – All-day wear, travel, training Hoodies and sweatshirts",
-       "productUrl": "https://www.on.com/en-us/products/focus-tech-zip-hoodie-w-1wf3037/womens/black-apparel-1WF30370553",
-       "price": "$170.00"
+       "name": "Desert",
+       "productUrl": "https://www.on.com/en-us/products/focus-tech-zip-hoodie-w-1wf3037/womens/desert-apparel-1WF30370603",
+       "price": ""
       },
       {
-       "name": "Endurance Bra",
-       "productUrl": "https://www.on.com/en-us/products/endurance-bra-w-1we1021/womens/black-apparel-1WE10210553",
-       "price": "$85.00"
+       "name": "Cyclon-T",
+       "productUrl": "https://www.on.com/en-us/products/cyclon-t-891/womens/undyed-white-apparel-891.01244",
+       "price": ""
       }
      ],
      "rej": {
@@ -3104,8 +2878,8 @@
     },
     {
      "url": "https://www.on.com/en-us/shop/womens/apparel/dresses",
-     "count": 17,
-     "productShaped": 17,
+     "count": 15,
+     "productShaped": 15,
      "note": "",
      "sample": [
       {
@@ -3114,14 +2888,14 @@
        "price": "$150.00"
       },
       {
-       "name": "Core Long-T",
-       "productUrl": "https://www.on.com/en-us/products/core-long-t-w-1we1092/womens/black-apparel-1WE10920553",
-       "price": "$70.00"
+       "name": "Performance-T",
+       "productUrl": "https://www.on.com/en-us/products/performance-t-w-1we1031/womens/black-eclipse-apparel-1WE10310106",
+       "price": "$80.00"
       },
       {
-       "name": "Core Jacket",
-       "productUrl": "https://www.on.com/en-us/products/core-jacket-w-1we1041/womens/black-apparel-1WE10410553",
-       "price": "$200.00"
+       "name": "Club Pants",
+       "productUrl": "https://www.on.com/en-us/products/club-pants-1we1005/womens/black-apparel-1WE10050553",
+       "price": "$100.00"
       }
      ],
      "rej": {
@@ -3175,7 +2949,7 @@
      }
     }
    ],
-   "secs": 130,
+   "secs": 122,
    "dropped": 10,
    "cut": false,
    "sample": [
@@ -3227,18 +3001,18 @@
      "note": "",
      "sample": [
       {
-       "name": "Silk & cotton T-shirt, Midnight, large",
+       "name": "Silk & cotton T-shirt",
        "productUrl": "https://www.poetryfashion.co.uk/t-shirts-and-tops/silk-cotton-jersey-t-shirt-midnight/RW51.A.html",
        "price": ""
       },
       {
-       "name": "Jersey striped shirt",
-       "productUrl": "https://www.poetryfashion.co.uk/t-shirts-and-tops/hemp-cotton-jersey-striped-shirt-chartreuse-cream/UZ64.A.html",
-       "price": ""
+       "name": "Ribbed long-sleeve top",
+       "productUrl": "https://www.poetryfashion.co.uk/t-shirts-and-tops/ribbed-hemp-cotton-long-sleeve-top-forest/RU44.C.html",
+       "price": "£55"
       },
       {
-       "name": "Striped top",
-       "productUrl": "https://www.poetryfashion.co.uk/t-shirts-and-tops/hemp-cotton-curved-hem-top-soft-indigo/UF29.G.html",
+       "name": "Jewellery",
+       "productUrl": "https://www.poetryfashion.co.uk/poejw/jewellery",
        "price": ""
       }
      ],
@@ -3365,28 +3139,28 @@
      }
     }
    ],
-   "secs": 256,
+   "secs": 274,
    "dropped": 6,
    "cut": false,
    "sample": [
     {
-     "name": "Silk & cotton T-shirt, Midnight, large",
+     "name": "Silk & cotton T-shirt",
      "productUrl": "https://www.poetryfashion.co.uk/t-shirts-and-tops/silk-cotton-jersey-t-shirt-midnight/RW51.A.html"
     },
     {
-     "name": "Silk & cotton T-shirt, Blackberry, large",
+     "name": "Silk & cotton T-shirt",
      "productUrl": "https://www.poetryfashion.co.uk/t-shirts-and-tops/silk-cotton-jersey-t-shirt-blackberry/RW51.C.html"
     },
     {
-     "name": "Silk & cotton T-shirt, Aqua mist, large",
+     "name": "Silk & cotton T-shirt",
      "productUrl": "https://www.poetryfashion.co.uk/t-shirts-and-tops/silk-cotton-jersey-t-shirt-aqua-mist/RW51.D.html"
     },
     {
-     "name": "High-neck jersey top, Blackberry, large",
+     "name": "High-neck jersey top",
      "productUrl": "https://www.poetryfashion.co.uk/t-shirts-and-tops/silk-cotton-jersey-high-neck-top-blackberry/RW49.C.html"
     },
     {
-     "name": "High-neck jersey top, Dark taupe, large",
+     "name": "High-neck jersey top",
      "productUrl": "https://www.poetryfashion.co.uk/t-shirts-and-tops/silk-cotton-jersey-high-neck-top-dark-taupe/RW49.D.html"
     }
    ],
@@ -3399,21 +3173,21 @@
    "engineSource": "default",
    "fresh": false,
    "storeMode": "replace",
-   "collected": 576,
-   "stored": 576,
+   "collected": 577,
+   "stored": 577,
    "storeErr": "",
    "cats": {
-    "tops": 206,
-    "sweatshirts": 97,
-    "pants": 132,
-    "shirts": 15,
-    "dresses": 126
+    "tops": 211,
+    "sweatshirts": 94,
+    "shirts": 16,
+    "pants": 127,
+    "dresses": 129
    },
    "perUrl": [
     {
      "url": "https://www.shopbop.com/clothing-tops/br/v=1/13332.htm",
-     "count": 203,
-     "productShaped": 203,
+     "count": 202,
+     "productShaped": 202,
      "note": "",
      "sample": [
       {
@@ -3422,24 +3196,24 @@
        "price": "$135.00"
       },
       {
-       "name": "1508967860.htm",
-       "productUrl": "https://www.shopbop.com/scott-top-herskind/vp/v=1/1508967860.htm",
-       "price": "$350.00"
+       "name": "Exclusive",
+       "productUrl": "https://www.shopbop.com/zaza-bodysuit-le-bop/vp/v=1/1524738930.htm",
+       "price": "$178.00"
       },
       {
-       "name": "1565454089.htm",
-       "productUrl": "https://www.shopbop.com/miles-sweatshirt-collegiate-burgundy-anine/vp/v=1/1565454089.htm",
-       "price": "$220.00"
+       "name": "Exclusive",
+       "productUrl": "https://www.shopbop.com/eames-tank-le-bop/vp/v=1/1574669301.htm",
+       "price": "$128.00"
       }
      ],
      "rej": {
-      "total": 657,
+      "total": 654,
       "noImage": 29,
-      "tinyImage": 7,
+      "tinyImage": 4,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 7,
+      "dup": 2,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 506,
@@ -3458,70 +3232,70 @@
        "price": "$135.00"
       },
       {
-       "name": "1584643320.htm",
-       "productUrl": "https://www.shopbop.com/ryan-shrunken-hoodie-asher/vp/v=1/1584643320.htm",
-       "price": "$182.00"
+       "name": "Exclusive",
+       "productUrl": "https://www.shopbop.com/helene-sweatshirt-le-bop/vp/v=1/1538036773.htm",
+       "price": "$118.00"
       },
       {
-       "name": "1501964869.htm",
-       "productUrl": "https://www.shopbop.com/fiona-polar-fleece-pullover-asher/vp/v=1/1501964869.htm",
-       "price": "$288.00"
+       "name": "1521282696.htm",
+       "productUrl": "https://www.shopbop.com/liberty-cropped-zip-hoodie-new/vp/v=1/1521282696.htm",
+       "price": "$160.00"
       }
      ],
      "rej": {
       "total": 559,
       "noImage": 31,
-      "tinyImage": 2,
+      "tinyImage": 1,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
       "dup": 0,
       "nonProduct": 0,
       "landing": 0,
-      "siteMenu": 411,
+      "siteMenu": 412,
       "offSite": 0
      }
     },
     {
      "url": "https://www.shopbop.com/clothing-dresses/br/v=1/13351.htm",
-     "count": 206,
-     "productShaped": 206,
+     "count": 212,
+     "productShaped": 212,
      "note": "",
      "sample": [
       {
-       "name": "1598288358.htm",
-       "productUrl": "https://www.shopbop.com/lyon-maxi-resa/vp/v=1/1598288358.htm",
-       "price": "$189.00"
+       "name": "1591883764.htm",
+       "productUrl": "https://www.shopbop.com/monroe-mini-dress-wayf/vp/v=1/1591883764.htm",
+       "price": "$99.00"
       },
       {
-       "name": "1536527046.htm",
-       "productUrl": "https://www.shopbop.com/kayla-mixed-media-dress-sea/vp/v=1/1536527046.htm",
-       "price": "$550.00"
+       "name": "1552883121.htm",
+       "productUrl": "https://www.shopbop.com/bridgette-lace-mini-dress-sir/vp/v=1/1552883121.htm",
+       "price": "$460.00"
       },
       {
-       "name": "1550428674.htm",
-       "productUrl": "https://www.shopbop.com/whimsy-mini-dress-cara/vp/v=1/1550428674.htm",
-       "price": "$525.00"
+       "name": "1553979555.htm",
+       "productUrl": "https://www.shopbop.com/liria-dress-loveshackfancy/vp/v=1/1553979555.htm",
+       "price": "$297.50"
       }
      ],
      "rej": {
       "total": 642,
       "noImage": 31,
-      "tinyImage": 1,
+      "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 6,
+      "dup": 2,
       "nonProduct": 0,
       "landing": 0,
-      "siteMenu": 495,
+      "siteMenu": 496,
       "offSite": 0
      }
     },
     {
      "url": "https://www.shopbop.com/clothing-pants/br/v=1/13281.htm?f=MAWomensPantsStyle-Sweatpants",
-     "count": 212,
-     "productShaped": 212,
+     "count": 213,
+     "productShaped": 213,
      "note": "",
      "sample": [
       {
@@ -3530,14 +3304,14 @@
        "price": "$290.00"
       },
       {
-       "name": "1539343783.htm",
-       "productUrl": "https://www.shopbop.com/miramar-terry-track-pant-pull/vp/v=1/1539343783.htm",
-       "price": "$228.00"
+       "name": "1524015123.htm",
+       "productUrl": "https://www.shopbop.com/rolled-cuff-pant-varley/vp/v=1/1524015123.htm",
+       "price": "$128.00"
       },
       {
-       "name": "1528116777.htm",
-       "productUrl": "https://www.shopbop.com/arctic-fleece-sweatpants-polo-ralph/vp/v=1/1528116777.htm",
-       "price": "$148.00"
+       "name": "Exclusive",
+       "productUrl": "https://www.shopbop.com/stadium-sweatpant-year-ours/vp/v=1/1567793282.htm",
+       "price": "$110.00"
       }
      ],
      "rej": {
@@ -3555,7 +3329,7 @@
      }
     }
    ],
-   "secs": 116,
+   "secs": 113,
    "dropped": 0,
    "cut": false,
    "sample": [
@@ -3569,11 +3343,11 @@
     },
     {
      "name": "Exclusive",
-     "productUrl": "https://www.shopbop.com/varsity-mockneck-parke/vp/v=1/1565173562.htm"
+     "productUrl": "https://www.shopbop.com/forest-graphic-mockneck-parke/vp/v=1/1574340164.htm"
     },
     {
      "name": "Exclusive",
-     "productUrl": "https://www.shopbop.com/forest-graphic-mockneck-parke/vp/v=1/1574340164.htm"
+     "productUrl": "https://www.shopbop.com/varsity-mockneck-parke/vp/v=1/1565173562.htm"
     },
     {
      "name": "1533759103.htm",
@@ -3589,15 +3363,15 @@
    "engineSource": "default",
    "fresh": false,
    "storeMode": "replace",
-   "collected": 75,
-   "stored": 444,
+   "collected": 78,
+   "stored": 449,
    "storeErr": "",
    "cats": {
-    "tops": 14,
+    "tops": 15,
     "sweatshirts": 24,
-    "pants": 25,
     "shirts": 1,
-    "dresses": 11
+    "pants": 25,
+    "dresses": 13
    },
    "perUrl": [
     {
@@ -3607,24 +3381,24 @@
      "note": "",
      "sample": [
       {
-       "name": "navigate sherpa longline puffer SB04475 Black.html",
-       "productUrl": "https://www.sweatybetty.com/us/shop/tops/jackets/navigate-sherpa-longline-puffer-SB04475_Black.html",
-       "price": "$ 448.00"
+       "name": "athlete seamless workout long sleeve tee SB10117 LilacPink.html",
+       "productUrl": "https://www.sweatybetty.com/us/shop/tops/long-sleeve-tops/athlete-seamless-workout-long-sleeve-tee-SB10117_LilacPink.html",
+       "price": ""
       },
       {
-       "name": "after class stripe longline sweatshirt SB05100 DeepRedLilacPinkStripe.html",
-       "productUrl": "https://www.sweatybetty.com/us/shop/tops/jumpers-hoodies/after-class-stripe-longline-sweatshirt-SB05100_DeepRedLilacPinkStripe.html",
-       "price": "$ 78.00"
+       "name": "washed sweatshirt SB04568 GardenGreen.html",
+       "productUrl": "https://www.sweatybetty.com/us/shop/tops/jumpers-hoodies/washed-sweatshirt-SB04568_GardenGreen.html",
+       "price": ""
       },
       {
-       "name": "nimbus cord puffer SB04827 FrenchNavyBlue.html",
-       "productUrl": "https://www.sweatybetty.com/us/shop/tops/jackets/nimbus-cord-puffer-SB04827_FrenchNavyBlue.html",
-       "price": "$ 378.00"
+       "name": "breathe easy mesh run tank SB9895 PrussianBlue.html",
+       "productUrl": "https://www.sweatybetty.com/us/shop/tops/vests/breathe-easy-mesh-run-tank-SB9895_PrussianBlue.html",
+       "price": "$ 68.00"
       }
      ],
      "rej": {
-      "total": 171,
-      "noImage": 50,
+      "total": 131,
+      "noImage": 10,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
@@ -3643,19 +3417,19 @@
      "note": "",
      "sample": [
       {
-       "name": "after class stripe longline sweatshirt SB05100 DeepRedLilacPinkStripe.html",
-       "productUrl": "https://www.sweatybetty.com/us/shop/tops/jumpers-hoodies/after-class-stripe-longline-sweatshirt-SB05100_DeepRedLilacPinkStripe.html",
-       "price": "$ 78.00"
+       "name": "textured fleece half zip sweater SB04564 FrenchNavyBlue.html",
+       "productUrl": "https://www.sweatybetty.com/us/shop/tops/jumpers-hoodies/textured-fleece-half-zip-sweater-SB04564_FrenchNavyBlue.html",
+       "price": "$ 148.00"
       },
       {
-       "name": "plush fleece contrast zip up SB10781 BeigeMacroSBCheckPrint.html",
-       "productUrl": "https://www.sweatybetty.com/us/shop/tops/jumpers-hoodies/plush-fleece-contrast-zip-up-SB10781_BeigeMacroSBCheckPrint.html",
-       "price": "$ 218.00"
+       "name": "tempo train adjustable crew neck sweatshirt SB10767 Black.html",
+       "productUrl": "https://www.sweatybetty.com/us/shop/tops/jumpers-hoodies/tempo-train-adjustable-crew-neck-sweatshirt-SB10767_Black.html",
+       "price": "$ 144.00"
       },
       {
-       "name": "after class seam detail crop sweatshirt SB05097 Black.html",
-       "productUrl": "https://www.sweatybetty.com/us/shop/tops/jumpers-hoodies/after-class-seam-detail-crop-sweatshirt-SB05097_Black.html",
-       "price": "$ 68.00"
+       "name": "soft flow studio zip up SB04535 CremeBeige.html",
+       "productUrl": "https://www.sweatybetty.com/us/shop/tops/jumpers-hoodies/soft-flow-studio-zip-up-SB04535_CremeBeige.html",
+       "price": "$ 138.00"
       }
      ],
      "rej": {
@@ -3674,7 +3448,7 @@
     },
     {
      "url": "https://www.sweatybetty.com/us/shop/bottoms/dresses-and-jumpsuits",
-     "count": 11,
+     "count": 13,
      "productShaped": 0,
      "note": "",
      "sample": [
@@ -3684,24 +3458,24 @@
        "price": "$ 148.00"
       },
       {
-       "name": "explorer back detail dress SB10645A BlackInkLeopardPrint.html",
-       "productUrl": "https://www.sweatybetty.com/us/sale/sale-bottoms/sale-dresses-jumpsuits/explorer-back-detail-dress-SB10645A_BlackInkLeopardPrint.html",
+       "name": "modal grown on sleeve long jumpsuit SB10627 NavyBlue.html",
+       "productUrl": "https://www.sweatybetty.com/us/sale/sale-bottoms/sale-dresses-jumpsuits/modal-grown-on-sleeve-long-jumpsuit-SB10627_NavyBlue.html",
        "price": "$ 118.00"
       },
       {
-       "name": "explorer ribbed racer dress SB9133 Black.html",
-       "productUrl": "https://www.sweatybetty.com/us/sale/sale-bottoms/sale-dresses-jumpsuits/explorer-ribbed-racer-dress-SB9133_Black.html",
-       "price": "$ 118.00"
+       "name": "sand wash half zip dress SB10533 Charcoal.html",
+       "productUrl": "https://www.sweatybetty.com/us/shop/bottoms/dresses-jumpsuits/sand-wash-half-zip-dress-SB10533_Charcoal.html",
+       "price": "$ 194.00"
       }
      ],
      "rej": {
-      "total": 171,
-      "noImage": 11,
-      "tinyImage": 18,
+      "total": 176,
+      "noImage": 12,
+      "tinyImage": 19,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 10,
+      "dup": 11,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 119,
@@ -3717,22 +3491,22 @@
       {
        "name": "power workout leggings SB5400 Black FullLength.html",
        "productUrl": "https://www.sweatybetty.com/us/shop/bottoms/leggings/power-workout-leggings-SB5400_Black_FullLength.html",
-       "price": ""
+       "price": "$ 134.00"
       },
       {
-       "name": "power workout leggings SB5400 EspressoBrown FullLength.html",
-       "productUrl": "https://www.sweatybetty.com/us/shop/bottoms/leggings/power-workout-leggings-SB5400_EspressoBrown_FullLength.html",
-       "price": ""
+       "name": "power 7 8 workout leggings SB5400 DeepRed 78Length.html",
+       "productUrl": "https://www.sweatybetty.com/us/shop/bottoms/leggings/power-7-8-workout-leggings-SB5400_DeepRed_78Length.html",
+       "price": "$ 134.00"
       },
       {
-       "name": "all day 7 8 leggings SB10159 Black 78Length.html",
-       "productUrl": "https://www.sweatybetty.com/us/shop/bottoms/leggings/all-day-7-8-leggings-SB10159_Black_78Length.html",
-       "price": ""
+       "name": "power 7 8 workout leggings SB5400 GreenHatchedTexturePrint 78Length.html",
+       "productUrl": "https://www.sweatybetty.com/us/shop/bottoms/leggings/power-7-8-workout-leggings-SB5400_GreenHatchedTexturePrint_78Length.html",
+       "price": "$ 134.00"
       }
      ],
      "rej": {
-      "total": 134,
-      "noImage": 13,
+      "total": 131,
+      "noImage": 10,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
@@ -3745,29 +3519,29 @@
      }
     }
    ],
-   "secs": 146,
+   "secs": 154,
    "dropped": 0,
    "cut": false,
    "sample": [
-    {
-     "name": "navigate sherpa longline puffer SB04475 Black.html",
-     "productUrl": "https://www.sweatybetty.com/us/shop/tops/jackets/navigate-sherpa-longline-puffer-SB04475_Black.html"
-    },
     {
      "name": "athlete seamless workout long sleeve tee SB10117 LilacPink.html",
      "productUrl": "https://www.sweatybetty.com/us/shop/tops/long-sleeve-tops/athlete-seamless-workout-long-sleeve-tee-SB10117_LilacPink.html"
     },
     {
-     "name": "fair isle seamless base layer top SB04688 TaupeBeige.html",
-     "productUrl": "https://www.sweatybetty.com/us/shop/tops/long-sleeve-tops/fair-isle-seamless-base-layer-top-SB04688_TaupeBeige.html"
+     "name": "breathe easy mesh run tank SB9895 HeritageBlue.html",
+     "productUrl": "https://www.sweatybetty.com/us/shop/tops/vests/breathe-easy-mesh-run-tank-SB9895_HeritageBlue.html"
+    },
+    {
+     "name": "textured fleece half zip sweater SB04564 FrenchNavyBlue.html",
+     "productUrl": "https://www.sweatybetty.com/us/shop/tops/jumpers-hoodies/textured-fleece-half-zip-sweater-SB04564_FrenchNavyBlue.html"
     },
     {
      "name": "nimbus longline waterproof puffer SB10381 Black.html",
      "productUrl": "https://www.sweatybetty.com/us/shop/tops/jackets/nimbus-longline-waterproof-puffer-SB10381_Black.html"
     },
     {
-     "name": "textured fleece half zip sweater SB04564 FrenchNavyBlue.html",
-     "productUrl": "https://www.sweatybetty.com/us/shop/tops/jumpers-hoodies/textured-fleece-half-zip-sweater-SB04564_FrenchNavyBlue.html"
+     "name": "athlete seamless workout tee SB10131 NavyBlue.html",
+     "productUrl": "https://www.sweatybetty.com/us/shop/tops/t-shirts/athlete-seamless-workout-tee-SB10131_NavyBlue.html"
     }
    ],
    "verdict": "자동화 가능"
@@ -3779,72 +3553,35 @@
    "engineSource": "extra-override",
    "fresh": true,
    "storeMode": "replace",
-   "collected": 247,
-   "stored": 247,
+   "collected": 172,
+   "stored": 172,
    "storeErr": "",
    "cats": {
-    "tops": 123,
-    "sweatshirts": 54,
-    "shirts": 3,
+    "tops": 57,
+    "sweatshirts": 48,
     "dresses": 14,
     "pants": 53
    },
    "perUrl": [
     {
      "url": "https://www.theupside.com/shop/tops/",
-     "count": 177,
-     "productShaped": 176,
+     "count": 58,
+     "productShaped": 58,
      "note": "",
      "sample": [
       {
-       "name": "SORELLE DIEGO BOMBER JACKET - BRONZE SUGAR [USW127085]",
-       "productUrl": "https://www.theupside.com/sorelle-diego-bomber-jacket-bronze-sugar-usw127085/",
+       "name": "HERMOSA AVA DOUBLE LAYER BRA - CHOCOLATE [USW426084]",
+       "productUrl": "https://www.theupside.com/hermosa-ava-double-layer-bra-chocolate-usw426084/",
        "price": ""
       },
       {
-       "name": "SOHO JACQUIE TANK TOP - BLACK [USW026053]",
-       "productUrl": "https://www.theupside.com/soho-jacquie-tank-top-black-usw026053/",
+       "name": "HERMOSA AVA DOUBLE LAYER BRA - NAVY [USW426084]",
+       "productUrl": "https://www.theupside.com/hermosa-ava-double-layer-bra-navy-usw426084/",
        "price": ""
       },
       {
-       "name": "DOLLY KNIT TANK TOP - QUARTZ [USW426156]",
-       "productUrl": "https://www.theupside.com/dolly-knit-tank-top-quartz-usw426156/",
-       "price": ""
-      }
-     ],
-     "rej": {
-      "total": 393,
-      "noImage": 18,
-      "tinyImage": 0,
-      "shortPath": 0,
-      "samePage": 0,
-      "banner": 0,
-      "dup": 22,
-      "nonProduct": 0,
-      "landing": 0,
-      "siteMenu": 294,
-      "offSite": 0
-     }
-    },
-    {
-     "url": "https://www.theupside.com/shop/tops/knitwear/",
-     "count": 46,
-     "productShaped": 46,
-     "note": "",
-     "sample": [
-      {
-       "name": "LEILA SILK KNIT TANK TOP - TULIP [USW426143]",
-       "productUrl": "https://www.theupside.com/leila-silk-knit-tank-top-tulip-usw426143/",
-       "price": ""
-      },
-      {
-       "name": "FENWAY SEBASTIAN KNIT CREW - CREME [USW424028]",
-       "productUrl": "https://www.theupside.com/fenway-sebastian-knit-crew-creme-usw424028/",
-       "price": ""
-      },
-      {
-       "name": "SEBASTIAN CREW KNIT SWEATER - STRIPE [USW325069]",
-       "productUrl": "https://www.theupside.com/sebastian-crew-knit-sweater-stripe-usw325069/",
+       "name": "FELICE KNIT CREW - BUTTERSCOTCH [USW426023]",
+       "productUrl": "https://www.theupside.com/felice-knit-crew-butterscotch-usw426023/",
        "price": ""
       }
      ],
@@ -3859,6 +3596,42 @@
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 2,
+      "offSite": 0
+     }
+    },
+    {
+     "url": "https://www.theupside.com/shop/tops/knitwear/",
+     "count": 47,
+     "productShaped": 46,
+     "note": "",
+     "sample": [
+      {
+       "name": "LEILA SILK KNIT TANK TOP - TULIP [USW426143]",
+       "productUrl": "https://www.theupside.com/leila-silk-knit-tank-top-tulip-usw426143/",
+       "price": ""
+      },
+      {
+       "name": "KNIT CASEY TEE - CREAM [USW326125]",
+       "productUrl": "https://www.theupside.com/knit-casey-tee-cream-usw326125/",
+       "price": ""
+      },
+      {
+       "name": "SEBASTIAN CREW KNIT SWEATER - STRIPE [USW325069]",
+       "productUrl": "https://www.theupside.com/sebastian-crew-knit-sweater-stripe-usw325069/",
+       "price": ""
+      }
+     ],
+     "rej": {
+      "total": 302,
+      "noImage": 8,
+      "tinyImage": 0,
+      "shortPath": 0,
+      "samePage": 0,
+      "banner": 0,
+      "dup": 0,
+      "nonProduct": 0,
+      "landing": 0,
+      "siteMenu": 294,
       "offSite": 0
      }
     },
@@ -3915,8 +3688,8 @@
        "price": ""
       },
       {
-       "name": "PALACIO MARNIE WIDE LEG PANT - CHECK [USW426037]",
-       "productUrl": "https://www.theupside.com/palacio-marnie-wide-leg-pant-check-usw426037/",
+       "name": "GALAXIA 4IN SPIN SHORT - CHOCOLATE [USW426004]",
+       "productUrl": "https://www.theupside.com/galaxia-4in-pocket-spin-short-chocolate-usw426004/",
        "price": ""
       }
      ],
@@ -3935,17 +3708,17 @@
      }
     }
    ],
-   "secs": 113,
+   "secs": 106,
    "dropped": 0,
    "cut": false,
    "sample": [
     {
-     "name": "SORELLE DIEGO BOMBER JACKET - BRONZE SUGAR [USW127085]",
-     "productUrl": "https://www.theupside.com/sorelle-diego-bomber-jacket-bronze-sugar-usw127085/"
-    },
-    {
      "name": "HERMOSA AVA DOUBLE LAYER BRA - CHOCOLATE [USW426084]",
      "productUrl": "https://www.theupside.com/hermosa-ava-double-layer-bra-chocolate-usw426084/"
+    },
+    {
+     "name": "SORELLE DIEGO BOMBER JACKET - BRONZE SUGAR [USW127085]",
+     "productUrl": "https://www.theupside.com/sorelle-diego-bomber-jacket-bronze-sugar-usw127085/"
     },
     {
      "name": "LUCIEN MESH TANK TOP - CINNAMON [USW426151]",
@@ -4161,7 +3934,7 @@
      }
     }
    ],
-   "secs": 239,
+   "secs": 231,
    "dropped": 4,
    "cut": false,
    "sample": [
@@ -4195,13 +3968,13 @@
    "engineSource": "default",
    "fresh": false,
    "storeMode": "replace",
-   "collected": 420,
-   "stored": 420,
+   "collected": 422,
+   "stored": 422,
    "storeErr": "",
    "cats": {
-    "sweatshirts": 163,
-    "tops": 74,
-    "shirts": 6,
+    "sweatshirts": 167,
+    "tops": 73,
+    "shirts": 5,
     "dresses": 20,
     "pants": 157
    },
@@ -4218,13 +3991,13 @@
        "price": ""
       },
       {
-       "name": "OFFLINE By Aerie Thumbs Up Long Sleeve Turtleneck Shirt",
-       "productUrl": "https://www.ae.com/us/en/p/aerie/tops/long-sleeve-t-shirts/offline-by-aerie-thumbs-up-long-sleeve-turtleneck-shirt/2162_2172_792",
+       "name": "Aerie Chenille Polo Sweater",
+       "productUrl": "https://www.ae.com/us/en/p/aerie/tops/sweaters-cardigans/aerie-chenille-polo-sweater/0745_4088_535",
        "price": ""
       },
       {
-       "name": "OFFLINE By Aerie ChillUp Crewneck Sweatshirt",
-       "productUrl": "https://www.ae.com/us/en/p/aerie/tops/sweatshirts-hoodies/offline-by-aerie-chillup-crewneck-sweatshirt/2164_1935_890",
+       "name": "OFFLINE By Aerie Real Me Tipped Low Key Longline Sports Bra",
+       "productUrl": "https://www.ae.com/us/en/p/aerie/bras/sports-bras/offline-by-aerie-real-me-tipped-low-key-longline-sports-bra/2696_1771_073",
        "price": ""
       }
      ],
@@ -4244,8 +4017,8 @@
     },
     {
      "url": "https://www.ae.com/us/en/c/aerie/tops/hoodies-sweatshirts/cat7030169",
-     "count": 185,
-     "productShaped": 185,
+     "count": 197,
+     "productShaped": 197,
      "note": "",
      "sample": [
       {
@@ -4254,25 +4027,25 @@
        "price": ""
       },
       {
-       "name": "OFFLINE By Aerie Cloud Fleece Classic Length Hoodie",
-       "productUrl": "https://www.ae.com/us/en/p/aerie/tops/sweatshirts-hoodies/offline-by-aerie-cloud-fleece-classic-length-hoodie/2164_2567_145",
+       "name": "OFFLINE By Aerie Cloud Fleece Oversized Hoodie",
+       "productUrl": "https://www.ae.com/us/en/p/aerie/tops/sweatshirts-hoodies/offline-by-aerie-cloud-fleece-oversized-hoodie/2164_1871_073",
        "price": ""
       },
       {
        "name": "OFFLINE By Aerie Cloud Fleece Quarter Zip Sweatshirt",
-       "productUrl": "https://www.ae.com/us/en/p/aerie/tops/sweatshirts-hoodies/offline-by-aerie-cloud-fleece-quarter-zip-sweatshirt/2164_1950_092",
+       "productUrl": "https://www.ae.com/us/en/p/aerie/tops/sweatshirts-hoodies/offline-by-aerie-cloud-fleece-quarter-zip-sweatshirt/2164_2021_135",
        "price": ""
       }
      ],
      "rej": {
-      "total": 818,
+      "total": 839,
       "noImage": 38,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 195,
-      "nonProduct": 193,
+      "dup": 197,
+      "nonProduct": 200,
       "landing": 0,
       "siteMenu": 207,
       "offSite": 0
@@ -4280,8 +4053,8 @@
     },
     {
      "url": "https://www.ae.com/us/en/c/aerie/apparel/dresses-skirts/cat7350015",
-     "count": 33,
-     "productShaped": 33,
+     "count": 34,
+     "productShaped": 34,
      "note": "",
      "sample": [
       {
@@ -4290,8 +4063,8 @@
        "price": ""
       },
       {
-       "name": "OFFLINE By Aerie Real Me Square Neck Mini Dress",
-       "productUrl": "https://www.ae.com/us/en/p/aerie/clothing/dresses-skirts/offline-by-aerie-real-me-square-neck-mini-dress/1704_2013_073",
+       "name": "OFFLINE By Aerie OG Cotton Racerback Mini Dress",
+       "productUrl": "https://www.ae.com/us/en/p/aerie/clothing/dresses-skirts/offline-by-aerie-og-cotton-racerback-mini-dress/1704_1756_167",
        "price": ""
       },
       {
@@ -4301,14 +4074,14 @@
       }
      ],
      "rej": {
-      "total": 335,
-      "noImage": 34,
+      "total": 343,
+      "noImage": 39,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 33,
-      "nonProduct": 36,
+      "dup": 34,
+      "nonProduct": 37,
       "landing": 0,
       "siteMenu": 199,
       "offSite": 0
@@ -4316,8 +4089,8 @@
     },
     {
      "url": "https://www.ae.com/us/en/c/aerie/clothing-accessories/bottoms/cat4130033",
-     "count": 202,
-     "productShaped": 202,
+     "count": 207,
+     "productShaped": 207,
      "note": "",
      "sample": [
       {
@@ -4326,13 +4099,13 @@
        "price": ""
       },
       {
-       "name": "OFFLINE By Aerie Real Me XTRA High Waisted Trouser",
-       "productUrl": "https://www.ae.com/us/en/p/aerie/bottoms/leggings-yoga-pants/offline-by-aerie-real-me-xtra-high-waisted-trouser/0784_1093_618",
+       "name": "OFFLINE By Aerie 2\" Layered Waistband Ruffle Hot Stuff Short",
+       "productUrl": "https://www.ae.com/us/en/p/aerie/bottoms/shorts/offline-by-aerie-2-layered-waistband-ruffle-hot-stuff-short/1706_7012_890",
        "price": ""
       },
       {
-       "name": "OFFLINE By Aerie Warmup High Waisted Pocket Legging",
-       "productUrl": "https://www.ae.com/us/en/p/aerie/bottoms/leggings-yoga-pants/offline-by-aerie-warmup-high-waisted-pocket-legging/0447_5907_005",
+       "name": "OFFLINE By Aerie OTT Fleece Shortie",
+       "productUrl": "https://www.ae.com/us/en/p/aerie/bottoms/shorts/offline-by-aerie-ott-fleece-shortie/1705_5236_012",
        "price": ""
       }
      ],
@@ -4343,7 +4116,7 @@
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 218,
+      "dup": 213,
       "nonProduct": 218,
       "landing": 0,
       "siteMenu": 206,
@@ -4351,7 +4124,7 @@
      }
     }
    ],
-   "secs": 92,
+   "secs": 84,
    "dropped": 0,
    "cut": false,
    "sample": [
@@ -4360,20 +4133,20 @@
      "productUrl": "https://www.ae.com/us/en/p/aerie/tops/sweatshirts-hoodies/aerie-cozy-club-sherpa-henley/0743_4041_412"
     },
     {
+     "name": "Aerie Sunday Soft® Plush Henley Sweater",
+     "productUrl": "https://www.ae.com/us/en/p/aerie/tops/sweaters-cardigans/aerie-sunday-soft-plush-henley-sweater/0745_1011_192"
+    },
+    {
      "name": "Aerie Sheer Happiness Turtleneck T-Shirt",
      "productUrl": "https://www.ae.com/us/en/p/aerie/tops/long-sleeve-t-shirts/aerie-sheer-happiness-turtleneck-t-shirt/5495_4217_192"
     },
     {
+     "name": "Aerie Sunday Soft® Plush Henley Sweater",
+     "productUrl": "https://www.ae.com/us/en/p/aerie/tops/sweaters-cardigans/aerie-sunday-soft-plush-henley-sweater/0745_1011_092"
+    },
+    {
      "name": "Aerie Chill-Inn Mini Mockneck Sweatshirt",
      "productUrl": "https://www.ae.com/us/en/p/aerie/tops/sweatshirts-hoodies/aerie-chill-inn-mini-mockneck-sweatshirt/0743_4166_092"
-    },
-    {
-     "name": "Aerie Go-To Oversized Polo Sweatshirt",
-     "productUrl": "https://www.ae.com/us/en/p/aerie/tops/sweatshirts-hoodies/aerie-go-to-oversized-polo-sweatshirt/0743_4112_092"
-    },
-    {
-     "name": "OFFLINE By Aerie Cloud Fleece Crossover Crewneck Sweatshirt",
-     "productUrl": "https://www.ae.com/us/en/p/aerie/tops/sweatshirts-hoodies/offline-by-aerie-cloud-fleece-crossover-crewneck-sweatshirt/2164_2381_092"
     }
    ],
    "verdict": "자동화 가능"
@@ -4385,21 +4158,21 @@
    "engineSource": "default",
    "fresh": false,
    "storeMode": "replace",
-   "collected": 644,
-   "stored": 644,
+   "collected": 649,
+   "stored": 649,
    "storeErr": "",
    "cats": {
-    "tops": 224,
+    "tops": 222,
     "shirts": 38,
-    "pants": 150,
-    "sweatshirts": 119,
-    "dresses": 113
+    "pants": 151,
+    "sweatshirts": 121,
+    "dresses": 117
    },
    "perUrl": [
     {
      "url": "https://www.ae.com/us/en/c/women/tops/t-shirts/cat90030",
-     "count": 197,
-     "productShaped": 195,
+     "count": 203,
+     "productShaped": 201,
      "note": "",
      "sample": [
       {
@@ -4408,8 +4181,8 @@
        "price": "$39"
       },
       {
-       "name": "AE Cozy Waffle Lace Trim Henley T-Shirt",
-       "productUrl": "https://www.ae.com/us/en/p/women/tops/t-shirts/ae-cozy-waffle-lace-trim-henley-t-shirt/3376_2034_133",
+       "name": "AE Hey Baby Waffle Tee",
+       "productUrl": "https://www.ae.com/us/en/p/women/tops/t-shirts/ae-hey-baby-waffle-tee/2370_1980_315",
        "price": ""
       },
       {
@@ -4419,14 +4192,14 @@
       }
      ],
      "rej": {
-      "total": 854,
-      "noImage": 180,
+      "total": 871,
+      "noImage": 185,
       "tinyImage": 0,
       "shortPath": 1,
       "samePage": 0,
       "banner": 0,
-      "dup": 201,
-      "nonProduct": 216,
+      "dup": 203,
+      "nonProduct": 220,
       "landing": 0,
       "siteMenu": 59,
       "offSite": 0
@@ -4434,8 +4207,8 @@
     },
     {
      "url": "https://www.ae.com/us/en/c/women/tops/tank-tops-tube-tops/cat380157",
-     "count": 68,
-     "productShaped": 66,
+     "count": 67,
+     "productShaped": 65,
      "note": "",
      "sample": [
       {
@@ -4444,8 +4217,8 @@
        "price": "$39"
       },
       {
-       "name": "AE Scoop Neck Cozy Cami",
-       "productUrl": "https://www.ae.com/us/en/p/women/tops/tank-tops/ae-scoop-neck-cozy-cami/0366_6636_647",
+       "name": "AE Daily Fave Tank Top",
+       "productUrl": "https://www.ae.com/us/en/p/women/tops/tank-tops/ae-daily-fave-tank-top/0366_6699_440",
        "price": ""
       },
       {
@@ -4455,14 +4228,14 @@
       }
      ],
      "rej": {
-      "total": 458,
-      "noImage": 177,
+      "total": 460,
+      "noImage": 182,
       "tinyImage": 0,
       "shortPath": 1,
       "samePage": 0,
       "banner": 0,
-      "dup": 68,
-      "nonProduct": 85,
+      "dup": 67,
+      "nonProduct": 84,
       "landing": 0,
       "siteMenu": 59,
       "offSite": 0
@@ -4470,8 +4243,8 @@
     },
     {
      "url": "https://www.ae.com/us/en/c/women/tops/hoodies-sweatshirts/cat90048",
-     "count": 118,
-     "productShaped": 116,
+     "count": 121,
+     "productShaped": 119,
      "note": "",
      "sample": [
       {
@@ -4480,8 +4253,8 @@
        "price": "$39"
       },
       {
-       "name": "AE Everyday Luxe Oversized Hoodie",
-       "productUrl": "https://www.ae.com/us/en/p/women/tops/hoodies-sweatshirts/ae-everyday-luxe-oversized-hoodie/1453_3264_227",
+       "name": "AE Dreamy Fleece Off-the-Shoulder Sweatshirt",
+       "productUrl": "https://www.ae.com/us/en/p/women/tops/hoodies-sweatshirts/ae-dreamy-fleece-off-the-shoulder-sweatshirt/1455_3349_315",
        "price": ""
       },
       {
@@ -4491,14 +4264,14 @@
       }
      ],
      "rej": {
-      "total": 620,
-      "noImage": 182,
+      "total": 632,
+      "noImage": 185,
       "tinyImage": 0,
       "shortPath": 1,
       "samePage": 0,
       "banner": 0,
-      "dup": 116,
-      "nonProduct": 144,
+      "dup": 119,
+      "nonProduct": 147,
       "landing": 0,
       "siteMenu": 59,
       "offSite": 0
@@ -4506,8 +4279,8 @@
     },
     {
      "url": "https://www.ae.com/us/en/c/women/tops/shirts-blouses/cat360002",
-     "count": 63,
-     "productShaped": 61,
+     "count": 64,
+     "productShaped": 62,
      "note": "",
      "sample": [
       {
@@ -4516,8 +4289,8 @@
        "price": "$39"
       },
       {
-       "name": "AE Velvet Halter Top",
-       "productUrl": "https://www.ae.com/us/en/p/women/tops/blouses-button-up-shirts/ae-velvet-halter-top/0358_7111_001",
+       "name": "AE Cropped Button-Up Shirt",
+       "productUrl": "https://www.ae.com/us/en/p/women/tops/blouses-button-up-shirts/ae-cropped-button-up-shirt/1354_7083_106",
        "price": ""
       },
       {
@@ -4527,14 +4300,14 @@
       }
      ],
      "rej": {
-      "total": 443,
-      "noImage": 174,
+      "total": 445,
+      "noImage": 179,
       "tinyImage": 0,
       "shortPath": 1,
       "samePage": 0,
       "banner": 0,
-      "dup": 65,
-      "nonProduct": 81,
+      "dup": 62,
+      "nonProduct": 80,
       "landing": 0,
       "siteMenu": 59,
       "offSite": 0
@@ -4542,8 +4315,8 @@
     },
     {
      "url": "https://www.ae.com/us/en/c/women/dresses/cat1320034",
-     "count": 116,
-     "productShaped": 114,
+     "count": 120,
+     "productShaped": 118,
      "note": "",
      "sample": [
       {
@@ -4552,25 +4325,25 @@
        "price": "$39"
       },
       {
-       "name": "AE Sweetheart Corset Mini Dress",
-       "productUrl": "https://www.ae.com/us/en/p/women/dresses/mini-dresses/ae-sweetheart-corset-mini-dress/1399_9527_106",
+       "name": "AE Sweetheart Tie-Strap Midi Dress",
+       "productUrl": "https://www.ae.com/us/en/p/women/dresses/midi-maxi-dresses/ae-sweetheart-tie-strap-midi-dress/1399_9139_001",
        "price": ""
       },
       {
-       "name": "AE77 Embroidered Strapless Linen Tube Dress",
-       "productUrl": "https://www.ae.com/us/en/p/women/ae77-premium-collection/dresses-jumpsuits/ae77-embroidered-strapless-linen-tube-dress/3428_4981_600",
+       "name": "AE77 Poplin Cami Mini Dress",
+       "productUrl": "https://www.ae.com/us/en/p/women/ae77-premium-collection/dresses-jumpsuits/ae77-poplin-cami-mini-dress/3428_5142_600",
        "price": ""
       }
      ],
      "rej": {
-      "total": 601,
-      "noImage": 177,
+      "total": 615,
+      "noImage": 182,
       "tinyImage": 0,
       "shortPath": 1,
       "samePage": 0,
       "banner": 0,
-      "dup": 116,
-      "nonProduct": 141,
+      "dup": 118,
+      "nonProduct": 144,
       "landing": 0,
       "siteMenu": 50,
       "offSite": 0
@@ -4578,8 +4351,8 @@
     },
     {
      "url": "https://www.ae.com/us/en/c/women/bottoms/cat10051",
-     "count": 210,
-     "productShaped": 208,
+     "count": 212,
+     "productShaped": 210,
      "note": "",
      "sample": [
       {
@@ -4588,24 +4361,24 @@
        "price": "$39"
       },
       {
-       "name": "AE Everyday Luxe Sweat Short",
-       "productUrl": "https://www.ae.com/us/en/p/women/shorts/pull-on-lounge-shorts/ae-everyday-luxe-sweat-short/5420_8527_073",
+       "name": "AE Super Low-Rise Corduroy Perfect Micro Mini Skirt",
+       "productUrl": "https://www.ae.com/us/en/p/women/skirts-skorts/skorts/ae-super-low-rise-corduroy-perfect-micro-mini-skirt/0315_5621_215",
        "price": ""
       },
       {
-       "name": "AE Super High-Waisted Flare Jean",
-       "productUrl": "https://www.ae.com/us/en/p/women/jeans/flare-bootcut-jeans/ae-super-high-waisted-flare-jean/1436_5927_987",
+       "name": "AE High-Waisted Stovepipe Jean",
+       "productUrl": "https://www.ae.com/us/en/p/women/jeans/stovepipe-straight-leg-jeans/ae-high-waisted-stovepipe-jean/4435_6320_001",
        "price": ""
       }
      ],
      "rej": {
-      "total": 896,
-      "noImage": 187,
+      "total": 901,
+      "noImage": 192,
       "tinyImage": 0,
       "shortPath": 1,
       "samePage": 0,
       "banner": 0,
-      "dup": 212,
+      "dup": 210,
       "nonProduct": 233,
       "landing": 0,
       "siteMenu": 53,
@@ -4613,10 +4386,14 @@
      }
     }
    ],
-   "secs": 174,
+   "secs": 153,
    "dropped": 2,
    "cut": false,
    "sample": [
+    {
+     "name": "AE Oversized Cozy Long-Sleeve T-Shirt",
+     "productUrl": "https://www.ae.com/us/en/p/women/tops/t-shirts/ae-oversized-cozy-long-sleeve-t-shirt/3376_2093_026"
+    },
     {
      "name": "AE Cozy Crew Neck Long Sleeve T-Shirt",
      "productUrl": "https://www.ae.com/us/en/p/women/tops/t-shirts/ae-cozy-crew-neck-long-sleeve-t-shirt/3376_2025_309"
@@ -4632,10 +4409,6 @@
     {
      "name": "AE Soft & Sexy Waffle Mock Neck Tee",
      "productUrl": "https://www.ae.com/us/en/p/women/tops/t-shirts/ae-soft-sexy-waffle-mock-neck-tee/3376_1888_337"
-    },
-    {
-     "name": "AE Long-Sleeve Ribbed Plush Crew Neck Tee",
-     "productUrl": "https://www.ae.com/us/en/p/women/tops/t-shirts/ae-long-sleeve-ribbed-plush-crew-neck-tee/3375_2064_300"
     }
    ],
    "verdict": "자동화 가능"
@@ -4647,20 +4420,20 @@
    "engineSource": "default",
    "fresh": false,
    "storeMode": "replace",
-   "collected": 102,
-   "stored": 102,
+   "collected": 89,
+   "stored": 89,
    "storeErr": "",
    "cats": {
-    "tops": 60,
+    "tops": 52,
     "shirts": 3,
-    "pants": 23,
-    "dresses": 16
+    "pants": 20,
+    "dresses": 14
    },
    "perUrl": [
     {
      "url": "https://www.apieceapart.com/shop/tops",
-     "count": 39,
-     "productShaped": 39,
+     "count": 35,
+     "productShaped": 35,
      "note": "",
      "sample": [
       {
@@ -4669,8 +4442,8 @@
        "price": ""
       },
       {
-       "name": "lino top 5",
-       "productUrl": "https://www.apieceapart.com/products/lino-top-5",
+       "name": "anni denim button",
+       "productUrl": "https://www.apieceapart.com/products/anni-denim-button",
        "price": ""
       },
       {
@@ -4695,8 +4468,8 @@
     },
     {
      "url": "https://www.apieceapart.com/shop/dresses",
-     "count": 39,
-     "productShaped": 39,
+     "count": 34,
+     "productShaped": 34,
      "note": "",
      "sample": [
       {
@@ -4705,8 +4478,8 @@
        "price": ""
       },
       {
-       "name": "long sleeve volta",
-       "productUrl": "https://www.apieceapart.com/products/long-sleeve-volta",
+       "name": "monde silky bias maxi",
+       "productUrl": "https://www.apieceapart.com/products/monde-silky-bias-maxi",
        "price": ""
       },
       {
@@ -4731,8 +4504,8 @@
     },
     {
      "url": "https://www.apieceapart.com/shop/pants",
-     "count": 24,
-     "productShaped": 24,
+     "count": 20,
+     "productShaped": 20,
      "note": "",
      "sample": [
       {
@@ -4741,8 +4514,8 @@
        "price": ""
       },
       {
-       "name": "keaton wideleg",
-       "productUrl": "https://www.apieceapart.com/products/keaton-wideleg",
+       "name": "everyday pull pant 4",
+       "productUrl": "https://www.apieceapart.com/products/everyday-pull-pant-4",
        "price": ""
       },
       {
@@ -4766,7 +4539,7 @@
      }
     }
    ],
-   "secs": 74,
+   "secs": 73,
    "dropped": 0,
    "cut": false,
    "sample": [
@@ -4789,6 +4562,232 @@
     {
      "name": "cropped isolde button down 3",
      "productUrl": "https://www.apieceapart.com/products/cropped-isolde-button-down-3"
+    }
+   ],
+   "verdict": "자동화 가능"
+  },
+  {
+   "brand": "Barbour",
+   "site": "barbour.com.barbour",
+   "engine": "chromium",
+   "engineSource": "default",
+   "fresh": false,
+   "storeMode": "replace",
+   "collected": 167,
+   "stored": 167,
+   "storeErr": "",
+   "cats": {
+    "tops": 36,
+    "sweatshirts": 36,
+    "pants": 35,
+    "shirts": 36,
+    "dresses": 24
+   },
+   "perUrl": [
+    {
+     "url": "https://www.barbour.com/row/womens/womens-clothing/womens-t-shirts",
+     "count": 36,
+     "productShaped": 0,
+     "note": "",
+     "sample": [
+      {
+       "name": "Rosalie T-Shirt White",
+       "productUrl": "https://www.barbour.com/row/rosalie-t-shirt-LTS0730WH11.html",
+       "price": ""
+      },
+      {
+       "name": "Madeline Tipped T-Shirt White/Celestial Blue",
+       "productUrl": "https://www.barbour.com/row/madeline-tipped-t-shirt-LTS0729WH11.html",
+       "price": ""
+      },
+      {
+       "name": "Willowmere Oversized T-Shirt Black",
+       "productUrl": "https://www.barbour.com/row/willowmere-oversized-t-shirt-LTS0745BK11.html",
+       "price": ""
+      }
+     ],
+     "rej": {
+      "total": 430,
+      "noImage": 1,
+      "tinyImage": 0,
+      "shortPath": 0,
+      "samePage": 2,
+      "banner": 0,
+      "dup": 156,
+      "nonProduct": 0,
+      "landing": 0,
+      "siteMenu": 235,
+      "offSite": 0
+     }
+    },
+    {
+     "url": "https://www.barbour.com/row/womens/womens-clothing/womens-sweatshirts-hoodies",
+     "count": 36,
+     "productShaped": 0,
+     "note": "",
+     "sample": [
+      {
+       "name": "Elswith Sweatshirt White",
+       "productUrl": "https://www.barbour.com/row/elswith-sweatshirt-LOL0711WH11.html",
+       "price": ""
+      },
+      {
+       "name": "Conway Quilted Sweatshirt Nutmeg",
+       "productUrl": "https://www.barbour.com/row/conway-quilted-sweatshirt-LQS0073PI15.html",
+       "price": ""
+      },
+      {
+       "name": "Kenna Sweatshirt Black",
+       "productUrl": "https://www.barbour.com/row/kenna-sweatshirt-LOL0702BK11.html",
+       "price": ""
+      }
+     ],
+     "rej": {
+      "total": 456,
+      "noImage": 3,
+      "tinyImage": 1,
+      "shortPath": 0,
+      "samePage": 0,
+      "banner": 0,
+      "dup": 181,
+      "nonProduct": 0,
+      "landing": 0,
+      "siteMenu": 235,
+      "offSite": 0
+     }
+    },
+    {
+     "url": "https://www.barbour.com/row/womens/womens-clothing/womens-shirts-blouses",
+     "count": 36,
+     "productShaped": 0,
+     "note": "",
+     "sample": [
+      {
+       "name": "Seren Oversized Denim Shirt Denim Blue",
+       "productUrl": "https://www.barbour.com/row/seren-oversized-denim-shirt-LSH1765BL68.html",
+       "price": ""
+      },
+      {
+       "name": "Antoinette Relaxed Shirt Pale Blue",
+       "productUrl": "https://www.barbour.com/row/antoinette-relaxed-shirt-LSH1776BL26.html",
+       "price": ""
+      },
+      {
+       "name": "Baiton Tartan Blouse Dark Navy/White Check",
+       "productUrl": "https://www.barbour.com/row/baiton-tartan-blouse-LSH1761NY99.html",
+       "price": ""
+      }
+     ],
+     "rej": {
+      "total": 457,
+      "noImage": 1,
+      "tinyImage": 1,
+      "shortPath": 0,
+      "samePage": 2,
+      "banner": 0,
+      "dup": 182,
+      "nonProduct": 0,
+      "landing": 0,
+      "siteMenu": 235,
+      "offSite": 0
+     }
+    },
+    {
+     "url": "https://www.barbour.com/row/womens/womens-clothing/womens-dresses",
+     "count": 26,
+     "productShaped": 0,
+     "note": "",
+     "sample": [
+      {
+       "name": "Wynn Midi Dress Rustic Shadow Tartan",
+       "productUrl": "https://www.barbour.com/row/wynn-midi-dress-LDR1038TN97.html",
+       "price": ""
+      },
+      {
+       "name": "Ethel Knitted Mini Dress Multi",
+       "productUrl": "https://www.barbour.com/row/ethel-knitted-mini-dress-LDR1064MI11.html",
+       "price": ""
+      },
+      {
+       "name": "Carville Midi Dress Muted Tartan",
+       "productUrl": "https://www.barbour.com/row/carville-midi-dress-LDR1042TN91.html",
+       "price": ""
+      }
+     ],
+     "rej": {
+      "total": 393,
+      "noImage": 1,
+      "tinyImage": 0,
+      "shortPath": 0,
+      "samePage": 2,
+      "banner": 0,
+      "dup": 129,
+      "nonProduct": 0,
+      "landing": 0,
+      "siteMenu": 235,
+      "offSite": 0
+     }
+    },
+    {
+     "url": "https://www.barbour.com/row/womens/womens-clothing/womens-trousers",
+     "count": 33,
+     "productShaped": 0,
+     "note": "",
+     "sample": [
+      {
+       "name": "Gabriette Stretch Skinny Jeans Black",
+       "productUrl": "https://www.barbour.com/row/gabriette-stretch-skinny-jeans-LTR0447BK11.html",
+       "price": ""
+      },
+      {
+       "name": "Ellen Cropped Trousers Black",
+       "productUrl": "https://www.barbour.com/row/ellen-cropped-trousers-LTR0452BK11.html",
+       "price": ""
+      },
+      {
+       "name": "Hinton Flared Jeans Original Ecru",
+       "productUrl": "https://www.barbour.com/row/hinton-flared-jeans-LTR0430BE13.html",
+       "price": ""
+      }
+     ],
+     "rej": {
+      "total": 418,
+      "noImage": 1,
+      "tinyImage": 0,
+      "shortPath": 0,
+      "samePage": 2,
+      "banner": 0,
+      "dup": 147,
+      "nonProduct": 0,
+      "landing": 0,
+      "siteMenu": 235,
+      "offSite": 0
+     }
+    }
+   ],
+   "secs": 295,
+   "dropped": 0,
+   "cut": false,
+   "sample": [
+    {
+     "name": "Rosalie T-Shirt White",
+     "productUrl": "https://www.barbour.com/row/rosalie-t-shirt-LTS0730WH11.html"
+    },
+    {
+     "name": "Niamh Logo T-Shirt White",
+     "productUrl": "https://www.barbour.com/row/niamh-logo-t-shirt-LTS0735WH11.html"
+    },
+    {
+     "name": "Colletta T-Shirt Nutmeg",
+     "productUrl": "https://www.barbour.com/row/colletta-t-shirt-LTS0757BR13.html"
+    },
+    {
+     "name": "Barbour x Mul Heaton Oversized T-Shirt White",
+     "productUrl": "https://www.barbour.com/row/barbour-x-mul-heaton-oversized-t-shirt-LTS0740WH11.html"
+    },
+    {
+     "name": "Amesbury Long-Sleeved T-Shirt Fig",
+     "productUrl": "https://www.barbour.com/row/amesbury-long-sleeved-t-shirt-LTS0750RE97.html"
     }
    ],
    "verdict": "자동화 가능"
