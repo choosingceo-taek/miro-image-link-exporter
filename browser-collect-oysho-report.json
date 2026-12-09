@@ -1,5 +1,5 @@
 {
- "when": "2026-12-08T06:58:33.621Z",
+ "when": "2026-12-09T04:31:25.815Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -43,8 +43,8 @@
    "stored": 481,
    "storeErr": "",
    "cats": {
-    "tops": 217,
-    "sweatshirts": 38,
+    "tops": 218,
+    "sweatshirts": 37,
     "pants": 151,
     "shirts": 16,
     "dresses": 59
@@ -52,8 +52,8 @@
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
-     "count": 159,
-     "productShaped": 159,
+     "count": 158,
+     "productShaped": 158,
      "note": "",
      "sample": [
       {
@@ -62,8 +62,8 @@
        "price": ""
       },
       {
-       "name": "Technical Sleeveless T-shirt",
-       "productUrl": "https://www.oysho.com/gb/technical-sleeveless-tshirt-l35446092",
+       "name": "Fitted short-sleeved cotton blend rib T-shirt",
+       "productUrl": "https://www.oysho.com/gb/fitted-shortsleeved-cotton-blend-rib-tshirt-l35419359",
        "price": ""
       },
       {
@@ -79,7 +79,7 @@
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 299,
+      "dup": 300,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 95,
@@ -109,13 +109,13 @@
       }
      ],
      "rej": {
-      "total": 318,
+      "total": 320,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 130,
+      "dup": 132,
       "nonProduct": 8,
       "landing": 0,
       "siteMenu": 95,
@@ -134,13 +134,13 @@
        "price": ""
       },
       {
-       "name": "Brushed piqué cotton collar jacket",
-       "productUrl": "https://www.oysho.com/us/brushed-pique-cotton-collar-jacket-l35126941",
+       "name": "Short hooded jacket with modal",
+       "productUrl": "https://www.oysho.com/us/short-hooded-jacket-with-modal-l35533321",
        "price": ""
       },
       {
-       "name": "Long modal soft-touch cape jacket",
-       "productUrl": "https://www.oysho.com/us/long-modal-softtouch-cape-jacket-l36902321",
+       "name": "Cropped piqué utility jacket with belt",
+       "productUrl": "https://www.oysho.com/us/cropped-pique-utility-jacket-with-belt-l35506338",
        "price": ""
       }
      ],
@@ -217,13 +217,13 @@
       }
      ],
      "rej": {
-      "total": 684,
+      "total": 688,
       "noImage": 20,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 373,
+      "dup": 377,
       "nonProduct": 18,
       "landing": 0,
       "siteMenu": 95,
@@ -231,7 +231,7 @@
      }
     }
    ],
-   "secs": 2789,
+   "secs": 2365,
    "dropped": 0,
    "cut": false,
    "sample": [

@@ -1,4 +1,4 @@
-# 헤드리스 브라우저 수집 테스트 (2026-12-08T06:58Z)
+# 헤드리스 브라우저 수집 테스트 (2026-12-09T04:31Z)
 
 GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 브랜드를 돌린 결과.
 
@@ -10,10 +10,10 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
 
 ## ✅ 자동화 가능 (1)
 
-- **Oysho** [firefox·새 창] — 481개 {"tops":217,"sweatshirts":38,"pants":151,"shirts":16,"dresses":59} (2789s)
-  - 159개 (상품 주소 모양 159) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764
+- **Oysho** [firefox·새 창] — 481개 {"tops":218,"sweatshirts":37,"pants":151,"shirts":16,"dresses":59} (2365s)
+  - 158개 (상품 주소 모양 158) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764
     - Technical long-sleeved polar primaloft® hooded t-shirt — https://www.oysho.com/gb/technical-longsleeved-polar-primaloft-hooded-tshirt-l36042063
-    - Technical Sleeveless T-shirt — https://www.oysho.com/gb/technical-sleeveless-tshirt-l35446092
+    - Fitted short-sleeved cotton blend rib T-shirt — https://www.oysho.com/gb/fitted-shortsleeved-cotton-blend-rib-tshirt-l35419359
     - Comfortlux cross-back T-shirt — https://www.oysho.com/gb/comfortlux-crossback-tshirt-l32962292
   - 70개 (상품 주소 모양 70) · https://www.oysho.com/gb/womens-sports-tops-n5484
     - Comfortlux mesh tank top with knot — https://www.oysho.com/gb/comfortlux-mesh-tank-top-with-knot-l37153904
@@ -21,8 +21,8 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
     - Halter houndstooth print tank top — https://www.oysho.com/gb/halter-houndstooth-print-tank-top-l35759816
   - 62개 (상품 주소 모양 62) · https://www.oysho.com/us/womens-sweatshirts-n4922
     - Brushed cotton zip sweatshirt — https://www.oysho.com/us/brushed-cotton-zip-sweatshirt-l36927301
-    - Brushed piqué cotton collar jacket — https://www.oysho.com/us/brushed-pique-cotton-collar-jacket-l35126941
-    - Long modal soft-touch cape jacket — https://www.oysho.com/us/long-modal-softtouch-cape-jacket-l36902321
+    - Short hooded jacket with modal — https://www.oysho.com/us/short-hooded-jacket-with-modal-l35533321
+    - Cropped piqué utility jacket with belt — https://www.oysho.com/us/cropped-pique-utility-jacket-with-belt-l35506338
   - 61개 (상품 주소 모양 61) · https://www.oysho.com/gb/dresses-jumpsuits-n4954
     - Semi-transparent mesh long jumpsuit — https://www.oysho.com/gb/semitransparent-mesh-long-jumpsuit-l36369089
     - Long Compressive colour-block jumpsuit — https://www.oysho.com/gb/long-compressive-colourblock-jumpsuit-l36351254
