@@ -1,4 +1,4 @@
-# 목록 페이지 진단 (2026-12-09 04:01Z)
+# 목록 페이지 진단 (2026-12-10 08:06Z)
 
 상품이 0개로 나오는 페이지를 진짜 크롬으로 열어 구조를 뜯어본 결과입니다.
 
@@ -6,7 +6,7 @@
 
 - HTTP **200** · 최종주소 `https://www.luckybrand.com/women/clothing/shirts/blouses`
 - 제목: "Search | Lucky Brand"
-- 링크 519개 · `<img>` 444개 · iframe 10개
+- 링크 519개 · `<img>` 444개 · iframe 9개
 - 링크 중 이미지가 딸린 것 160개 → 그중 주소를 뽑아낸 것 **159개**
 
 | 증상 | 개수 | 뜻 |
@@ -14,9 +14,9 @@
 | img 는 있는데 주소가 비어 있음 | 1 | 지연 로딩. 아래 '못 보던 속성'을 수집기에 추가하면 됩니다 |
 | CSS 배경으로 깔림 | 2 | 스타일시트 배경은 인라인 style 검사로 안 잡힙니다 |
 
-**주소를 찾은 속성**: `src` 147 · `data-src` 12
+**주소를 찾은 속성**: `src` 145 · `data-src` 14
 
-**성공한 카드의 class**: `product-tile__swatch swatch--color swatch--color-small  ` 59 · `product-tile__media-container component-overlay component-ov` 36 · `product-tile__swatch swatch--color swatch--color-small  sele` 33 · `product-tile__body-section product-tile__swatches flex flex-` 16 · `product-tile__swatch swatch--color swatch--color-small displ` 8 · `header-flyout__item level-1` 4 · `header-flyout__tile level-2 content-tile content-tile--size-` 2 · `header__main` 1
+**성공한 카드의 class**: `product-tile__swatch swatch--color swatch--color-small  ` 60 · `product-tile__media-container component-overlay component-ov` 36 · `product-tile__swatch swatch--color swatch--color-small  sele` 32 · `product-tile__body-section product-tile__swatches flex flex-` 16 · `product-tile__swatch swatch--color swatch--color-small displ` 8 · `header-flyout__item level-1` 4 · `header-flyout__tile level-2 content-tile content-tile--size-` 2 · `header__main` 1
 
 **이미지가 안 붙은 상품 링크 표본**
 
