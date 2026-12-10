@@ -1,5 +1,5 @@
 {
- "when": "2026-12-09T04:31:25.815Z",
+ "when": "2026-12-10T08:35:55.300Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -39,11 +39,11 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 481,
-   "stored": 481,
+   "collected": 482,
+   "stored": 482,
    "storeErr": "",
    "cats": {
-    "tops": 218,
+    "tops": 219,
     "sweatshirts": 37,
     "pants": 151,
     "shirts": 16,
@@ -73,13 +73,13 @@
       }
      ],
      "rej": {
-      "total": 579,
+      "total": 581,
       "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 300,
+      "dup": 302,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 95,
@@ -88,8 +88,8 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-sports-tops-n5484",
-     "count": 70,
-     "productShaped": 70,
+     "count": 72,
+     "productShaped": 72,
      "note": "",
      "sample": [
       {
@@ -109,13 +109,13 @@
       }
      ],
      "rej": {
-      "total": 320,
+      "total": 326,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 132,
+      "dup": 136,
       "nonProduct": 8,
       "landing": 0,
       "siteMenu": 95,
@@ -145,13 +145,13 @@
       }
      ],
      "rej": {
-      "total": 300,
+      "total": 298,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 118,
+      "dup": 116,
       "nonProduct": 12,
       "landing": 0,
       "siteMenu": 93,
@@ -198,11 +198,11 @@
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
      "count": 177,
      "productShaped": 177,
-     "note": "",
+     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
      "sample": [
       {
-       "name": "Slim-fit jogger trousers in Comfortlux",
-       "productUrl": "https://www.oysho.com/gb/slimfit-jogger-trousers-in-comfortlux-l39182332",
+       "name": "Contrast V-cut Comfortlux flare trousers",
+       "productUrl": "https://www.oysho.com/gb/contrast-vcut-comfortlux-flare-trousers-l37865332",
        "price": ""
       },
       {
@@ -211,19 +211,19 @@
        "price": ""
       },
       {
-       "name": "100% linen wide-leg trousers",
-       "productUrl": "https://www.oysho.com/gb/100-linen-wideleg-trousers-l34116134",
+       "name": "100% linen straight-leg trousers with turn-up waist",
+       "productUrl": "https://www.oysho.com/gb/100-linen-straightleg-trousers-with-turnup-waist-l35615134",
        "price": ""
       }
      ],
      "rej": {
-      "total": 688,
+      "total": 694,
       "noImage": 20,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 377,
+      "dup": 383,
       "nonProduct": 18,
       "landing": 0,
       "siteMenu": 95,
@@ -231,7 +231,7 @@
      }
     }
    ],
-   "secs": 2365,
+   "secs": 2810,
    "dropped": 0,
    "cut": false,
    "sample": [
