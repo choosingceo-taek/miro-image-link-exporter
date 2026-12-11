@@ -83,8 +83,8 @@
   "fatface.com.fatface": {
    "playwright": {
     "brand": "Fatface",
-    "until": 1796873100157,
-    "at": "2026-11-26",
+    "until": 1798196241164,
+    "at": "2026-12-11",
     "ratio": 100
    },
    "firefox": {
@@ -192,8 +192,8 @@
   "arket.com.arket": {
    "playwright": {
     "brand": "Arket",
-    "until": 1796349847226,
-    "at": "2026-11-20",
+    "until": 1798196276411,
+    "at": "2026-12-11",
     "ratio": 100
    }
   },
@@ -344,10 +344,9 @@
   "us.boden.com.boden": {
    "firefox": {
     "brand": "Boden",
-    "until": 1796967594220,
-    "at": "2026-12-09",
-    "ratio": 96,
-    "suspect": 1
+    "until": 1798196274492,
+    "at": "2026-12-11",
+    "ratio": 100
    }
   }
  }
