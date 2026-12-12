@@ -1,5 +1,5 @@
 {
- "when": "2026-12-11T10:03:55.812Z",
+ "when": "2026-12-12T10:30:36.493Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -43,8 +43,8 @@
    "stored": 482,
    "storeErr": "",
    "cats": {
-    "tops": 219,
-    "sweatshirts": 37,
+    "tops": 220,
+    "sweatshirts": 36,
     "pants": 151,
     "shirts": 16,
     "dresses": 59
@@ -52,8 +52,8 @@
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
-     "count": 158,
-     "productShaped": 158,
+     "count": 157,
+     "productShaped": 157,
      "note": "",
      "sample": [
       {
@@ -73,13 +73,13 @@
       }
      ],
      "rej": {
-      "total": 581,
+      "total": 577,
       "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 302,
+      "dup": 299,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 95,
@@ -145,13 +145,13 @@
       }
      ],
      "rej": {
-      "total": 298,
+      "total": 296,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 116,
+      "dup": 114,
       "nonProduct": 12,
       "landing": 0,
       "siteMenu": 93,
@@ -231,7 +231,7 @@
      }
     }
    ],
-   "secs": 2563,
+   "secs": 2340,
    "dropped": 0,
    "cut": false,
    "sample": [
