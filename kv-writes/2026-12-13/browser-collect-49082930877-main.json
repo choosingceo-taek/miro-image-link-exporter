@@ -1,0 +1,12 @@
+{
+ "job": "browser-collect",
+ "run": "49082930877",
+ "part": "main",
+ "start": "2026-12-13T07:40:22.217Z",
+ "at": "2026-12-13T09:07:17.645Z",
+ "requests": 23,
+ "puts": 23,
+ "deletes": 23,
+ "failed": 0,
+ "day": "2026-12-13"
+}
