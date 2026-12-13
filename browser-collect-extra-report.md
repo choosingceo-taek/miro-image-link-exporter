@@ -1,4 +1,4 @@
-# 헤드리스 브라우저 수집 테스트 (2026-12-12T11:05Z)
+# 헤드리스 브라우저 수집 테스트 (2026-12-13T09:01Z)
 
 GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 브랜드를 돌린 결과.
 
@@ -6,80 +6,98 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
 
 > 추가 브랜드: The upside: Render browser 그룹 브랜드 — 엔진 firefox · 새 창으로 바꿔 돎
 
-- 대상 16 · ✅ 자동화 가능 14 · ⛔ 확장 필요 1 · 🔧 보완 필요 1
+- 대상 16 · ✅ 자동화 가능 16 · ⛔ 확장 필요 0 · 🔧 보완 필요 0
 
-## ✅ 자동화 가능 (14)
+## ✅ 자동화 가능 (16)
 
-- **Wilson** [chromium] — 69개 {"tops":29,"sweatshirts":11,"dresses":21,"pants":8} (168s)
-  - 12개 (상품 주소 모양 12) · https://www.wilson.com/en-us/sportswear/women/tops/tanks
-    - everyday brami ww00015 — https://www.wilson.com/en-us/products/everyday-brami-ww00015
-    - WE00329W002001_7_W_SIDNEY_RIB_TANK_W_SANDRIFT — https://www.wilson.com/en-us/products/sidney-rib-tank-we00329
-    - WE00027U089001_7_DROP_ARM_HOLE_MUSCLE_TANK_W_POSEIDON — https://www.wilson.com/en-us/products/tempo-muscle-tank-we00027
-  - 4개 (상품 주소 모양 4) · https://www.wilson.com/en-us/sportswear/women/tops/short-sleeve-tops
-    - WE00038L013001_7_W_MODERN_TEE_W_LILAC_ASH.png — https://www.wilson.com/en-us/products/modern-tee-we00038
-    - WW00367T001001_7_W_HARPER_CROP_TEE_W_SAFARI.png — https://www.wilson.com/en-us/products/harper-crop-tee-ww00367
-    - WW00468511WTA_7_ALL_DAY_TEE_W_WTA — https://www.wilson.com/en-us/products/all-day-tee-ww00468
-  - 6개 (상품 주소 모양 6) · https://www.wilson.com/en-us/sportswear/women/tops/long-sleeve-tops
-    - pro seamless long sleeve ww00399 — https://www.wilson.com/en-us/products/pro-seamless-long-sleeve-ww00399
-    - WW00530531WTA_7_PRO_SEAMLESS_HALFZIP_W_BRIGHT_WHITE — https://www.wilson.com/en-us/products/pro-seamless-halfzip-ww00530
-    - WW00429511WTA_7_ALL_DAY_SHRUG_W_WTA — https://www.wilson.com/en-us/products/all-day-shrug-ww00429
-  - 11개 (상품 주소 모양 11) · https://www.wilson.com/en-us/sportswear/women/tops/sweatshirts
-    - WE00180Y059001_7_W_RETRO_POLO_SWEATSHIRT_W_RATTAN — https://www.wilson.com/en-us/products/retro-polo-sweatshirt-we00180
-    - WE00368T004001_7_W_WILSON_AMERICA_SHRUNKEN_HOODIE_W_SEEDPEARL — https://www.wilson.com/en-us/products/america-shrunken-hoodie-we00368
-    - WW00210411BKA_7_W_DAVENPORT_WOVEN_POP_OVER_W_BKA — https://www.wilson.com/en-us/products/davenport-woven-pop-over-ww00210
-  - 21개 (상품 주소 모양 21) · https://www.wilson.com/en-us/sportswear/women/dresses-jumpsuits
-    - WE00534E002001_7_W_POWER_PLAY_DRESS_PRINTED_W_SYCAMORE_SANDRIFT — https://www.wilson.com/en-us/products/power-play-dress-we00534
-    - WE00080R044001_7_W_LASER_CUT_PLEAT_DRESS_W_VARSITY_RED — https://www.wilson.com/en-us/products/laser-cut-pleat-dress-we00080
-    - WW00565511WTA_7_SPLIT_ROMPER_W_WTA.png — https://www.wilson.com/en-us/products/split-romper-ww00565
-  - 15개 (상품 주소 모양 15) · https://www.wilson.com/en-us/sportswear/women/bottoms/pants-leggings
-    - advantage tennis tight we00124 — https://www.wilson.com/en-us/products/advantage-tennis-tight-we00124
-    - WE00365R043001_7_W_DAILY_RELAX_PANT_W_FIG — https://www.wilson.com/en-us/products/daily-relax-pant-we00365
-    - WW00492531BKA_7_SLICE_SKIRTY_TIGHT_W_BKA — https://www.wilson.com/en-us/products/slice-tight-ww00492
-  - 표본: everyday brami ww00015 — https://www.wilson.com/en-us/products/everyday-brami-ww00015
-  - 표본: on the daily brami ww00284 — https://www.wilson.com/en-us/products/on-the-daily-brami-ww00284
-  - 표본: pro seamless tank ww00024 — https://www.wilson.com/en-us/products/pro-seamless-tank-ww00024
-  - 표본: WW00156W002001_7_FIELDHOUSE_TANK_W_SANDRIFT — https://www.wilson.com/en-us/products/fieldhouse-tank-lite-ww00156
-  - 표본: WE00001U001001_7_W_MELROSE_TANK_SEAMSEALED_W_CLASSIC_NAVY — https://www.wilson.com/en-us/products/melrose-tank-we00001
-- **H&M** [firefox] — 745개 {"tops":181,"sweatshirts":118,"pants":156,"shirts":131,"dresses":159} (262s)
-  - 162개 (상품 주소 모양 160) · https://www2.hm.com/en_us/women/products/tops.html?sort=newProduct
-    - A black sleeveless satin top is being worn by the model, featuring a high stand collar with gathers and a long, wide tie draped on one side of the nec ($21.99) — https://www2.hm.com/en_us/productpage.1369643001.html
-    - Jacquard Jersey Halterneck Top ($20.99) — https://www2.hm.com/en_us/productpage.1385255001.html
+- **Veronica Beard** [chromium] — 321개 {"shirts":60,"tops":78,"sweatshirts":9,"pants":88,"dresses":86} · 공용 링크 12개 제외 (198s)
+  - 87개 (상품 주소 모양 87) · https://veronicabeard.com/collections/tops?filter.style=T-Shirts
+    - Beverly Skinny-Flare Jean - Bright Blue view 1 ($298) — https://veronicabeard.com/products/beverly-skinny-flare-jean-bright-blue
+    - waldorf ruched sleeve tee white — https://veronicabeard.com/products/waldorf-ruched-sleeve-tee-white
+    - auclair knit t shirt petal — https://veronicabeard.com/products/auclair-knit-t-shirt-petal
+  - 188개 (상품 주소 모양 188) · https://veronicabeard.com/collections/tops
+    - Beverly Skinny-Flare Jean - Bright Blue view 1 ($298) — https://veronicabeard.com/products/beverly-skinny-flare-jean-bright-blue
+    - birke scoopneck tank black — https://veronicabeard.com/products/birke-scoopneck-tank-black
+    - radford asymmetrical top dark hunter green — https://veronicabeard.com/products/radford-asymmetrical-top-dark-hunter-green
+  - 98개 (상품 주소 모양 98) · https://veronicabeard.com/collections/dresses
+    - Beverly Skinny-Flare Jean - Bright Blue view 1 ($298) — https://veronicabeard.com/products/beverly-skinny-flare-jean-bright-blue
+    - rue floral maxi dress espresso — https://veronicabeard.com/products/rue-floral-maxi-dress-espresso
+    - aila gingham midi dress navy dove white — https://veronicabeard.com/products/aila-gingham-midi-dress-navy-dove-white
+  - 98개 (상품 주소 모양 98) · https://veronicabeard.com/collections/bottoms-pants
+    - Beverly Skinny-Flare Jean - Bright Blue view 1 ($298) — https://veronicabeard.com/products/beverly-skinny-flare-jean-bright-blue
+    - Arte Kick-Flare Pant — https://veronicabeard.com/products/arte-kick-flare-pant-espresso
+    - cassidee wide leg pant river mist — https://veronicabeard.com/products/cassidee-wide-leg-pant-river-mist
+  - 표본: xavier striped t shirt deep acorn multi — https://veronicabeard.com/products/xavier-striped-t-shirt-deep-acorn-multi
+  - 표본: pruitt mesh t shirt black limestone — https://veronicabeard.com/products/pruitt-mesh-t-shirt-black-limestone
+  - 표본: issa long sleeve polo shirt navy — https://veronicabeard.com/products/issa-long-sleeve-polo-shirt-navy
+  - 표본: delano puff sleeve t shirt navy multi — https://veronicabeard.com/products/delano-puff-sleeve-t-shirt-navy-multi
+  - 표본: coralee puff sleeve top garnet rose — https://veronicabeard.com/products/coralee-puff-sleeve-top-garnet-rose
+- **H&M** [firefox] — 745개 {"tops":182,"sweatshirts":118,"pants":158,"shirts":129,"dresses":158} (284s)
+  - 163개 (상품 주소 모양 161) · https://www2.hm.com/en_us/women/products/tops.html?sort=newProduct
+    - A blue and black horizontally-striped, long-sleeve, fitted knit top is shown from the front, featuring a round neckline with a trim. The top is layere ($8.49) — https://www2.hm.com/en_us/productpage.1377491002.html
+    - A red, fine-knit top featuring a deep, rib-trimmed V-neck, dropped shoulders, and long sleeves is being worn by the model. The top is styled layered o ($22.99) — https://www2.hm.com/en_us/productpage.1372709001.html
     - A front-facing, long-sleeved t-shirt is showcasing green and off-white horizontal stripes, featuring a ribbed crew neck and straight-cut sleeves. ($11.49) — https://www2.hm.com/en_us/productpage.1369683003.html
   - 173개 (상품 주소 모양 171) · https://www2.hm.com/en_us/women/products/hoodies-sweatshirts.html?sort=newProduct
-    - Hooded Jacket ($24.99) — https://www2.hm.com/en_us/productpage.1360111004.html
-    - 2-Piece Jersey Set ($39.99) — https://www2.hm.com/en_us/productpage.1367356003.html
-    - Jersey Sweatshirt Jacket ($21.99) — https://www2.hm.com/en_us/productpage.1350040003.html
+    - Oversized Sweatshirt ($18.99) — https://www2.hm.com/en_us/productpage.1243667065.html
+    - A loose-fit, red and black striped sweater is being worn by the model, featuring a black ribbed stand collar with a gold-button placket and dropped sh ($31.99) — https://www2.hm.com/en_us/productpage.1367863002.html
+    - Oversized Sweatshirt ($14.99) — https://www2.hm.com/en_us/productpage.1314276008.html
   - 172개 (상품 주소 모양 170) · https://www2.hm.com/en_us/women/products/shirts-blouses.html?sort=newProduct
-    - A dark purple blouse in a dobby weave is being worn by the model, featuring a round neckline, covered buttons down the front, and elbow-length balloon ($26.99) — https://www2.hm.com/en_us/productpage.1369642001.html
-    - Oversized Flannel Shirt ($33.99) — https://www2.hm.com/en_us/productpage.1369674001.html
-    - A black, oversized shirt in a textured weave is being worn by the model and is tucked partially into light-blue jeans. The shirt features a collar, a  ($27.99) — https://www2.hm.com/en_us/productpage.1365644001.html
+    - Embellished Wrap Blouse ($67.99) — https://www2.hm.com/en_us/productpage.1379204001.html
+    - Draped Cape Blouse ($31.99) — https://www2.hm.com/en_us/productpage.1370049001.html
+    - An oversized, long-sleeved plaid flannel shirt in grey and black is being worn by the model with crossed arms. The shirt features a collar, dropped sh ($41.99) — https://www2.hm.com/en_us/productpage.1360951003.html
   - 177개 (상품 주소 모양 177) · https://www2.hm.com/en_us/women/products/dresses.html?sort=newProduct
     - A bright pink maxi dress in a woven fabric with a satin finish is being worn by the model, featuring a high cowl neckline and a halterneck strap. The  ($50.99) — https://www2.hm.com/en_us/productpage.1376911002.html
-    - Gathered Keyhole Dress ($21.99) — https://www2.hm.com/en_us/productpage.1387032001.html
+    - Bow-Detail Balloon-Sleeved Dress ($44.99) — https://www2.hm.com/en_us/productpage.1364288003.html
     - A black velvet halter dress is facing front, featuring a gathered high neckline and a sleeveless silhouette. The dress is displaying a draped bodice t ($23.99) — https://www2.hm.com/en_us/productpage.1365102001.html
-  - 169개 (상품 주소 모양 169) · https://www2.hm.com/en_us/women/products/pants.html?sort=newProduct
+  - 170개 (상품 주소 모양 170) · https://www2.hm.com/en_us/women/products/pants.html?sort=newProduct
     - Barrel-Leg Joggers ($20.99) — https://www2.hm.com/en_us/productpage.1360114004.html
     - Pleated Pants ($35.99) — https://www2.hm.com/en_us/productpage.1364358001.html
     - Skinny Regular-Waist Capri Jeans ($24.99) — https://www2.hm.com/en_us/productpage.1375100001.html
-  - 표본: A black sleeveless satin top is being worn by the model, featuring a high stand collar with gathers and a long, wide tie draped on one side of the nec — https://www2.hm.com/en_us/productpage.1369643001.html
   - 표본: A blue and black horizontally-striped, long-sleeve, fitted knit top is shown from the front, featuring a round neckline with a trim. The top is layere — https://www2.hm.com/en_us/productpage.1377491002.html
+  - 표본: A black sleeveless satin top is being worn by the model, featuring a high stand collar with gathers and a long, wide tie draped on one side of the nec — https://www2.hm.com/en_us/productpage.1369643001.html
   - 표본: A grey, fitted polo shirt in a soft rib-knit fabric is being worn by the model, featuring a collar, a long button placket, and long sleeves. The shirt — https://www2.hm.com/en_us/productpage.1385730001.html
-  - 표본: A lime-green, fine-knit top featuring a round neckline and long raglan sleeves is being worn by the model. The top is styled with a light beige mini s — https://www2.hm.com/en_us/productpage.1378887001.html
   - 표본: A fitted raglan top featuring a bright pink body, dark purple three-quarter sleeves, and a round neckline with a narrow trim is being worn by the mode — https://www2.hm.com/en_us/productpage.1385763002.html
-- **Gap** [chromium] — 466개 {"sweatshirts":127,"tops":136,"pants":65,"dresses":123,"shirts":15} (105s)
-  - 198개 (상품 주소 모양 0) · https://www.gap.com/browse/women/t-shirts-and-tanks?cid=17076&nav=meganav%3AWomen%3ACategories%3AT-Shirts+%26+Tanks#pageId=0&department=136
-    - CloseKnit Jersey T-Shirt ($14.00) — https://www.gap.com/browse/product.do?pid=544344382
-    - Modern Crew T-Shirt — https://www.gap.com/browse/product.do?pid=839665012
-    - Rib Scoop T-Shirt — https://www.gap.com/browse/product.do?pid=908741022
+  - 표본: This black top in a high-density rib knit is facing front, showcasing a sweetheart neckline and contoured ribbed sections over the bust. It is featuri — https://www2.hm.com/en_us/productpage.1367054001.html
+- **Seasalt cornwall** [chromium] — 291개 {"shirts":35,"tops":80,"sweatshirts":69,"dresses":72,"pants":35} · 공용 링크 18개 제외 (325s)
+  - 143개 (상품 주소 모양 0) · https://www.seasaltcornwall.com/clothing/tops
+    - Go to New Women's page — https://www.seasaltcornwall.com/new-arrivals/all-new-arrivals
+    - Formative Printed Jersey Tunic — https://www.seasaltcornwall.com/formative-printed-jersey-tunic
+    - Redstart Knitted Vest — https://www.seasaltcornwall.com/redstart-organic-cotton-knitted-vest
+  - 92개 (상품 주소 모양 0) · https://www.seasaltcornwall.com/clothing/jumpers-cardigans
+    - Go to New Women's page — https://www.seasaltcornwall.com/new-arrivals/all-new-arrivals
+    - media/catalog/product/b/-/b-wm38760-36765_1 — https://www.seasaltcornwall.com/annik-fair-isle-vest
+    - Redstart Knitted Vest — https://www.seasaltcornwall.com/redstart-organic-cotton-knitted-vest
+  - 63개 (상품 주소 모양 0) · https://www.seasaltcornwall.com/clothing/shirts-blouses
+    - Go to New Women's page — https://www.seasaltcornwall.com/new-arrivals/all-new-arrivals
+    - Isla Semi-Fitted Shirt — https://www.seasaltcornwall.com/isla-patterned-organic-cotton-shirt
+    - media/catalog/product/b/-/b-wm39479-12439_1 — https://www.seasaltcornwall.com/sapling-organic-cotton-shirt
+  - 93개 (상품 주소 모양 0) · https://www.seasaltcornwall.com/clothing/dresses
+    - Go to New Women's page — https://www.seasaltcornwall.com/new-arrivals/all-new-arrivals
+    - Oak Cottage Velvet Dress — https://www.seasaltcornwall.com/oak-cottage-fit-and-flare-velvet-party-dress
+    - Beyond Retro x Seasalt Calican Pinafore Dress Model Image — https://www.seasaltcornwall.com/beyond-retro-seasalt-calican-denim-pinafore-dress
+  - 54개 (상품 주소 모양 0) · https://www.seasaltcornwall.com/clothing/trousers-leggings-cropped
+    - Go to New Women's page — https://www.seasaltcornwall.com/new-arrivals/all-new-arrivals
+    - Avens Barrel Leg Cord Trouser — https://www.seasaltcornwall.com/avens-cord-high-rise-horseshoe-trousers
+    - media/catalog/product/b/-/b-wm31460-8962_1 (£69.95) — https://www.seasaltcornwall.com/dillwyn-organic-cotton-corduroy-wide-leg-trousers
+  - 표본: Larissa Shirt — https://www.seasaltcornwall.com/larissa-printed-cotton-shirt
+  - 표본: Easel Long Sleeve Top in GOTS-Certified Organic Cotton Jersey — https://www.seasaltcornwall.com/easel-cotton-jersey-top
+  - 표본: Sailor Shirt in GOTS-Certified Organic Cotton Jersey — https://www.seasaltcornwall.com/sailor-striped-breton-top
+  - 표본: Larissa Plain Shirt in Crinkled Organic Cotton — https://www.seasaltcornwall.com/larissa-plain-organic-cotton-shirt
+  - 표본: Landing Roll Neck Top in GOTS-Certified Organic Cotton — https://www.seasaltcornwall.com/landing-roll-neck-cotton-top
+- **Gap** [chromium] — 465개 {"sweatshirts":126,"tops":135,"pants":65,"dresses":126,"shirts":13} (105s)
+  - 199개 (상품 주소 모양 0) · https://www.gap.com/browse/women/t-shirts-and-tanks?cid=17076&nav=meganav%3AWomen%3ACategories%3AT-Shirts+%26+Tanks#pageId=0&department=136
+    - CloseKnit Jersey T-Shirt — https://www.gap.com/browse/product.do?pid=544344382
+    - 100% Cotton Authentic Pocket Big T-Shirt — https://www.gap.com/browse/product.do?pid=1197386022
+    - Organic Cotton VintageSoft T-Shirt — https://www.gap.com/browse/product.do?pid=1185083052
   - 200개 (상품 주소 모양 0) · https://www.gap.com/browse/women/sweatshirts-and-sweatpants?cid=1041168&nav=meganav%3AWomen%3ACategories%3ASweatshirts+%26+Sweatpants#pageId=0&department=136
     - VintageSoft Oversized Logo Sweatshirt — https://www.gap.com/browse/product.do?pid=1200153032
-    - VintageSoft Oversized Mockneck Logo Sweatshirt — https://www.gap.com/browse/product.do?pid=908994042
-    - VintageSoft Oversized Mockneck Logo Sweatshirt — https://www.gap.com/browse/product.do?pid=908994082
-  - 197개 (상품 주소 모양 0) · https://www.gap.com/browse/women/dresses?cid=13658&nav=meganav%3AWomen%3ACategories%3ADresses#pageId=0&department=136
+    - Adult VintageSoft Relaxed Joggers — https://www.gap.com/browse/product.do?pid=903064042
+    - Heavyweight French Terry Oversized Mockneck Sweatshirt — https://www.gap.com/browse/product.do?pid=881631032
+  - 198개 (상품 주소 모양 0) · https://www.gap.com/browse/women/dresses?cid=13658&nav=meganav%3AWomen%3ACategories%3ADresses#pageId=0&department=136
     - CashSoft Boatneck Sweater Maxi Dress — https://www.gap.com/browse/product.do?pid=1194062002
-    - Shirred Maxi Dress — https://www.gap.com/browse/product.do?pid=877570002
-    - Lace-Trim Mini Dress — https://www.gap.com/browse/product.do?pid=877695002
-  - 51개 (상품 주소 모양 0) · https://www.gap.com/browse/women/sweatshirts-and-sweatpants?cid=1041168&nav=meganav%3AWomen%3ACategories%3ASweatshirts+%26+Sweatpants#pageId=0&department=136&style=1144620&mlink=1041168,1,W_SWEATS_MERCH_EBB_SWEATPANTS
+    - Denim Belted Mini Dress ($44.00) — https://www.gap.com/browse/product.do?pid=912594002
+    - Lace-Trim Button-Front Maxi Dress ($99.97) — https://www.gap.com/browse/product.do?pid=898008022
+  - 50개 (상품 주소 모양 0) · https://www.gap.com/browse/women/sweatshirts-and-sweatpants?cid=1041168&nav=meganav%3AWomen%3ACategories%3ASweatshirts+%26+Sweatpants#pageId=0&department=136&style=1144620&mlink=1041168,1,W_SWEATS_MERCH_EBB_SWEATPANTS
     - VintageSoft Baggy Wide-Leg Sweatpants — https://www.gap.com/browse/product.do?pid=672610252
     - Mid Rise VintageSoft Baggy Joggers — https://www.gap.com/browse/product.do?pid=903058042
     - VintageSoft Terry Relaxed Joggers — https://www.gap.com/browse/product.do?pid=844940092
@@ -88,77 +106,77 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
   - 표본: Modern Rib T-Shirt — https://www.gap.com/browse/product.do?pid=886601162
   - 표본: Modern Rib Mockneck T-Shirt — https://www.gap.com/browse/product.do?pid=1185705042
   - 표본: Modern Turtleneck — https://www.gap.com/browse/product.do?pid=915375142
-- **Old Navy** [chromium] — 694개 {"tops":297,"sweatshirts":104,"pants":178,"shirts":10,"dresses":105} · 공용 링크 5개 제외 (121s)
+- **Old Navy** [chromium] — 684개 {"tops":291,"sweatshirts":102,"pants":178,"shirts":8,"dresses":105} · 공용 링크 5개 제외 (126s)
   - 205개 (상품 주소 모양 0) · https://oldnavy.gap.com/browse/women/t-shirts?cid=1035712&nav=meganav%3AWomen%3AWomen%E2%80%99s+Tops%3AT-shirts+%26+Tanks#department=136
     - Image of Old Navy Holiday dressy. ($15) — https://oldnavy.gap.com/browse/women/holiday-outfits
-    - Hug Double-Layer Boatneck Top — https://oldnavy.gap.com/browse/product.do?pid=884914052
-    - V-Neck Lace Trim Button-Down Top — https://oldnavy.gap.com/browse/product.do?pid=1184150002
-  - 203개 (상품 주소 모양 0) · https://oldnavy.gap.com/browse/women/sweatshirts-and-hoodies?cid=3044037&nav=meganav%3AWomen%3AWomen%E2%80%99s%20Tops%3ASweatshirts%20%26%20Hoodies#department=136
+    - The Legend of Zelda™ T-Shirt ($9.99) — https://oldnavy.gap.com/browse/product.do?pid=1183925002
+    - Long-Sleeve Tissue T-Shirt — https://oldnavy.gap.com/browse/product.do?pid=1200442022
+  - 199개 (상품 주소 모양 0) · https://oldnavy.gap.com/browse/women/sweatshirts-and-hoodies?cid=3044037&nav=meganav%3AWomen%3AWomen%E2%80%99s%20Tops%3ASweatshirts%20%26%20Hoodies#department=136
     - Image of Old Navy Holiday dressy. ($15) — https://oldnavy.gap.com/browse/women/holiday-outfits
-    - Baseline Fleece Oversized Hoodie Sweatshirt — https://oldnavy.gap.com/browse/product.do?pid=903760002
+    - Bounce Fleece Bubble-Hem Hoodie Sweatshirt — https://oldnavy.gap.com/browse/product.do?pid=915689002
     - Bounce Fleece Bubble-Hem Sweatshirt — https://oldnavy.gap.com/browse/product.do?pid=903695042
-  - 123개 (상품 주소 모양 0) · https://oldnavy.gap.com/browse/women/all-tops?cid=72091&nav=meganav%3AWomen%3AWomen%E2%80%99s+Tops%3AAll+Tops&tid=ON_WMNS_TOPS#department=136&style=1166604&banner=vi_tops_w_blouses_click
+  - 114개 (상품 주소 모양 0) · https://oldnavy.gap.com/browse/women/all-tops?cid=72091&nav=meganav%3AWomen%3AWomen%E2%80%99s+Tops%3AAll+Tops&tid=ON_WMNS_TOPS#department=136&style=1166604&banner=vi_tops_w_blouses_click
     - Image of Old Navy Holiday dressy. ($15) — https://oldnavy.gap.com/browse/women/holiday-outfits
     - Chiffon Semi-Sheer Tie-Front Top — https://oldnavy.gap.com/browse/product.do?pid=908804002
-    - Smocked Peplum Tank Top — https://oldnavy.gap.com/browse/product.do?pid=886991042
+    - V-Neck Button-Down Crepe Top — https://oldnavy.gap.com/browse/product.do?pid=704153022
   - 191개 (상품 주소 모양 0) · https://oldnavy.gap.com/browse/women/dresses-and-jumpsuits?cid=15292&nav=meganav%3AWomen%3AShop%20Women%27s%20Categories%3ADresses%20%26%20Jumpsuits
     - Image of Old Navy Holiday dressy. ($15) — https://oldnavy.gap.com/browse/women/holiday-outfits
-    - Mini Wrap Skirt — https://oldnavy.gap.com/browse/product.do?pid=911184022
-    - Crinkle Gauze Ruffle Waist Mini Skort — https://oldnavy.gap.com/browse/product.do?pid=886422022
-  - 162개 (상품 주소 모양 0) · https://oldnavy.gap.com/browse/women/sweatpants?cid=3044038&nav=meganav%3AWomen%3AWomen%27s%20Bottoms%3ASweatpants#department=136
+    - Low-Back Flare Mini Dress — https://oldnavy.gap.com/browse/product.do?pid=911266002
+    - Button-Down Mini Shirt Dress — https://oldnavy.gap.com/browse/product.do?pid=886425002
+  - 152개 (상품 주소 모양 0) · https://oldnavy.gap.com/browse/women/sweatpants?cid=3044038&nav=meganav%3AWomen%3AWomen%27s%20Bottoms%3ASweatpants#department=136
     - Image of Old Navy Holiday dressy. ($15) — https://oldnavy.gap.com/browse/women/holiday-outfits
-    - High-Waisted Fleece Wide-Leg Sweatpants — https://oldnavy.gap.com/browse/product.do?pid=901643012
-    - SoSoft Terry Smocked-Waist Mini Skirt — https://oldnavy.gap.com/browse/product.do?pid=894226012
-  - 표본: EveryWear Long-Sleeve T-Shirt — https://oldnavy.gap.com/browse/product.do?pid=896721072
+    - High-Waisted SoComfy Wide-Leg Sweatpants — https://oldnavy.gap.com/browse/product.do?pid=777363232
+    - High-Waisted Bounce Fleece Wide-Leg Sweatpants — https://oldnavy.gap.com/browse/product.do?pid=583458162
   - 표본: EveryWear Crew-Neck T-Shirt — https://oldnavy.gap.com/browse/product.do?pid=544338092
+  - 표본: Vintage Long-Sleeve Crew-Neck T-Shirt — https://oldnavy.gap.com/browse/product.do?pid=909478042
+  - 표본: EveryWear Long-Sleeve T-Shirt — https://oldnavy.gap.com/browse/product.do?pid=896721072
   - 표본: Hug Double-Layer Short-Sleeve Top — https://oldnavy.gap.com/browse/product.do?pid=1188413022
-  - 표본: First-Layer Scoop-Neck Tank Top — https://oldnavy.gap.com/browse/product.do?pid=619919012
-  - 표본: Snug Crew-Neck Long Sleeve T-Shirt — https://oldnavy.gap.com/browse/product.do?pid=909485002
-- **Athleta** [chromium] — 390개 {"tops":113,"sweatshirts":101,"shirts":1,"dresses":22,"pants":153} (96s)
-  - 203개 (상품 주소 모양 0) · https://athleta.gap.com/browse/tops/all-tops?cid=1032080&nav=meganav%3ATops%3ACategories%3AAll%20Tops
+  - 표본: First-Layer Scoop-Neck Tank Top — https://oldnavy.gap.com/browse/product.do?pid=619919002
+- **Athleta** [chromium] — 392개 {"tops":116,"sweatshirts":99,"shirts":1,"dresses":22,"pants":154} (88s)
+  - 200개 (상품 주소 모양 0) · https://athleta.gap.com/browse/tops/all-tops?cid=1032080&nav=meganav%3ATops%3ACategories%3AAll%20Tops
     - Momentum Flex Top — https://athleta.gap.com/browse/product.do?pid=845688132
-    - Coaster Luxe V-Neck Sweatshirt ($79.00) — https://athleta.gap.com/browse/product.do?pid=1174524082
-    - Foundation Scoop Back Top ($65.00) — https://athleta.gap.com/browse/product.do?pid=1177551022
-  - 99개 (상품 주소 모양 0) · https://athleta.gap.com/browse/tops/sweatshirts-and-wraps?cid=1005761&nav=meganav%3ATops%3ACategories%3ASweatshirts
+    - Coaster Luxe Recover Sweatshirt — https://athleta.gap.com/browse/product.do?pid=659287502
+    - Move With Ease Relaxed Top — https://athleta.gap.com/browse/product.do?pid=1190022032
+  - 100개 (상품 주소 모양 0) · https://athleta.gap.com/browse/tops/sweatshirts-and-wraps?cid=1005761&nav=meganav%3ATops%3ACategories%3ASweatshirts
     - Forever Fleece Classic Crew Sweatshirt — https://athleta.gap.com/browse/product.do?pid=1174471002
-    - Coaster Luxe Open Cardigan — https://athleta.gap.com/browse/product.do?pid=1177198002
+    - Sunday Rib Hoodie — https://athleta.gap.com/browse/product.do?pid=1180071012
     - Coaster Luxe V-Neck Sweatshirt — https://athleta.gap.com/browse/product.do?pid=1174524042
   - 38개 (상품 주소 모양 0) · https://athleta.gap.com/browse/dresses-and-jumpsuits/all-dresses-and-jumpsuits?cid=89745&mlink=1%2C1%2CMeganav_6&nav=meganav%3ADresses%3A%3A
     - Crossroads Dress — https://athleta.gap.com/browse/product.do?pid=1178636012
     - Journey Maxi Skirt — https://athleta.gap.com/browse/product.do?pid=869637052
     - Airy Cotton Terry Mid Rise Mini Skirt — https://athleta.gap.com/browse/product.do?pid=887444022
-  - 206개 (상품 주소 모양 0) · https://athleta.gap.com/browse/bottoms/all-bottoms?cid=1025878&mlink=1%2C1%2CMeganav_2&nav=meganav%3ABottoms%3A%3A
+  - 200개 (상품 주소 모양 0) · https://athleta.gap.com/browse/bottoms/all-bottoms?cid=1025878&mlink=1%2C1%2CMeganav_2&nav=meganav%3ABottoms%3A%3A
     - Rainier Legging — https://athleta.gap.com/browse/product.do?pid=1179346002
-    - PowerMove Smooth Rise Legging ($109.00) — https://athleta.gap.com/browse/product.do?pid=1177236012
-    - Salutation Stash High Rise 14.5“ Skort ($69.00) — https://athleta.gap.com/browse/product.do?pid=592744012
+    - Forever Fleece Colorblock Wide Leg — https://athleta.gap.com/browse/product.do?pid=1184252042
+    - Seasoft Mid Rise Straight Pant — https://athleta.gap.com/browse/product.do?pid=472259422
   - 표본: Momentum Flex Top — https://athleta.gap.com/browse/product.do?pid=845688132
   - 표본: Momentum Flex Top — https://athleta.gap.com/browse/product.do?pid=845688332
   - 표본: Dream Drape Tee — https://athleta.gap.com/browse/product.do?pid=1174252052
   - 표본: Coaster Luxe V-Neck Sweatshirt — https://athleta.gap.com/browse/product.do?pid=1174524092
   - 표본: Forever Fleece 1/4 Zip Sweatshirt — https://athleta.gap.com/browse/product.do?pid=1177321022
-- **Banana Republic** [chromium] — 585개 {"tops":216,"sweatshirts":14,"shirts":70,"pants":154,"dresses":131} (156s)
-  - 136개 (상품 주소 모양 0) · https://bananarepublic.gap.com/browse/women/t-shirts?cid=1055063&nav=meganav%3AWOMEN%3AWOMEN%27S+CLOTHING%3AT-Shirts+%26+Tanks#department=136
-    - Vintage Cotton Crew-Neck T-Shirt ($30.00) — https://bananarepublic.gap.com/browse/product.do?pid=834994372
-    - Ribbed Split-Neck T-Shirt ($30.00) — https://bananarepublic.gap.com/browse/product.do?pid=1183309012
+- **Banana Republic** [chromium] — 585개 {"tops":209,"sweatshirts":15,"shirts":73,"pants":155,"dresses":133} (142s)
+  - 135개 (상품 주소 모양 0) · https://bananarepublic.gap.com/browse/women/t-shirts?cid=1055063&nav=meganav%3AWOMEN%3AWOMEN%27S+CLOTHING%3AT-Shirts+%26+Tanks#department=136
+    - Refined Baby T-Shirt ($27.00) — https://bananarepublic.gap.com/browse/product.do?pid=443576212
+    - Vintage Cotton Crew-Neck T-Shirt — https://bananarepublic.gap.com/browse/product.do?pid=834994352
     - Vintage Cotton Crew-Neck T-Shirt — https://bananarepublic.gap.com/browse/product.do?pid=834994252
-  - 197개 (상품 주소 모양 0) · https://bananarepublic.gap.com/browse/women/tops-and-blouses?cid=5037&nav=meganav%3AWOMEN%3AWOMEN%27S+CLOTHING%3ATops+%26+Shirts#department=136
+  - 200개 (상품 주소 모양 0) · https://bananarepublic.gap.com/browse/women/tops-and-blouses?cid=5037&nav=meganav%3AWOMEN%3AWOMEN%27S+CLOTHING%3ATops+%26+Shirts#department=136
     - The Ruffle-Collar Shirt in Cotton Poplin — https://bananarepublic.gap.com/browse/product.do?pid=1188446002
-    - Stretch-Satin + Lace Top — https://bananarepublic.gap.com/browse/product.do?pid=1203617002
-    - Viscose-Linen Popover Shirt — https://bananarepublic.gap.com/browse/product.do?pid=1183794022
-  - 198개 (상품 주소 모양 0) · https://bananarepublic.gap.com/browse/women/dresses-and-jumpsuits?cid=69883&nav=meganav%3AWOMEN%3AWOMEN%27S+CLOTHING%3ADresses+%26+Jumpsuits#department=136
+    - Cotton Twill Shirt Jacket — https://bananarepublic.gap.com/browse/product.do?pid=1180179002
+    - The Everyday Shirt in Breezy-Cotton — https://bananarepublic.gap.com/browse/product.do?pid=899543072
+  - 199개 (상품 주소 모양 0) · https://bananarepublic.gap.com/browse/women/dresses-and-jumpsuits?cid=69883&nav=meganav%3AWOMEN%3AWOMEN%27S+CLOTHING%3ADresses+%26+Jumpsuits#department=136
     - Stretch-Cotton Pleated Maxi Dress — https://bananarepublic.gap.com/browse/product.do?pid=1182114002
-    - Stretch-Cotton High-Neck Mini Dress — https://bananarepublic.gap.com/browse/product.do?pid=1180121002
-    - Cotton Twill Paneled Shirt Dress — https://bananarepublic.gap.com/browse/product.do?pid=915548022
-  - 203개 (상품 주소 모양 0) · https://bananarepublic.gap.com/browse/women/pants?cid=67595&nav=meganav%3AWOMEN%3AWOMEN%27S+CLOTHING%3APants#department=136
+    - Stretch-Cotton Pleated Maxi Dress ($139.97) — https://bananarepublic.gap.com/browse/product.do?pid=911318012
+    - Jersey + Poplin Twist-Front Maxi Dress — https://bananarepublic.gap.com/browse/product.do?pid=873190012
+  - 188개 (상품 주소 모양 0) · https://bananarepublic.gap.com/browse/women/pants?cid=67595&nav=meganav%3AWOMEN%3AWOMEN%27S+CLOTHING%3APants#department=136
     - High-Rise Wide-Leg Everywhere Ponte Pull-On Pant — https://bananarepublic.gap.com/browse/product.do?pid=826938012
-    - Ultra High-Rise Modern Slim Italian Lightweight Wool Ankle Pant — https://bananarepublic.gap.com/browse/product.do?pid=713495082
-    - Skinny Sloan Pant — https://bananarepublic.gap.com/browse/product.do?pid=882880002
-  - 표본: Vintage Cotton Crew-Neck T-Shirt — https://bananarepublic.gap.com/browse/product.do?pid=834994372
-  - 표본: Refined Baby T-Shirt — https://bananarepublic.gap.com/browse/product.do?pid=443576202
-  - 표본: Refined Crew-Neck T-Shirt — https://bananarepublic.gap.com/browse/product.do?pid=506573102
+    - Ultra High-Rise Modern Straight City Stretch Pant — https://bananarepublic.gap.com/browse/product.do?pid=713498032
+    - The Pull-On Wide-Leg Ankle Pant in Linen — https://bananarepublic.gap.com/browse/product.do?pid=875436002
+  - 표본: Refined Baby T-Shirt — https://bananarepublic.gap.com/browse/product.do?pid=443576212
+  - 표본: Refined Crew-Neck T-Shirt — https://bananarepublic.gap.com/browse/product.do?pid=506573112
   - 표본: Ribbed Crew-Neck T-Shirt — https://bananarepublic.gap.com/browse/product.do?pid=851636152
-  - 표본: Ribbed Long-Sleeve Turtleneck T-Shirt — https://bananarepublic.gap.com/browse/product.do?pid=1180978012
-- **Reformation** [chromium] — 521개 {"tops":159,"pants":141,"shirts":41,"sweatshirts":39,"dresses":141} (673s)
+  - 표본: Refined Baby T-Shirt — https://bananarepublic.gap.com/browse/product.do?pid=443576202
+  - 표본: Vintage Cotton Crew-Neck T-Shirt — https://bananarepublic.gap.com/browse/product.do?pid=834994372
+- **Reformation** [chromium] — 521개 {"tops":159,"pants":141,"shirts":41,"sweatshirts":39,"dresses":141} (677s)
   - 214개 (상품 주소 모양 208) · https://www.thereformation.com/tops
     - going out tops — https://www.thereformation.com/tops/going-out-tops
     - Avery Silk Top - Almond — https://www.thereformation.com/products/avery-silk-top/1319263ALO.html
@@ -210,62 +228,62 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
   - 표본: Sergio — https://en.sessun.com/catalogue/t-shirts/sergio-rosee.html
   - 표본: Dimentica — https://en.sessun.com/catalogue/t-shirts/dimentica-fleur-de-sel.html
   - 표본: Erico — https://en.sessun.com/catalogue/t-shirts/erico-lava.html
-- **Whitestuff** [impit] — 739개 {"tops":247,"pants":152,"shirts":131,"sweatshirts":74,"dresses":135} (992s)
-  - 132개 (상품 주소 모양 132) · https://www.whitestuff.com/browse/collection/womens-t-shirts
+- **Whitestuff** [impit] — 734개 {"tops":245,"pants":152,"shirts":128,"sweatshirts":74,"dresses":135} (977s)
+  - 131개 (상품 주소 모양 131) · https://www.whitestuff.com/browse/collection/womens-t-shirts
     - CLARA TEXTURE STRIPE TEE — https://www.whitestuff.com/p/9478/448158-clara-texture-stripe-tee/BRIL_WHITE
-    - NAVY MULTI swatch — https://www.whitestuff.com/p/8706/447358-kim-midweight-ls-tee/NAVY_MULTI
+    - NELLY EMBROIDERED NOTCH NECK TEE — https://www.whitestuff.com/p/5490/nelly-embroidered-notch-neck-tee/BRIL_WHITE
     - IRIS LINEN TEE — https://www.whitestuff.com/p/9491/442987-iris-linen-tee/IVORY_PR
   - 172개 (상품 주소 모양 171) · https://www.whitestuff.com/browse/womens/tops-and-tees
-    - AMELIA EMBROIDERED TOP — https://www.whitestuff.com/p/8750/447966-amelia-embroidered-top/MID_PLUM
-    - WHITE PR swatch (£15) — https://www.whitestuff.com/p/7527/annie-jersey-shirt-print/WHITE_PR
-    - RUBY RUGBY STRIPE TOP — https://www.whitestuff.com/p/8636/447085-ruby-rugby-stripe-top/PINK_MLT
-  - 171개 (상품 주소 모양 170) · https://www.whitestuff.com/browse/womens/knitwear
+    - Lana Metallic Top — https://www.whitestuff.com/p/8973/447724-lana-lurex-top/NAVY_PR
+    - WOMENS ANNIE COLLARED SHIRT JERSEY — https://www.whitestuff.com/p/6834/womens-annie-collared-shirt-jersey/WHITE_PR
+    - DEEP BROWN swatch (£35.40) — https://www.whitestuff.com/p/9399/447535-ines-strappy-vest-top/DEEP_BROWN
+  - 161개 (상품 주소 모양 160) · https://www.whitestuff.com/browse/womens/knitwear
     - MARGOT CARDI — https://www.whitestuff.com/p/6837/margot-cardi/MID_BLUE
-    - DK GREY swatch (£34.29) — https://www.whitestuff.com/p/8278/446740-lois-cardi/DK_GREY
-    - FLUFFY ANIMAL JUMPER — https://www.whitestuff.com/p/9377/447855-fluffy-animal-jumper/NAT_MLT
-  - 134개 (상품 주소 모양 134) · https://www.whitestuff.com/browse/womens/shirts-and-blouses
-    - Libby Organic Cotton Shirt (£15) — https://www.whitestuff.com/p/9059/447526-libby-printed-shirt/IVORY_MLT
-    - BLUE MLT swatch — https://www.whitestuff.com/p/5047/sophie-organic-cotton-long-sleeve-shirt/BLUE_MLT
+    - DK GREY swatch (£49.00) — https://www.whitestuff.com/p/8278/446740-lois-cardi/DK_GREY
+    - SAVANNAH SPACEDYE JUMPER — https://www.whitestuff.com/p/8448/446605-savannah-spacedye-jumper/NAT_MLT
+  - 131개 (상품 주소 모양 131) · https://www.whitestuff.com/browse/womens/shirts-and-blouses
+    - Libby Organic Cotton Shirt — https://www.whitestuff.com/p/9059/447526-libby-printed-shirt/IVORY_MLT
+    - Sophie Organic Cotton Long Sleeve Shirt — https://www.whitestuff.com/p/5047/sophie-organic-cotton-long-sleeve-shirt/PALE_IVORY
     - RUCHED SIDE STRIPE SHIRT — https://www.whitestuff.com/p/9696/448895-ruched-side-stripe-shirt/NAVY_MULTI
   - 151개 (상품 주소 모양 150) · https://www.whitestuff.com/browse/womens/dresses
     - LUCY VELVET DRESS — https://www.whitestuff.com/p/9260/447975-lucy-velvet-dress/DK_BROWN
-    - CECE JERSEY MIX DRESS (£25) — https://www.whitestuff.com/p/9441/447974-cece-jersey-mix-dress/PURE_BLK
+    - CECE JERSEY MIX DRESS — https://www.whitestuff.com/p/9441/447974-cece-jersey-mix-dress/PURE_BLK
     - MID GREEN swatch — https://www.whitestuff.com/p/7924/millie-linen-shift-dress/MID_GREEN
   - 153개 (상품 주소 모양 152) · https://www.whitestuff.com/browse/womens/trousers-and-leggings
     - BELLE TWEEDY WIDE LEG TROUSER — https://www.whitestuff.com/p/8534/446863-belle-tweedy-wide-leg-trouser/GREY_MLT
-    - DK BROWN swatch — https://www.whitestuff.com/p/9406/448742-bianca-bootcut-cord-trousers/DK_BROWN
+    - DK BROWN swatch (£69.00) — https://www.whitestuff.com/p/9406/448742-bianca-bootcut-cord-trousers/DK_BROWN
     - TIA LINEN WIDE LEG — https://www.whitestuff.com/p/9662/448819-tia-linen-wide-leg/LGT_NAT
   - 표본: CLARA TEXTURE STRIPE TEE — https://www.whitestuff.com/p/9478/448158-clara-texture-stripe-tee/BRIL_WHITE
   - 표본: MID PINK swatch — https://www.whitestuff.com/p/9478/448158-clara-texture-stripe-tee/MID_PINK
   - 표본: BLUE MLT swatch — https://www.whitestuff.com/p/9478/448158-clara-texture-stripe-tee/BLUE_MLT
   - 표본: CLARA TEXTURE CREW NECK TEE — https://www.whitestuff.com/p/7087/clara-texture-crew-neck-tee/MID_BLUE
   - 표본: CLARA LS TEXTURE TEE — https://www.whitestuff.com/p/8276/447077-clara-ls-texture-tee/PLUM_MLT
-- **Bash** [chromium] — 340개 {"tops":81,"shirts":61,"sweatshirts":32,"pants":67,"dresses":99} (198s)
+- **Bash** [chromium] — 340개 {"sweatshirts":34,"shirts":61,"tops":79,"pants":67,"dresses":99} (218s)
   - 52개 (상품 주소 모양 52) · https://ba-sh.com/us/t-shirts/
-    - T-shirt ROSIE ($77) — https://ba-sh.com/us/p/t-shirt-rosie-greige-3667436074097.html
+    - sweater FLOYD ($290.50) — https://ba-sh.com/us/p/sweater-floyd-marinemultico-3667436090851.html
     - T-shirt BLANCA ($87.50) — https://ba-sh.com/us/p/t-shirt-blanca-kaki-3667436022630.html
     - bra GISOR ($100) — https://ba-sh.com/us/p/bra-gisor-ebene-3664784950295.html
-  - 35개 (상품 주소 모양 35) · https://ba-sh.com/fr/en/sweatshirts/?_gl=1*6lpw8g*_up*MQ..*_ga*MTY2MjMwMDkxNC4xNzgzMzA0MDE0*_ga_V0KDVCDYHF*czE3ODMzMDQwMTQkbzEkZzAkdDE3ODMzMDQ2MjMkajM0JGwwJGg1MzYzNDQ3NzQ.
+  - 36개 (상품 주소 모양 36) · https://ba-sh.com/fr/en/sweatshirts/?_gl=1*6lpw8g*_up*MQ..*_ga*MTY2MjMwMDkxNC4xNzgzMzA0MDE0*_ga_V0KDVCDYHF*czE3ODMzMDQwMTQkbzEkZzAkdDE3ODMzMDQ2MjMkajM0JGwwJGg1MzYzNDQ3NzQ.
     - sweatshirt CRUSH (€ 185) — https://ba-sh.com/fr/en/p/sweatshirt-crush-chocolat-3667436148194.html
-    - BAPY SWEATSHIRT (€ 145) — https://ba-sh.com/fr/en/p/bapy-sweatshirt-ecru-3667436160745.html
+    - sweatshirt DELLA (€ 165) — https://ba-sh.com/fr/en/p/sweatshirt-della-greige-3667436088636.html
     - SWEATSHIRT MAIA (€ 155) — https://ba-sh.com/fr/en/p/sweatshirt-maia-bleu-3667436042416.html
   - 100개 (상품 주소 모양 100) · https://ba-sh.com/us/tops-shirts/
-    - shirt TONIA ($185.50) — https://ba-sh.com/us/p/shirt-tonia-bleu-3667436073298.html
+    - sweater FLOYD ($290.50) — https://ba-sh.com/us/p/sweater-floyd-marinemultico-3667436090851.html
     - blouse POEME ($142.50) — https://ba-sh.com/us/p/blouse-poeme-amande-3667436085826.html
     - shirt SISA ($192.50) — https://ba-sh.com/us/p/shirt-sisa-ecru-3667436108150.html
   - 109개 (상품 주소 모양 109) · https://ba-sh.com/us/dresses/
-    - shirt TONIA ($185.50) — https://ba-sh.com/us/p/shirt-tonia-bleu-3667436073298.html
+    - sweater FLOYD ($290.50) — https://ba-sh.com/us/p/sweater-floyd-marinemultico-3667436090851.html
     - dress JEMA ($255.50) — https://ba-sh.com/us/p/dress-jema-noir-3667436089206.html
     - dress PACIFICA ($222.50) — https://ba-sh.com/us/p/dress-pacifica-bleu-3667436025730.html
-  - 76개 (상품 주소 모양 76) · https://ba-sh.com/us/pants-jeans/
-    - shirt TONIA ($185.50) — https://ba-sh.com/us/p/shirt-tonia-bleu-3667436073298.html
+  - 75개 (상품 주소 모양 75) · https://ba-sh.com/us/pants-jeans/
+    - sweater FLOYD ($290.50) — https://ba-sh.com/us/p/sweater-floyd-marinemultico-3667436090851.html
     - pants REMEA ($262.50) — https://ba-sh.com/us/p/pants-remea-kaki-3667436074042.html
     - pants FIMA ($235) — https://ba-sh.com/us/p/pants-fima-kaki-3664784869429.html
-  - 표본: T-shirt ROSIE — https://ba-sh.com/us/p/t-shirt-rosie-greige-3667436074097.html
-  - 표본: T-SHIRT BESS — https://ba-sh.com/us/p/t-shirt-bess-greige-3667436070617.html
-  - 표본: t-shirt ROSTA — https://ba-sh.com/us/p/t-shirt-rosta-vieuxrose-3667436069307.html
-  - 표본: T-shirt IONI — https://ba-sh.com/us/p/t-shirt-ioni-grischine-3667436152573.html
-  - 표본: t-shirt CORTOT — https://ba-sh.com/us/p/t-shirt-cortot-encre-3667436089664.html
+  - 표본: sweater FLOYD — https://ba-sh.com/us/p/sweater-floyd-marinemultico-3667436090851.html
+  - 표본: shirt TONIA — https://ba-sh.com/us/p/shirt-tonia-bleu-3667436073298.html
+  - 표본: coat PINIE — https://ba-sh.com/us/p/coat-pinie-taupe-3664784961260.html
+  - 표본: sweater BELTANE — https://ba-sh.com/us/p/sweater-beltane-ficelle-3664784961499.html
+  - 표본: jeans MISLAV — https://ba-sh.com/us/p/jeans-mislav-bluejeans-3667436068676.html
 - **Vanessa bruno** [chromium] — 215개 {"tops":31,"sweatshirts":50,"shirts":71,"pants":32,"dresses":31} (236s)
   - 4개 (상품 주소 모양 4) · https://www.vanessabruno.com/clothing/shirts-tops/t-shirt.html
     - Clothing T-shirt - VANESSABRUNO — https://www.vanessabruno.com/p/hei-t-shirt-54829.html
@@ -295,60 +313,60 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
   - 표본: Clothing T-shirt - VANESSABRUNO — https://www.vanessabruno.com/p/camomille-t-shirt-45499.html
   - 표본: Clothing T-shirt - VANESSABRUNO — https://www.vanessabruno.com/p/glendon-t-shirt-52710.html
   - 표본: Clothing Top - VANESSABRUNO — https://www.vanessabruno.com/p/harry-sleeveless-jacket-54407.html
-- **L.L bean** [chromium] — 228개 {"tops":70,"pants":51,"sweatshirts":40,"shirts":48,"dresses":19} · 공용 링크 1개 제외 (345s)
+- **L.L bean** [chromium] — 227개 {"tops":72,"pants":51,"sweatshirts":38,"shirts":47,"dresses":19} · 공용 링크 1개 제외 (348s)
   - 49개 (상품 주소 모양 37) · https://www.llbean.com/llb/shop/504209?page=womens-tees-and-tanks&nav=gnro
     - Member-Exclusive Flash Deal, 15% Off Our Favorite Gifts, Conditions and Exclusions Apply, Shop Now — https://www.llbean.com/llb/shop/20011298
-    - Women's Pima Cotton Tee, Short-Sleeve Jewelneck ($29.99) — https://www.llbean.com/llb/shop/5859639
-    - Women's L.L.Bean Interlock Turtleneck, Long-Sleeve Stripe ($39.95) — https://www.llbean.com/llb/shop/121875
+    - Women's Soft Stretch Supima-Blend Tee, Boatneck Bracelet-Sleeve ($39.99) — https://www.llbean.com/llb/shop/5846819
+    - Women's Soft Stretch Supima-Blend Tee, Scoopneck Short-Sleeve ($24.99) — https://www.llbean.com/llb/shop/128199
   - 56개 (상품 주소 모양 54) · https://www.llbean.com/llb/shop/886?page=womens-sweatshirts&nav=gnro
     - Member-Exclusive Flash Deal, 15% Off Our Favorite Gifts, Conditions and Exclusions Apply, Shop Now — https://www.llbean.com/llb/shop/20011298
-    - Women's Mountainside Fleece 1/2-Zip Pullover, New ($89.95) — https://www.llbean.com/llb/shop/5872096
-    - Women's L.L.Bean Sweater Fleece Long Vest ($79.95) — https://www.llbean.com/llb/shop/124571
-  - 50개 (상품 주소 모양 47) · https://www.llbean.com/llb/shop/502972?page=womens-shirts-and-button-downs
+    - Women's All Season Access Fleece Full-Zip Jacket, New ($69.95) — https://www.llbean.com/llb/shop/5879238
+    - Women's All Season Access Fleece Pullover, Print ($79.95) — https://www.llbean.com/llb/shop/5821816
+  - 49개 (상품 주소 모양 46) · https://www.llbean.com/llb/shop/502972?page=womens-shirts-and-button-downs
     - Member-Exclusive Flash Deal, 15% Off Our Favorite Gifts, Conditions and Exclusions Apply, Shop Now — https://www.llbean.com/llb/shop/20011298
-    - Women's Cloud Gauze Shirt, Short-Sleeve Scoopneck, New ($54.95) — https://www.llbean.com/llb/shop/5879404
-    - Women's No Fly Zone Shirt, Long-Sleeve ($74.99) — https://www.llbean.com/llb/shop/123696
+    - Women's Sunwashed Waffle Big Shirt ($89.95) — https://www.llbean.com/llb/shop/5865406
+    - Women's Signature Soft Poplin Shirt, Novelty ($54.99) — https://www.llbean.com/llb/shop/129997
   - 31개 (상품 주소 모양 29) · https://www.llbean.com/llb/shop/506213?page=womens-dresses-and-skirts&nav=gnro
     - Member-Exclusive Flash Deal, 15% Off Our Favorite Gifts, Conditions and Exclusions Apply, Shop Now — https://www.llbean.com/llb/shop/20011298
     - Women's Cloud Gauze Midi Dress, Stripe ($44.99) — https://www.llbean.com/llb/shop/20010010
     - Women's Cloud Gauze Wrap, Print ($34.99) — https://www.llbean.com/llb/shop/1000010182
   - 51개 (상품 주소 모양 41) · https://www.llbean.com/llb/shop/622?page=womens-pants-and-jeans&nav=gnro
     - Member-Exclusive Flash Deal, 15% Off Our Favorite Gifts, Conditions and Exclusions Apply, Shop Now — https://www.llbean.com/llb/shop/20011298
-    - Women's Vista Camp Pants, Slim-Leg ($59.99) — https://www.llbean.com/llb/shop/124200
+    - Women's Perfect Fit Pants, Denim Straight-Leg Fleece-Backed ($89.95) — https://www.llbean.com/llb/shop/123514
     - Women's Premium Washable Linen Pull-On Pants ($54.99) — https://www.llbean.com/llb/shop/122565
-  - 표본: Women's Pima Cotton Tee, Long-Sleeve Crewneck — https://www.llbean.com/llb/shop/32708
   - 표본: Women's Pima Cotton Tee, Long-Sleeve Open V-Neck, New — https://www.llbean.com/llb/shop/5879147
-  - 표본: Women's Soft Stretch Supima-Blend Tee, Long Dolman-Sleeve Jewelneck, New — https://www.llbean.com/llb/shop/20010773
-  - 표본: Four people gather around a lakeside campfire in winter hats, with the text “The gifts that make the moment.” — https://www.llbean.com/llb/shop/509870
+  - 표본: Women's Pima Cotton Tee, Long-Sleeve Crewneck — https://www.llbean.com/llb/shop/32708
   - 표본: Women's Waffle-Knit Top, Long-Sleeve Jewelneck, New — https://www.llbean.com/llb/shop/5872360
-- **Arket** [firefox] — 392개 {"tops":172,"sweatshirts":38,"shirts":113,"pants":4,"dresses":65} (176s)
-  - 192개 (상품 주소 모양 192) · https://www.arket.com/en-ww/women/clothing/tops/
+  - 표본: Four people gather around a lakeside campfire in winter hats, with the text “The gifts that make the moment.” — https://www.llbean.com/llb/shop/509870
+  - 표본: Women's L.L.Bean Tee, Long-Sleeve Crewneck — https://www.llbean.com/llb/shop/40104
+- **Arket** [firefox] — 381개 {"tops":162,"sweatshirts":37,"shirts":114,"pants":4,"dresses":64} (181s)
+  - 186개 (상품 주소 모양 186) · https://www.arket.com/en-ww/women/clothing/tops/
     - Signature Constructed T-Shirt-White-4931 — https://www.arket.com/en-ww/product/heavyweight-t-shirt-white-1135758001/
-    - Signature Long-Sleeve T-Shirt-White-21145 — https://www.arket.com/en-ww/product/signature-long-sleeve-t-shirt-greenwhite-1252141033/
-    - Halterneck Top-Black-17547 ($ 79) — https://www.arket.com/en-ww/product/halterneck-top-black-1325583001/
-  - 67개 (상품 주소 모양 67) · https://www.arket.com/en-ww/women/clothing/tops/t-shirts/
+    - Slim Cap-Sleeve T-Shirt-Purple-19475 ($ 30) — https://www.arket.com/en-ww/product/slim-cap-sleeve-t-shirt-plum-1327998007/
+    - One-Shoulder Top-Black-17606 ($ 79) — https://www.arket.com/en-ww/product/one-shoulder-top-black-1332728001/
+  - 57개 (상품 주소 모양 57) · https://www.arket.com/en-ww/women/clothing/tops/t-shirts/
     - Signature Constructed T-Shirt-White-4931 — https://www.arket.com/en-ww/product/heavyweight-t-shirt-white-1135758001/
-    - Signature Long-Sleeve T-Shirt-Pink-21249 ($ 35) — https://www.arket.com/en-ww/product/signature-long-sleeve-t-shirt-pink-1252141035/
+    - Long-Sleeved T-Shirt-Black-20834 ($ 42) — https://www.arket.com/en-ww/product/striped-long-sleeved-t-shirt-black-1366898003/
     - ARKET CAFÉ Printed T-Shirt-White-12767 ($ 35) — https://www.arket.com/en-ww/product/arket-caf-printed-t-shirt-off-whiteblack-1244346001/
-  - 32개 (상품 주소 모양 32) · https://www.arket.com/en-ww/women/clothing/sweatshirts-and-hoodies/
+  - 31개 (상품 주소 모양 31) · https://www.arket.com/en-ww/women/clothing/sweatshirts-and-hoodies/
     - Terry Sweatshirt-Grey-14488 — https://www.arket.com/en-ww/product/terry-sweatshirt-grey-melange-1283133001/
-    - Long Cotton Terry Sweatshirt-Pink-21416 ($ 79) — https://www.arket.com/en-ww/product/long-cotton-terry-sweatshirt-pink-1373717002/
-    - Terry Sweatshirt-Red-20238 ($ 59) — https://www.arket.com/en-ww/product/terry-sweatshirt-burgundy-1283133029/
-  - 123개 (상품 주소 모양 123) · https://www.arket.com/en-ww/women/clothing/shirts-and-blouses/
-    - Batwing-Sleeve Shirt-Blue-19801 — https://www.arket.com/en-ww/product/batwing-sleeve-shirt-dark-blue-1276567009/
-    - Volume-Sleeve Cotton Blouse-White-19715 ($ 79) — https://www.arket.com/en-ww/product/volume-sleeve-cotton-blouse-white-1356738001/
+    - Cotton terry sweatshirt-Black-21012 ($ 59) — https://www.arket.com/en-ww/product/cotton-terry-sweatshirt-black-1371966002/
+    - French Terry Sweatshirt-Red-18172 ($ 55) — https://www.arket.com/en-ww/product/french-terry-sweatshirt-red-1287620010/
+  - 124개 (상품 주소 모양 124) · https://www.arket.com/en-ww/women/clothing/shirts-and-blouses/
+    - Leather Shirt-Black-20320 — https://www.arket.com/en-ww/product/leather-shirt-black-1358417001/
+    - Gathered Linen Blouse-Black-20204 ($ 69) — https://www.arket.com/en-ww/product/gathered-linen-blouse-black-1340405003/
     - ARKET CAFÉ Cotton Overshirt-Green-17493 ($ 119) — https://www.arket.com/en-ww/product/arket-caf-cotton-overshirt-dark-green-1302389001/
-  - 70개 (상품 주소 모양 70) · https://www.arket.com/en-ww/women/clothing/dresses/
+  - 69개 (상품 주소 모양 69) · https://www.arket.com/en-ww/women/clothing/dresses/
     - Silk Organza Dress-Black-20289 — https://www.arket.com/en-ww/product/silk-organza-dress-black-1340093001/
-    - Lace-Hem Midi Dress-Grey-21504 ($ 139) — https://www.arket.com/en-ww/product/lace-hem-midi-dress-dark-grey-1369195001/
-    - Mock-Neck Plissé Dress-Red-13260 ($ 129) — https://www.arket.com/en-ww/product/mock-neck-pliss-dress-burgundy-1253098001/
+    - Scallop-Edge Slip Dress-Black-21375 ($ 99) — https://www.arket.com/en-ww/product/scallop-edge-slip-dress-black-1373133001/
+    - Bow Dress-Black-13536 ($ 139) — https://www.arket.com/en-ww/product/bow-dress-black-1253094001/
   - 표본: Signature Constructed T-Shirt-White-4931 — https://www.arket.com/en-ww/product/heavyweight-t-shirt-white-1135758001/
   - 표본: Roll-Neck Wool Top-Black-5526 — https://www.arket.com/en-ww/product/roll-neck-wool-top-black-1193912001/
   - 표본: Wool Rib Top-Black-20580 — https://www.arket.com/en-ww/product/wool-rib-top-black-1357865001/
   - 표본: Signature Boxy T-Shirt-White-14955 — https://www.arket.com/en-ww/product/alba-heavyweight-t-shirt-white-1283090001/
-  - 표본: Heavy Silk-Blend Tank Top-Black-20631 — https://www.arket.com/en-ww/product/heavy-silk-blend-tank-top-black-1370751001/
-- **&Other Stories** [firefox] — 335개 {"tops":118,"sweatshirts":13,"pants":66,"shirts":56,"dresses":82} (239s)
-  - 125개 (상품 주소 모양 121) · https://www.stories.com/en-us/clothing/tops/
+  - 표본: Signature Constructed T-Shirt-Beige-17513 — https://www.arket.com/en-ww/product/pearl-heavyweight-t-shirt-light-beige-1135758046/
+- **&Other Stories** [firefox] — 333개 {"tops":117,"sweatshirts":13,"pants":65,"shirts":56,"dresses":82} (240s)
+  - 124개 (상품 주소 모양 120) · https://www.stories.com/en-us/clothing/tops/
     - Frilled Boat-Neck Top - Black - Lookbook ($ 99) — https://www.stories.com/en-us/product/frilled-boat-neck-top-black-1362919002/
     - Relaxed Print T-Shirt - White/Printed - Lookbook ($ 69) — https://www.stories.com/en-us/product/relaxed-print-t-shirt-whiteprinted-1334435001/
     - Scoop-Neck Tank Top - Black/White - Lookbook ($ 39) — https://www.stories.com/en-us/product/scoop-neck-tank-top-blackwhite-1313916011/
@@ -362,8 +380,8 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
     - Floral Jacquard Mini Dress - Beige/Florals - Lookbook ($ 179) — https://www.stories.com/en-us/product/floral-jacquard-mini-dress-beigeflorals-1357001001/
     - Button Placket Knit Dress - Bright Pink - Lookbook ($ 119) — https://www.stories.com/en-us/product/button-placket-knit-dress-bright-pink-1348797002/
     - Cotton Smocked Midi Dress - Brown - Lookbook ($ 119) — https://www.stories.com/en-us/product/smocked-waist-midi-dress-brown-1340053002/
-  - 70개 (상품 주소 모양 66) · https://www.stories.com/en-us/clothing/trousers/
-    - Wide-Leg Wool Trousers - Black - Lookbook ($ 169) — https://www.stories.com/en-us/product/wide-leg-wool-trousers-black-1369600001/
+  - 69개 (상품 주소 모양 65) · https://www.stories.com/en-us/clothing/trousers/
+    - Loose-Fit Tailored Trousers - Black - Lookbook ($ 119) — https://www.stories.com/en-us/product/loose-fit-tailored-trousers-black-1352066001/
     - Scuba Jersey Trousers - Dark Brown - Lookbook ($ 119) — https://www.stories.com/en-us/product/scuba-jersey-trousers-dark-brown-1352274002/
     - Drawstring Satin Trousers - Black - Lookbook ($ 139) — https://www.stories.com/en-us/product/drawstring-satin-trousers-black-1301566001/
   - 표본: Frilled Boat-Neck Top - Black - Lookbook — https://www.stories.com/en-us/product/frilled-boat-neck-top-black-1362919002/
@@ -371,36 +389,43 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
   - 표본: Knitted Metallic Top - Grey - Lookbook — https://www.stories.com/en-us/product/knitted-metallic-top-grey-1359719001/
   - 표본: Mock-Neck Wool Jersey Top - Light Blue - Lookbook — https://www.stories.com/en-us/product/mock-neck-wool-jersey-top-light-blue-1340838002/
   - 표본: High-Neck Sweatshirt - Beige/Black - Lookbook — https://www.stories.com/en-us/product/high-neck-sweatshirt-beigeblack-1379427001/
+- **Wilson** [chromium] — 69개 {"tops":29,"sweatshirts":11,"dresses":21,"pants":8} (171s)
+  - 12개 (상품 주소 모양 12) · https://www.wilson.com/en-us/sportswear/women/tops/tanks
+    - everyday brami ww00015 — https://www.wilson.com/en-us/products/everyday-brami-ww00015
+    - WE00329W002001_7_W_SIDNEY_RIB_TANK_W_SANDRIFT — https://www.wilson.com/en-us/products/sidney-rib-tank-we00329
+    - WE00027U089001_7_DROP_ARM_HOLE_MUSCLE_TANK_W_POSEIDON — https://www.wilson.com/en-us/products/tempo-muscle-tank-we00027
+  - 4개 (상품 주소 모양 4) · https://www.wilson.com/en-us/sportswear/women/tops/short-sleeve-tops
+    - WE00038L013001_7_W_MODERN_TEE_W_LILAC_ASH.png — https://www.wilson.com/en-us/products/modern-tee-we00038
+    - WW00367T001001_7_W_HARPER_CROP_TEE_W_SAFARI.png — https://www.wilson.com/en-us/products/harper-crop-tee-ww00367
+    - WW00468511WTA_7_ALL_DAY_TEE_W_WTA — https://www.wilson.com/en-us/products/all-day-tee-ww00468
+  - 6개 (상품 주소 모양 6) · https://www.wilson.com/en-us/sportswear/women/tops/long-sleeve-tops
+    - pro seamless long sleeve ww00399 — https://www.wilson.com/en-us/products/pro-seamless-long-sleeve-ww00399
+    - WW00530531WTA_7_PRO_SEAMLESS_HALFZIP_W_BRIGHT_WHITE — https://www.wilson.com/en-us/products/pro-seamless-halfzip-ww00530
+    - WW00429511WTA_7_ALL_DAY_SHRUG_W_WTA — https://www.wilson.com/en-us/products/all-day-shrug-ww00429
+  - 11개 (상품 주소 모양 11) · https://www.wilson.com/en-us/sportswear/women/tops/sweatshirts
+    - WE00180Y059001_7_W_RETRO_POLO_SWEATSHIRT_W_RATTAN — https://www.wilson.com/en-us/products/retro-polo-sweatshirt-we00180
+    - WE00368T004001_7_W_WILSON_AMERICA_SHRUNKEN_HOODIE_W_SEEDPEARL — https://www.wilson.com/en-us/products/america-shrunken-hoodie-we00368
+    - WW00210411BKA_7_W_DAVENPORT_WOVEN_POP_OVER_W_BKA — https://www.wilson.com/en-us/products/davenport-woven-pop-over-ww00210
+  - 21개 (상품 주소 모양 21) · https://www.wilson.com/en-us/sportswear/women/dresses-jumpsuits
+    - WE00534E002001_7_W_POWER_PLAY_DRESS_PRINTED_W_SYCAMORE_SANDRIFT — https://www.wilson.com/en-us/products/power-play-dress-we00534
+    - WE00080R044001_7_W_LASER_CUT_PLEAT_DRESS_W_VARSITY_RED — https://www.wilson.com/en-us/products/laser-cut-pleat-dress-we00080
+    - WW00565511WTA_7_SPLIT_ROMPER_W_WTA.png — https://www.wilson.com/en-us/products/split-romper-ww00565
+  - 15개 (상품 주소 모양 15) · https://www.wilson.com/en-us/sportswear/women/bottoms/pants-leggings
+    - advantage tennis tight we00124 — https://www.wilson.com/en-us/products/advantage-tennis-tight-we00124
+    - WE00365R043001_7_W_DAILY_RELAX_PANT_W_FIG — https://www.wilson.com/en-us/products/daily-relax-pant-we00365
+    - WW00492531BKA_7_SLICE_SKIRTY_TIGHT_W_BKA — https://www.wilson.com/en-us/products/slice-tight-ww00492
+  - 표본: everyday brami ww00015 — https://www.wilson.com/en-us/products/everyday-brami-ww00015
+  - 표본: on the daily brami ww00284 — https://www.wilson.com/en-us/products/on-the-daily-brami-ww00284
+  - 표본: pro seamless tank ww00024 — https://www.wilson.com/en-us/products/pro-seamless-tank-ww00024
+  - 표본: WW00156W002001_7_FIELDHOUSE_TANK_W_SANDRIFT — https://www.wilson.com/en-us/products/fieldhouse-tank-lite-ww00156
+  - 표본: WE00001U001001_7_W_MELROSE_TANK_SEAMSEALED_W_CLASSIC_NAVY — https://www.wilson.com/en-us/products/melrose-tank-we00001
 
-## ⛔ 확장 필요(봇 차단) (1)
+## ⛔ 확장 필요(봇 차단) (0)
 
-- **Seasalt cornwall** [chromium] — 0개 {} (14s)
-  - 0개 (상품 주소 모양 0) · https://www.seasaltcornwall.com/clothing/tops ← HTTP 429
-  - 0개 (상품 주소 모양 0) · https://www.seasaltcornwall.com/clothing/jumpers-cardigans ← HTTP 429
-  - 0개 (상품 주소 모양 0) · https://www.seasaltcornwall.com/clothing/shirts-blouses ← HTTP 429
-  - 0개 (상품 주소 모양 0) · https://www.seasaltcornwall.com/clothing/dresses ← HTTP 429
-  - 0개 (상품 주소 모양 0) · https://www.seasaltcornwall.com/clothing/trousers-leggings-cropped ← HTTP 429
 
-## 🔧 보완 필요 (1)
+## 🔧 보완 필요 (0)
 
-- **Veronica Beard** [chromium] — 0개 {} · 공용 링크 12개 제외 (74s)
-  - 12개 (상품 주소 모양 12) · https://veronicabeard.com/collections/tops?filter.style=T-Shirts
-    - Beverly Mid-Rise Skinny-Flare Jean - Bandit Dust view 1 ($105) — https://veronicabeard.com/products/beverly-mid-rise-skinny-flare-jeans-bandit-dust
-    - Beverly Velvet Skinny-Flare Pant - Black view 1 ($328) — https://veronicabeard.com/products/beverly-velvet-skinny-flare-jean-black
-    - Beverly Skinny-Flare Jean - Onyx view 1 ($298) — https://veronicabeard.com/products/beverly-skinny-flare-jean-onyx
-  - 12개 (상품 주소 모양 12) · https://veronicabeard.com/collections/tops
-    - Veronica Beard Blue denim flared jeans ($105) — https://veronicabeard.com/products/beverly-mid-rise-skinny-flare-jeans-bandit-dust
-    - Veronica Beard Black velvet flared jeans with button closure. ($328) — https://veronicabeard.com/products/beverly-velvet-skinny-flare-jean-black
-    - Veronica Beard Black flare denim jeans with button closure. ($298) — https://veronicabeard.com/products/beverly-skinny-flare-jean-onyx
-  - 12개 (상품 주소 모양 12) · https://veronicabeard.com/collections/dresses
-    - Veronica Beard Blue denim flared jeans ($105) — https://veronicabeard.com/products/beverly-mid-rise-skinny-flare-jeans-bandit-dust
-    - Beverly Velvet Skinny-Flare Pant - Black view 1 ($328) — https://veronicabeard.com/products/beverly-velvet-skinny-flare-jean-black
-    - Beverly Skinny-Flare Jean - Onyx view 1 ($298) — https://veronicabeard.com/products/beverly-skinny-flare-jean-onyx
-  - 12개 (상품 주소 모양 12) · https://veronicabeard.com/collections/bottoms-pants
-    - Veronica Beard Blue denim flared jeans ($105) — https://veronicabeard.com/products/beverly-mid-rise-skinny-flare-jeans-bandit-dust
-    - Veronica Beard Black velvet flared jeans with button closure. ($328) — https://veronicabeard.com/products/beverly-velvet-skinny-flare-jean-black
-    - Veronica Beard Black flare denim jeans with button closure. ($298) — https://veronicabeard.com/products/beverly-skinny-flare-jean-onyx
 
 ## KV 쓰기 (이번 잡)
 
-- — 보낸 카탈로그 저장 요청 13 · KV put 13 · delete 13 · 실패 0
+- — 보낸 카탈로그 저장 요청 15 · KV put 15 · delete 15 · 실패 0
