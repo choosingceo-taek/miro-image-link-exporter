@@ -1,4 +1,4 @@
-# 헤드리스 브라우저 수집 테스트 (2026-12-12T10:30Z)
+# 헤드리스 브라우저 수집 테스트 (2026-12-13T08:20Z)
 
 GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 브랜드를 돌린 결과.
 
@@ -10,7 +10,7 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
 
 ## ✅ 자동화 가능 (1)
 
-- **Oysho** [firefox·새 창] — 482개 {"tops":220,"sweatshirts":36,"pants":151,"shirts":16,"dresses":59} (2340s)
+- **Oysho** [firefox·새 창] — 482개 {"tops":220,"sweatshirts":36,"pants":151,"shirts":16,"dresses":59} (2392s)
   - 157개 (상품 주소 모양 157) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764
     - Technical long-sleeved polar primaloft® hooded t-shirt — https://www.oysho.com/gb/technical-longsleeved-polar-primaloft-hooded-tshirt-l36042063
     - Fitted short-sleeved cotton blend rib T-shirt — https://www.oysho.com/gb/fitted-shortsleeved-cotton-blend-rib-tshirt-l35419359
