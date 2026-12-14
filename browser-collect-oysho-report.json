@@ -1,5 +1,5 @@
 {
- "when": "2026-12-13T08:20:03.695Z",
+ "when": "2026-12-14T08:47:14.717Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -39,22 +39,22 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 482,
-   "stored": 482,
+   "collected": 481,
+   "stored": 481,
    "storeErr": "",
    "cats": {
     "tops": 220,
     "sweatshirts": 36,
     "pants": 151,
     "shirts": 16,
-    "dresses": 59
+    "dresses": 58
    },
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
      "count": 157,
      "productShaped": 157,
-     "note": "",
+     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
      "sample": [
       {
        "name": "Technical long-sleeved polar primaloft® hooded t-shirt",
@@ -160,8 +160,8 @@
     },
     {
      "url": "https://www.oysho.com/gb/dresses-jumpsuits-n4954",
-     "count": 61,
-     "productShaped": 61,
+     "count": 60,
+     "productShaped": 60,
      "note": "",
      "sample": [
       {
@@ -170,8 +170,8 @@
        "price": ""
       },
       {
-       "name": "Long Compressive colour-block jumpsuit",
-       "productUrl": "https://www.oysho.com/gb/long-compressive-colourblock-jumpsuit-l36351254",
+       "name": "Comfortlux long jumpsuit with knots",
+       "productUrl": "https://www.oysho.com/gb/comfortlux-long-jumpsuit-with-knots-l34821332",
        "price": ""
       },
       {
@@ -181,13 +181,13 @@
       }
      ],
      "rej": {
-      "total": 290,
+      "total": 288,
       "noImage": 53,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 81,
+      "dup": 80,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 94,
@@ -198,7 +198,7 @@
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
      "count": 177,
      "productShaped": 177,
-     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
+     "note": "",
      "sample": [
       {
        "name": "Contrast V-cut Comfortlux flare trousers",
@@ -217,13 +217,13 @@
       }
      ],
      "rej": {
-      "total": 694,
+      "total": 690,
       "noImage": 20,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 383,
+      "dup": 379,
       "nonProduct": 18,
       "landing": 0,
       "siteMenu": 95,
@@ -231,7 +231,7 @@
      }
     }
    ],
-   "secs": 2392,
+   "secs": 2362,
    "dropped": 0,
    "cut": false,
    "sample": [
