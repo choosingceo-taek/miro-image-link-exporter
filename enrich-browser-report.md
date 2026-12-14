@@ -1,28 +1,28 @@
-# 혼용률 보강 — 진짜 크롬 (2026-12-13 09:08Z)
+# 혼용률 보강 — 진짜 크롬 (2026-12-14 09:30Z)
 
 평 fetch 로는 차단되는 브랜드를 진짜 브라우저(크롬·파이어폭스)로 다시 읽은 결과입니다.
 
-- 시도 371개 · **채움 65개** (18%)
+- 시도 408개 · **채움 65개** (16%)
 
 
 - 엔진: auto (크롬 차단 이력이 있는 브랜드는 firefox)
 
 | 브랜드 | 엔진 | 상품 | 시도 | 채움 | 사이트 미표기 | 껍데기 | 차단·타임아웃 | 오류 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Zara | firefox · 차선 | 500 | 37 | **37** | 0 | 0 | 0 | 0 |
-| J crew | firefox · 차선 | 227 | 3 | **0** | 0 | 3 | 0 | 0 |
-| Massimo Dutti | firefox 새 창 · 차선 | 708 | 6 | **0** | 0 | 6 | 0 | 0 |
-| Reformation | firefox 새 창 · 차선 | 800 | 120 | **27** | 88 | 4 | 1 | 0 |
-| The upside | firefox 새 창 · 차선 | 248 | 5 | **0** | 4 | 1 | 0 | 0 |
-| Athleta | firefox · 차선 | 392 | 1 | **1** | 0 | 0 | 0 | 0 |
+| Zara | firefox · 차선 | 500 | 21 | **21** | 0 | 0 | 0 | 0 |
+| J crew | firefox · 차선 | 210 | 3 | **0** | 0 | 3 | 0 | 0 |
+| Massimo Dutti | firefox 새 창 · 차선 | 714 | 6 | **0** | 0 | 6 | 0 | 0 |
+| Reformation | firefox 새 창 · 차선 | 800 | 120 | **44** | 67 | 4 | 4 | 1 |
+| The upside | firefox 새 창 · 차선 | 170 | 2 | **0** | 2 | 0 | 0 | 0 |
+| Gap | firefox · 차선 | 464 | 4 | **0** | 4 | 0 | 0 | 0 |
+| H&M | firefox | 746 | 120 | **0** | 0 | 0 | 120 | 0 |
 | The white company | firefox | 83 | 4 | **0** | 0 | 4 | 0 | 0 |
-| Prana | firefox | 104 | 8 | **0** | 0 | 0 | 8 | 0 |
-| Garnet hill | playwright | 130 | 67 | **0** | 0 | 0 | 67 | 0 |
-| Free People | playwright | 623 | 120 | **0** | 0 | 0 | 120 | 0 |
+| Anthropologie | firefox | 707 | 120 | **0** | 0 | 0 | 120 | 0 |
+| Prana | firefox | 103 | 8 | **0** | 0 | 0 | 8 | 0 |
 
 껍데기 = 차단 화면은 아닌데 이 상품의 본문(상품명)이 화면에 안 그려진 페이지. 미표기(none)로 적지 않고 차단과 같이 센다.
 
-- 건너뜀(차단 이력): WHBM(firefox 10일 · 차선) · Chico's(firefox 6일 · 차선) · Addidas(firefox 4일) · Anthropologie(firefox 1일) · Fatface(firefox 4일) · FP Movement(firefox 6일) · Loft(firefox 10일) · &Other Stories(firefox 7일) · H&M(firefox 1일)
+- 건너뜀(차단 이력): WHBM(firefox 9일 · 차선) · Chico's(firefox 5일 · 차선) · Addidas(firefox 3일) · Fatface(firefox 3일) · FP Movement(firefox 5일) · Free People(firefox 4일) · Garnet hill(firefox 4일) · Loft(firefox 9일) · &Other Stories(firefox 6일)
 
 차단·타임아웃이 대부분이면 진짜 크롬으로도 안 된다는 뜻이므로, 그 브랜드는
 사람 PC 의 확장(가정용 IP)이 맡아야 합니다. '사이트 미표기'가 대부분이면
@@ -30,20 +30,20 @@
 
 <details><summary>껍데기로 센 페이지 예 12개(제목 + 화면 글 앞부분)</summary>
 
-- J crew · MQ462 — https://www.jcrew.com/m/womens/categories/clothing/dresses-and-jumpsuits/wool-rollnecktrade-sweater-dress/MQ462
-  > Wool Fair Isle Rollneck™ Sweater-dress For Women / J.Crew Skip to Main Content Up to 40% off select styles, including cashmere!* Shop Women Shop Men Shop Girls 
 - J crew · MQ462 — https://www.jcrew.com/m/womens/categories/clothing/dresses-and-jumpsuits/wool-fair-isle-rollnecktrade-sweater-dress/MQ462
   > Wool Fair Isle Rollneck™ Sweater-dress For Women / J.Crew Skip to Main Content Up to 40% off select styles, including cashmere!* Shop Women Shop Men Shop Girls 
+- J crew · MQ462 — https://www.jcrew.com/m/womens/categories/clothing/dresses-and-jumpsuits/wool-rollnecktrade-sweater-dress/MQ462
+  > Wool Fair Isle Rollneck™ Sweater-dress For Women / J.Crew Skip to Main Content Up to 40% off select styles, including cashmere!* Shop Women Shop Men Shop Girls 
 - J crew · RSVP yes — https://www.jcrew.com/shop/party-dressing
-  > Party Dressing / J.Crew Skip to Main Content Up to 40% off select styles, including cashmere!* Shop Women Shop Men Shop Girls Shop Boys It's here! Our second ap
+  > Party Dressing / J.Crew Skip to Main Content Up to 40% off select styles, including cashmere!* Shop Women Shop Men Shop Girls Shop Boys Get it there by 12/24! ·
 - Massimo Dutti · Front view of a brown bomber jacket. Design with a buttoned  — https://www.massimodutti.com/us/wool-blend-bomber-jacket-l06431733
   > Wool blend bomber jacket · Brown · Coats / Massimo Dutti NEW IN WOMAN MAN MD WORLD SEARCH LOG IN BAG WOOL BLEND BOMBER JACKET $350 Colour Brown ADD TO BASKET Re
-- Massimo Dutti · Side view of a white flat shoe with laces and a black sole. — https://www.massimodutti.com/us/soft-leather-laceup-shoes-l11531750
-  > Soft leather lace-up shoes · White · Flatâ Shoes / Massimo Dutti NEW IN WOMAN MAN MD WORLD SEARCH LOG IN BAG VIEW LOOK SOFT LEATHER LACE-UP SHOES $240 Colour Wh
-- Massimo Dutti · Side view of a black pointed-toe stiletto heel. — https://www.massimodutti.com/us/leather-highheel-shoe-l11430850
-  > Leather high-heel shoe · Black · Heelâ Shoes / Massimo Dutti NEW IN WOMAN MAN MD WORLD SEARCH LOG IN BAG LEATHER HIGH-HEEL SHOE $240 Colour Black ADD TO BASKET 
 - Massimo Dutti · Front view of silver-colored dangling earrings with a teardr — https://www.massimodutti.com/us/fluid-drop-dangle-earrings-l04605863
   > Fluid drop dangle earrings · Silver · Jewelry / Massimo Dutti NEW IN WOMAN MAN MD WORLD SEARCH LOG IN BAG FLUID DROP DANGLE EARRINGS $90 Colour Silver ADD TO BA
+- Massimo Dutti · Side view of a black pointed-toe stiletto heel. — https://www.massimodutti.com/us/leather-highheel-shoe-l11430850
+  > Leather high-heel shoe · Black · Heelâ Shoes / Massimo Dutti NEW IN WOMAN MAN MD WORLD SEARCH LOG IN BAG LEATHER HIGH-HEEL SHOE $240 Colour Black ADD TO BASKET 
+- Massimo Dutti · Side view of a white flat shoe with laces and a black sole. — https://www.massimodutti.com/us/soft-leather-laceup-shoes-l11531750
+  > Soft leather lace-up shoes · White · Flatâ Shoes / Massimo Dutti NEW IN WOMAN MAN MD WORLD SEARCH LOG IN BAG VIEW LOOK SOFT LEATHER LACE-UP SHOES $240 Colour Wh
 - Massimo Dutti · Side view of a sand-colored loafer with a white sole and vis — https://www.massimodutti.com/us/split-leather-loafers-with-moc-toe-l12422650
   > Split leather loafers with moc toe · Sand, Blue · Loafer / Massimo Dutti NEW IN WOMAN MAN MD WORLD SEARCH LOG IN BAG SPLIT LEATHER LOAFERS WITH MOC TOE $200 Col
 - Massimo Dutti · Side view of a sand-colored loafer shoe. It features a flat  — https://www.massimodutti.com/us/soft-split-leather-loafers-l12454750
@@ -61,74 +61,74 @@
 
 | 브랜드 | 상품명 | 혼용률 | 확인 |
 |---|---|---|---|
-| Zara | [BOAT NECK T-SHIRT](https://www.zara.com/us/en/boat-neck-t-shirt-p01058805.html?v1=547344101) | Polyester 65% / Lyocell 28% / Elastane 7% |  |
-| Zara | [SUPIMA® FITTED T-SHIRT](https://www.zara.com/us/en/supima--fitted-t-shirt-p03431641.html?v1=621589188) | Cotton 100% |  |
-| Zara | [HENLEY T-SHIRT](https://www.zara.com/us/en/henley-t-shirt-p04424632.html?v1=561441193) | Cotton 100% |  |
-| Zara | [FITTED SHORT SLEEVE T-SHIRT](https://www.zara.com/us/en/fitted-short-sleeve-t-shirt-p04174325.html?v1=621858203) | Cotton 93% / Elastane 7% |  |
-| Zara | [LYOCELL CREW NECK T-SHIRT](https://www.zara.com/us/en/lyocell-crew-neck-t-shirt-p02335655.html?v1=584098390) | Lyocell 95% / Elastane 5% |  |
-| Zara | [SHORT SLEEVE OVERSIZE T-SHIRT](https://www.zara.com/us/en/oversized-short-sleeve-t-shirt-p05644820.html?v1=562322593) | Lyocell 100% |  |
-| Zara | [RIBBED V-NECK T-SHIRT](https://www.zara.com/us/en/ribbed-v-neck-t-shirt-p01044631.html?v1=568647440) | Cotton 96% / Elastane 4% |  |
-| Zara | [ANIMAL PRINT SWEATSHIRT](https://www.zara.com/us/en/animal-print-sweatshirt-p06050132.html?v1=588474028) | Cotton 81% / Polyester 19% |  |
-| Zara | [EMBROIDERED BOW SWEATSHIRT](https://www.zara.com/us/en/embroidered-bow-sweatshirt-p04805126.html?v1=583478204) | Cotton 60% / Polyester 40% |  |
-| Zara | [TEXT PRINT SWEATSHIRT](https://www.zara.com/us/en/text-sweatshirt-p03253103.html?v1=547294244) | Cotton 100% |  |
-| Zara | [TEXT PRINT SWEATSHIRT](https://www.zara.com/us/en/text-print-zip-sweatshirt-p03253106.html?v1=547294237) | Cotton 100% |  |
-| Zara | [COLLARED SWEATSHIRT](https://www.zara.com/us/en/lapel-collar-sweatshirt-p00858719.html?v1=562504735) | Cotton 100% |  |
-| Zara | [COMBINATION SWEATSHIRT](https://www.zara.com/us/en/combined-sweatshirt-p00858722.html?v1=562504740) | Cotton 100% |  |
-| Zara | [FLUORESCENT CROPPED HOODIE](https://www.zara.com/us/en/cropped-neon-hoodie-p05643112.html?v1=577883290) | Cotton 83% / Polyester 17% |  |
-| Zara | [GINGHAM CHECK FLOCKED SHIRT](https://www.zara.com/us/en/flocked-gingham-shirt-p08548831.html?v1=607198472) | Viscose 66% / Polyester 34% |  |
-| Zara | [POPLIN SHIRT WITH BACK BUTTON DARTS](https://www.zara.com/us/en/poplin-shirt-with-darts-and-back-button-p01971051.html?v1=605316554) | Cotton 100% |  |
-| Zara | [HIGH COLLAR POPLIN SHIRT](https://www.zara.com/us/en/poplin-shirt-with-stand-up-collar-p02025534.html?v1=607198402) | Cotton 74% / Polyester 23% / Elastane 3% |  |
-| Zara | [STRIPED POPLIN SHIRT WITH VOLUME](https://www.zara.com/us/en/striped-poplin-shirt-with-volume-p07732042.html?v1=574968796) | Cotton 79% / Nylon 19% / Elastane 2% |  |
-| Zara | [SHORT SLEEVE SHIRT](https://www.zara.com/us/en/short-sleeve-shirt-p04764019.html?v1=545968965) | Cotton 100% |  |
-| Zara | [ZW COLLECTION OVERSIZED CHECKED SHIRT](https://www.zara.com/us/en/zw-collection-oversized-plaid-shirt-p01343873.html?v1=557003169) | Viscose 100% |  |
-| Zara | [TRF CROPPED DENIM OVERSHIRT](https://www.zara.com/us/en/trf-crop-denim-overshirt-p04730070.html?v1=554688630) | Cotton 100% |  |
-| Zara | [FAUX LEATHER MIDI DRESS](https://www.zara.com/us/en/faux-leather-midi-dress-p09079981.html?v1=622010197) | Viscose 69% / Metallic 4% / Polyester 17% / Cotton 10% |  |
-| Zara | [DRAPED MIDI DRESS](https://www.zara.com/us/en/draped-midi-dress-p02994625.html?v1=608052895) | Polyester 100% |  |
-| Zara | [FAUX LEATHER DRESS WITH GOLD-TONE DETAIL](https://www.zara.com/us/en/faux-leather-dress-with-gold-tone-applique-p04387241.html?v1=554730274) | Viscose 72% / Metallic 4% / Polyester 14% / Cotton 10% ‖ Polyester 100% | ⚠ 두 줄 |
-| Zara | [PLEATED SLEEVE SHORT DRESS](https://www.zara.com/us/en/short-pleated-sleeve-dress-p08372291.html?v1=552289443) | Polyester 80% / Viscose 15% / Elastane 5% |  |
-| Zara | [ZW COLLECTION WIDE-LEG STRIPED PANTS](https://www.zara.com/us/en/zw-collection-wide-leg-striped-pants-p02021863.html?v1=621589220) | Polyester 67% / Viscose 29% / Elastane 4% |  |
-| Zara | [ZW COLLECTION POPLIN PANTS](https://www.zara.com/us/en/zw-collection-poplin-pants-p03736256.html?v1=547042369) | Cotton 65% / Polyester 35% |  |
-| Zara | [BARREL SIDE TAB PANTS](https://www.zara.com/us/en/barrel-side-tab-pants-p01478130.html?v1=622010072) | Polyester 66% / Viscose 32% / Elastane 2% |  |
-| Zara | [ZW COLLECTION CROPPED STRIPED PANTS](https://www.zara.com/us/en/zw-collection-cropped-striped-pants-p04840240.html?v1=555080369) | Cotton 100% |  |
-| Zara | [ZW COLLECTION PLEATED PANTS](https://www.zara.com/us/en/zw-collection-pleated-pants-p04344245.html?v1=545410093) | Cotton 58% / Linen 42% |  |
-| Zara | [WIDE-LEG CORDUROY PANTS](https://www.zara.com/us/en/wide-leg-corduroy-pants-p07484115.html?v1=605305353) | Cotton 100% |  |
-| Zara | [BASIC STRAIGHT SWEAT PANTS WITH ADJUSTABLE HEM](https://www.zara.com/us/en/basic-straight-sweat-pants-with-adjustable-hem-p08417801.html?v1=619018304) | Cotton 59% / Polyester 41% |  |
-| Zara | [COTTON POCKET PANTS](https://www.zara.com/us/en/cotton-pocket-pants-p03253811.html?v1=548574503) | Cotton 100% |  |
-| Zara | [TECHNICAL FABRIC ELASTIC PANTS](https://www.zara.com/us/en/technical-fabric-elastic-pants-p05427505.html?v1=593899418) | Nylon 100% |  |
-| Zara | [SOFT PANTS](https://www.zara.com/us/en/soft-pants-p05067678.html?v1=584978363) | Polyester 79% / Viscose 21% |  |
-| Zara | [FROG FASTENING CAPRI PANTS](https://www.zara.com/us/en/frog-fastening-capri-trousers-p06050809.html?v1=559699666) | Cotton 100% |  |
-| Zara | [OVERSIZED CHINO PANTS](https://www.zara.com/us/en/oversize-chino-pants-p06929255.html?v1=613935748) | Cotton 100% |  |
-| Reformation | [Thistle Top - Bright White](https://www.thereformation.com/products/thistle-top/1320160BGW.html) | Cotton 97% / Elastane 3% |  |
-| Reformation | [Calie Tank - Mole](https://www.thereformation.com/products/calie-tank/1310381OOL.html) | Cotton 97% / Elastane 3% |  |
-| Reformation | [Liam Oversized Tee - Midnight](https://www.thereformation.com/products/liam-oversized-tee/1316462MDN.html) | Cotton 60% / Lyocell 40% |  |
-| Reformation | [Anaiis Silk Dress - Pantomime](https://www.thereformation.com/products/anaiis-silk-dress/1314547UMT.html) | Silk 100% |  |
-| Reformation | [Maven Dress - Corinne](https://www.thereformation.com/products/maven-dress/1316476CRQ.html) | Viscose 100% |  |
-| Reformation | [Daisy-Kate Dress - Cafe](https://www.thereformation.com/products/daisy-kate-dress/1320245CAF.html) | Viscose 100% |  |
-| Reformation | [Franceska Linen Dress - White](https://www.thereformation.com/products/franceska-linen-dress/1319845WHT.html) | Linen 100% ‖ Cotton 100% | ⚠ 두 줄 |
-| Reformation | [Ines Pant - Black](https://www.thereformation.com/products/ines-pant/1321157BLK.html) | Acetate 71% / Polyester 29% |  |
-| Reformation | [Vida Low Rise Pant - Mole](https://www.thereformation.com/products/vida-low-rise-pant/1314838OOL.html) | Acetate 71% / Polyester 29% |  |
-| Reformation | [Gianna Legging - Black](https://www.thereformation.com/products/gianna-legging/1320807BLK.html) | Lyocell 88% / Elastane 12% |  |
-| Reformation | [Gisele Low Rise Pant - Black](https://www.thereformation.com/products/gisele-low-rise-pant/1318295BLK.html) | Lyocell 100% |  |
-| Reformation | [Frances Low Rise Relaxed Pant - Black](https://www.thereformation.com/products/frances-low-rise-relaxed-pant/1320739BLK.html) | Lyocell 100% ‖ Viscose 100% | ⚠ 두 줄 |
-| Reformation | [Elara Pant - Black](https://www.thereformation.com/products/elara-pant/1320293BLK.html) | Cotton 100% |  |
-| Reformation | [Elara Pant - Rosy](https://www.thereformation.com/products/elara-pant/1320293RSY.html) | Viscose 53% / Lyocell 25% / Linen 22% |  |
-| Reformation | [Olina Linen Pant - White](https://www.thereformation.com/products/olina-linen-pant/1308705WHT.html) | Linen 100% |  |
-| Reformation | [Tyler Mid Rise Barrel Jeans - Dark Olive](https://www.thereformation.com/products/tyler-mid-rise-barrel-jeans/1317726RKO.html) | Cotton 100% |  |
-| Reformation | [Val 90s Mid Rise Straight Jeans - Morel](https://www.thereformation.com/products/val-90s-mid-rise-straight-jeans/1312130MOR.html) | Cotton 100% |  |
-| Reformation | [Arlette Pant - Navy](https://www.thereformation.com/products/arlette-pant/1320190NVY.html) | Nylon 100% |  |
-| Reformation | [Vida Linen Low Rise Pant - Black](https://www.thereformation.com/products/vida-linen-low-rise-pant/1315186BLK.html) | Linen 100% |  |
-| Reformation | [Kumquat Pant - Black](https://www.thereformation.com/products/kumquat-pant/1307283BLK.html) | Viscose 68% / Nylon 27% / Elastane 5% |  |
-| Reformation | [Elara Pant - Cobalt](https://www.thereformation.com/products/elara-pant/1320293CBL.html) | Nylon 100% |  |
-| Reformation | [Sawyer Cargo Pant - Red](https://www.thereformation.com/products/sawyer-cargo-pant/1320529RED.html) | Lyocell 65% / Nylon 35% |  |
-| Reformation | [Carolina Pant - Black](https://www.thereformation.com/products/carolina-pant/1319208BLK.html) | Silk 100% |  |
-| Reformation | [Arlette Pant - Mossy](https://www.thereformation.com/products/arlette-pant/1320190SSY.html) | Nylon 100% |  |
-| Reformation | [Gere Trouser - Black](https://www.thereformation.com/products/gere-trouser/1320767BLK.html) | Polyester 62% / Viscose 24% / Wool 10% / Elastane 4% |  |
-| Reformation | [Aven Pant - Mole](https://www.thereformation.com/products/aven-pant/1319708OOL.html) | Viscose 100% |  |
-| Reformation | [Oliver Low Rise Velvet Pant - Plum](https://www.thereformation.com/products/oliver-low-rise-velvet-pant/1320948PLM.html) | Polyester 100% |  |
-| Athleta | [Forever Fleece Classic Wide Leg](https://athleta.gap.com/browse/product.do?pid=1174473182) | Cotton 75% / Polyester 19% / Elastane 6% |  |
+| Zara | [CONTRAST T-SHIRT](https://www.zara.com/us/en/contrast-t-shirt-p02615802.html?v1=580430722) | Cotton 98% / Elastane 2% |  |
+| Zara | [MOCK NECK T-SHIRT](https://www.zara.com/us/en/mock-neck-t-shirt-p03641857.html?v1=607225058) | Cotton 48% / Modal 47% / Elastane 5% |  |
+| Zara | [PIPED T-SHIRT](https://www.zara.com/us/en/trim-detail-t-shirt-p00085704.html?v1=560765828) | Cotton 100% |  |
+| Zara | [ELBOW-SLEEVE T-SHIRT](https://www.zara.com/us/en/elbow-sleeve-t-shirt-p04424711.html?v1=621589197) | Cotton 48% / Modal 47% / Elastane 5% |  |
+| Zara | [RIBBED SCOOP NECK T-SHIRT](https://www.zara.com/us/en/ribbed-scoop-neck-t-shirt-p03641825.html?v1=560359405) | Cotton 94% / Elastane 6% |  |
+| Zara | [SCARF SHIRT](https://www.zara.com/us/en/scarf-collar-shirt-p07970506.html?v1=571376273) | Lyocell 76% / Polyester 24% |  |
+| Zara | [ZW COLLECTION CHECKED SHIRT](https://www.zara.com/us/en/zw-collection-plaid-shirt-p02183254.html?v1=620977850) | Cotton 100% |  |
+| Zara | [EMBROIDERED BLOUSE](https://www.zara.com/us/en/embroidered-blouse-p05770231.html?v1=549538080) | Cotton 72% / Linen 28% |  |
+| Zara | [VOLUME SLEEVE MINI DRESS](https://www.zara.com/us/en/voluminous-sleeve-mini-dress-p04772226.html?v1=552802114) | Polyester 84% / Viscose 14% / Elastane 2% ‖ Polyester 100% | ⚠ 두 줄 |
+| Zara | [FRINGED RHINESTONE MAXI DRESS](https://www.zara.com/us/en/fringe-shimmer-dress-p08289936.html?v1=596572365) | Polyester 93% / Elastane 7% ‖ Polyester 100% | ⚠ 두 줄 |
+| Zara | [PERFORATED EMBROIDERED BELTED JUMPSUIT](https://www.zara.com/us/en/eyelet-embroidered-belted-jumpsuit-p08547964.html?v1=556949188) | Cotton 68% / Polyester 32% ‖ Viscose 100% | ⚠ 두 줄 |
+| Zara | [COMBINATION SLIP DRESS](https://www.zara.com/us/en/combination-slip-dress-p07857533.html?v1=584098375) | Polyester 100% |  |
+| Zara | [JACQUARD SEAMLESS THERMAL LEGGINGS SKI COLLECTION](https://www.zara.com/us/en/jacquard-seamless-thermal-leggings-ski-collection-p04388023.html?v1=605238677) | Nylon 60% / Polyester 30% / Elastane 10% |  |
+| Zara | [SEQUIN STRAIGHT-LEG PANTS](https://www.zara.com/us/en/sequined-straight-leg-pants-p08030945.html?v1=595399336) | Polyester 100% |  |
+| Zara | [BELTED ANKLE PANTS](https://www.zara.com/us/en/belted-ankle-pants-p09929122.html?v1=615550167) | Polyester 74% / Viscose 20% / Elastane 6% |  |
+| Zara | [ZW COLLECTION PINSTRIPE PLEATED WAISTBAND PANTS](https://www.zara.com/us/en/zw-collection-pinstripe-pleated-waistband-pants-p02015312.html?v1=621589225) | Polyester 62% / Viscose 33% / Elastane 5% |  |
+| Zara | [BASIC FLEECE JOGGER PANTS](https://www.zara.com/us/en/basic-fleece-jogger-pants-p03199637.html?v1=616513962) | Cotton 52% / Polyester 48% |  |
+| Zara | [PLAID CAPRI PANTS](https://www.zara.com/us/en/plaid-capri-pants-p03067507.html?v1=592139357) | Polyester 64% / Viscose 34% / Elastane 2% |  |
+| Zara | [BUCKLE FLARE PANTS](https://www.zara.com/us/en/buckle-flare-pants-p01478227.html?v1=561599055) | Polyester 74% / Viscose 19% / Elastane 7% |  |
+| Zara | [CAPRI PANTS WITH FLAP DETAILS](https://www.zara.com/us/en/capri-pants-with-front-flap-details-p01528805.html?v1=564349457) | Polyester 86% / Elastane 14% |  |
+| Zara | [FLEECE JOGGER PANTS](https://www.zara.com/us/en/fleece-jogger-pants-p02615804.html?v1=611996837) | Cotton 82% / Polyester 17% / Elastane 1% |  |
+| Reformation | [Dorthea Top - Séance Velvet](https://www.thereformation.com/products/dorthea-top/1319557SVQ.html) | Viscose 82% / Silk 18% |  |
+| Reformation | [Lael Top - Charcoal](https://www.thereformation.com/products/lael-top/1321262CHC.html) | Polyester 100% |  |
+| Reformation | [Valina Knit Top - Mercury](https://www.thereformation.com/products/valina-knit-top/1321273MCY.html) | Viscose 85% / Metallic 12% / Elastane 3% |  |
+| Reformation | [Rocco Knit Top - Black](https://www.thereformation.com/products/rocco-knit-top/1321431BLK.html) | Lyocell 88% / Elastane 12% |  |
+| Reformation | [Thatcher Top - Citrine](https://www.thereformation.com/products/thatcher-top/1320742CTF.html) | Viscose 100% |  |
+| Reformation | [Lael Top - Dark Teal](https://www.thereformation.com/products/lael-top/1321262GHF.html) | Polyester 100% |  |
+| Reformation | [Blythe Silk Top - Pacific Ocean](https://www.thereformation.com/products/blythe-silk-top/1320738OCE.html) | Silk 100% ‖ Viscose 100% | ⚠ 두 줄 |
+| Reformation | [Norette Knit Top - Crushed Violet](https://www.thereformation.com/products/norette-knit-top/1320799CUV.html) | Lyocell 67% / Cotton 29% / Elastane 4% |  |
+| Reformation | [Lynne Top - Black](https://www.thereformation.com/products/lynne-top/1321330BLK.html) | Viscose 66% / Polyester 34% |  |
+| Reformation | [Nox Knit Cardigan Set - Chianti](https://www.thereformation.com/products/nox-knit-cardigan-set/1321146CHN.html) | Lyocell 100% |  |
+| Reformation | [Eternity Knit Top - Black](https://www.thereformation.com/products/eternity-knit-top/1314524BLK.html) | Lyocell 67% / Cotton 29% / Elastane 4% |  |
+| Reformation | [Brynn Linen Top - White](https://www.thereformation.com/products/brynn-linen-top/1319586WHT.html) | Linen 100% ‖ Viscose 100% | ⚠ 두 줄 |
+| Reformation | [Avery Silk Top - Almond](https://www.thereformation.com/products/avery-silk-top/1319263ALO.html) | Silk 100% |  |
+| Reformation | [Fiorenzo Silk Top - Yogurt](https://www.thereformation.com/products/fiorenzo-silk-top/1319933GUT.html) | Silk 100% |  |
+| Reformation | [Indigo Knit Top - Cobalt](https://www.thereformation.com/products/indigo-knit-top/1321141CBL.html) | Nylon 92% / Elastane 8% |  |
+| Reformation | [Canyon Top - Black](https://www.thereformation.com/products/canyon-top/1320957BLK.html) | Viscose 100% |  |
+| Reformation | [Apricot Top - White](https://www.thereformation.com/products/apricot-top/1319768WHT.html) | Cotton 50% / Viscose 50% |  |
+| Reformation | [Rocco Knit Top - Fior Di Latte](https://www.thereformation.com/products/rocco-knit-top/1321431FDL.html) | Lyocell 88% / Elastane 12% |  |
+| Reformation | [Masiey Top - Yogurt](https://www.thereformation.com/products/masiey-top/1320444GUT.html) | Viscose 100% |  |
+| Reformation | [Santino Knit Top - Mole](https://www.thereformation.com/products/santino-knit-top/1319488OOL.html) | Cotton 88% / Elastane 12% |  |
+| Reformation | [Camille Knit Top - Fior Di Latte](https://www.thereformation.com/products/camille-knit-top/1318712FDL.html) | Lyocell 67% / Cotton 29% / Elastane 4% |  |
+| Reformation | [Cosette Knit Top - Fior Di Latte](https://www.thereformation.com/products/cosette-knit-top/1320579FDL.html) | Lyocell 88% / Elastane 12% |  |
+| Reformation | [Jonie Cashmere Oversized Scoop Neck - Navy](https://www.thereformation.com/products/jonie-cashmere-oversized-scoop-neck/1319252NVY.html) | Cashmere 95% / Wool 5% ‖ Cashmere 100% | ⚠ 두 줄 |
+| Reformation | [Jonie Cashmere Oversized Scoop Neck](https://www.thereformation.com/products/jonie-cashmere-oversized-scoop-neck/1319252LGR.html) | Cashmere 95% / Wool 5% ‖ Cashmere 100% | ⚠ 두 줄 |
+| Reformation | [Dawn Cashmere Relaxed Cardigan](https://www.thereformation.com/products/dawn-cashmere-relaxed-cardigan/1320620HDB.html) | Cashmere 70% / Wool 30% |  |
+| Reformation | [Nora Sweater](https://www.thereformation.com/products/nora-sweater/1320852OAT.html) | Cashmere 70% / Wool 30% |  |
+| Reformation | [Jesse Sheer Regenerative Merino Sweater Top](https://www.thereformation.com/products/jesse-sheer-regenerative-merino-sweater-top/1321067MGC.html) | Wool 100% |  |
+| Reformation | [Odette Knit Dress - Tundra](https://www.thereformation.com/products/odette-knit-dress/1321169RRB.html) | Polyester 95% / Elastane 5% ‖ Nylon 92% / Elastane 8% | ⚠ 두 줄 |
+| Reformation | [Becks Dress - Mauveine](https://www.thereformation.com/products/becks-dress/1321178MAW.html) | Cupro 60% / Viscose 40% |  |
+| Reformation | [Riley Knit Dress - Honeyed](https://www.thereformation.com/products/riley-knit-dress/1321160HOD.html) | Nylon 90% / Elastane 10% |  |
+| Reformation | [Maddie Knit Dress - Black](https://www.thereformation.com/products/maddie-knit-dress/1320715BLK.html) | Lyocell 88% / Elastane 12% ‖ Nylon 92% / Elastane 8% | ⚠ 두 줄 |
+| Reformation | [Jonesy Two Piece - Citrine Lace](https://www.thereformation.com/products/jonesy-two-piece/1321242CTJ.html) | Nylon 85% / Metallic 15% |  |
+| Reformation | [Heaven Silk Dress - Memory Lane](https://www.thereformation.com/products/heaven-silk-dress/1320942MEU.html) | Silk 100% ‖ Viscose 100% | ⚠ 두 줄 |
+| Reformation | [Stelliana Silk Dress - Crushed Violet](https://www.thereformation.com/products/stelliana-silk-dress/1319958CUV.html) | Silk 100% |  |
+| Reformation | [Citron Denim Mini Dress - Marion](https://www.thereformation.com/products/citron-denim-mini-dress/1315752ION.html) | Cotton 100% |  |
+| Reformation | [Jeany Silk Dress - Cherry Blossom](https://www.thereformation.com/products/jeany-silk-dress/1311710HRY.html) | Silk 100% |  |
+| Reformation | [Maven Dress - Mole](https://www.thereformation.com/products/maven-dress/1316476OOL.html) | Viscose 100% |  |
+| Reformation | [Darian Dress - Mole](https://www.thereformation.com/products/darian-dress/1321021OOL.html) | Viscose 100% |  |
+| Reformation | [Dale Dress - Bambi](https://www.thereformation.com/products/dale-dress/1317608BIM.html) | Viscose 100% |  |
+| Reformation | [Bennett Knit Dress - Black Sequin](https://www.thereformation.com/products/bennett-knit-dress/1319986BKQ.html) | Polyester 95% / Elastane 5% |  |
+| Reformation | [Benson Knit Dress - Black](https://www.thereformation.com/products/benson-knit-dress/1316554BLK.html) | Lyocell 88% / Elastane 12% |  |
+| Reformation | [Dale Dress - Black](https://www.thereformation.com/products/dale-dress/1317608BLK.html) | Viscose 100% |  |
+| Reformation | [Janu Denim Midi Dress - Morant](https://www.thereformation.com/products/janu-denim-midi-dress/1319412QWR.html) | Cotton 100% |  |
+| Reformation | [Ziba Silk Dress - Citrine](https://www.thereformation.com/products/ziba-silk-dress/1320937CTF.html) | Silk 100% |  |
 
 </details>
 
 ## KV 쓰기 (이번 실행)
 
-- — 보낸 저장 요청 8 · KV put 8 (오버레이 4 · 상세 4) · 같아서 안 보냄 0 · 미룸 0 · 실패 0 · 이 실행에 허용된 몫 516
+- — 보낸 저장 요청 8 · KV put 8 (오버레이 4 · 상세 4) · 같아서 안 보냄 0 · 미룸 0 · 실패 0 · 이 실행에 허용된 몫 523
