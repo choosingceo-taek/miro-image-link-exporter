@@ -1494,18 +1494,24 @@ function compFromHtml(html) {
   const shown = compFromText(compWindow(visible) || visible);
   if (shown.length) return shown;
 
+  // 스크립트는 소재 단서(퍼센트+섬유)가 든 것만 모은다. 예전엔 앞에서부터 80만 자를 채우면 멈춰,
+  // 페이지 맨 뒤에 붙는 상품 데이터(H&M 처럼 소재가 화면엔 없고 데이터에만 있는 페이지)를 못 봤다(2026-12-15).
+  // JSON 안에서는 \u003c, \", \/ 로 이스케이프돼 있다. 되돌리지 않으면 태그가
+  // 안 벗겨지고 "95% Cotton" 이 끊겨 보인다 — 하나씩 풀어서 본다.
+  const hasComp = new RegExp(COMP_RX.source, 'i');
   let scripts = '';
   for (const m of h.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/gi)) {
-    scripts += ' ' + m[1];
+    if (m[1].indexOf('%') < 0) continue;   // 퍼센트가 없으면 혼용률이 있을 수 없다
+    const t = m[1]
+      .replace(/\\u003c/gi, '<').replace(/\\u003e/gi, '>').replace(/\\u0026/gi, '&')
+      .replace(/\\"/g, '"').replace(/\\\//g, '/').replace(/\\[nrt]/g, ' ')
+      .replace(/<[^>]+>/g, ' ');
+    if (!hasComp.test(t)) continue;
+    scripts += ' ' + t;
     if (scripts.length > 800000) break;
   }
   if (!scripts) return [];
-  // JSON 안에서는 \u003c, \", \/ 로 이스케이프돼 있다. 되돌리지 않으면 태그가
-  // 안 벗겨지고 "95% Cotton" 이 끊겨 보인다.
-  const unesc = scripts
-    .replace(/\\u003c/gi, '<').replace(/\\u003e/gi, '>').replace(/\\u0026/gi, '&')
-    .replace(/\\"/g, '"').replace(/\\\//g, '/').replace(/\\[nrt]/g, ' ')
-    .replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  const unesc = scripts.replace(/\s+/g, ' ');
   const win = compWindow(unesc);
   if (!win) return [];
   const out = compFromText(win);

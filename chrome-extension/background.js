@@ -537,16 +537,23 @@ function compFromHtml(html) {
   const shown = compFromText(compWindow(visible) || visible);
   if (shown) return shown;
 
+  // 스크립트는 소재 단서(퍼센트+섬유)가 든 것만 모은다. 예전엔 앞에서부터 80만 자를 채우면 멈춰,
+  // 페이지 맨 뒤에 붙는 상품 데이터(H&M 처럼 소재가 화면엔 없고 데이터에만 있는 페이지)를 못 봤다(2026-12-15).
+  // JSON 안에서는 \u003c, \", \/ 로 이스케이프돼 있다 — 하나씩 풀어서 본다.
+  const hasComp = new RegExp(COMP_RX.source, 'i');
   let scripts = '';
   for (const m of h.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/gi)) {
-    scripts += ' ' + m[1];
+    if (m[1].indexOf('%') < 0) continue;   // 퍼센트가 없으면 혼용률이 있을 수 없다
+    const t = m[1]
+      .replace(/\\u003c/gi, '<').replace(/\\u003e/gi, '>').replace(/\\u0026/gi, '&')
+      .replace(/\\"/g, '"').replace(/\\\//g, '/').replace(/\\[nrt]/g, ' ')
+      .replace(/<[^>]+>/g, ' ');
+    if (!hasComp.test(t)) continue;
+    scripts += ' ' + t;
     if (scripts.length > 800000) break;
   }
   if (!scripts) return '';
-  const unesc = scripts
-    .replace(/\\u003c/gi, '<').replace(/\\u003e/gi, '>').replace(/\\u0026/gi, '&')
-    .replace(/\\"/g, '"').replace(/\\\//g, '/').replace(/\\[nrt]/g, ' ')
-    .replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  const unesc = scripts.replace(/\s+/g, ' ');
   const win = compWindow(unesc);
   if (!win) return '';
   const out = compFromText(win);
@@ -786,11 +793,69 @@ async function readRenderedPage() {
       if (el.shadowRoot && shadow.length < 300000) shadow += el.shadowRoot.innerHTML;
     }
   } catch (e) {}
+  // 여기서는 자르지 않는다 — 150만 자에 맞추는 일은 fitPageHtml(백그라운드)이 한다.
+  // 탭에서 앞부분만 잘라 보내면 페이지 뒤쪽 상품 데이터의 소재가 사라진다(1.7.31 전 H&M).
   return {
     title: document.title,
     head: text().slice(0, 600),
-    html: (document.documentElement.outerHTML + (shadow ? '<div data-rack-shadow>' + shadow + '</div>' : '')).slice(0, 1500000),
+    doc: document.documentElement.outerHTML.slice(0, 8000000),
+    shadow,
   };
+}
+
+// ── 탭에서 받은 페이지를 150만 자 안에 맞춘다(1.7.31) ──
+// 1.7.30 까지는 outerHTML 뒤에 shadow DOM 글을 붙이고 앞에서 150만 자로 잘랐다. 페이지가 그보다 길면
+//   ① 페이지 뒤쪽이 잘린다 — 소재가 화면이 아니라 맨 뒤 상품 데이터 스크립트에만 있는 페이지(H&M)는 소재가 통째로 사라진다
+//   ② 맨 뒤에 붙인 shadow DOM 글도 통째로 사라진다 — 웹 컴포넌트 안 소재를 읽는 기능이 긴 페이지에선 아무 일도 안 했다
+// 이제 넘칠 때만: 소재와 상관없는 덩어리(주석·<style>·<svg>·소재 단서 없는 스크립트)를 비우고,
+// 소재 단서(퍼센트+섬유)가 든 스크립트는 글만 남겨 맨 뒤로 모은다. 그래도 넘치면 그 글은 단서 앞뒤만 남긴다.
+// 상한 안이면 예전과 똑같다. shadow DOM 글은 언제나 온전히 붙는다(읽을 때 30만 자 상한).
+const PAGE_LIMIT = 1500000;
+const PAGE_FIBRE_RX = /(\d{1,3}\s?%\s*(?:[A-Za-z]+\s)?(?:cotton|polyester|viscose|wool|linen|silk|nylon|polyamide|elastane|spandex|lyocell|modal|cashmere|acrylic|rayon|leather|hemp|alpaca|mohair))|((?:cotton|polyester|viscose|wool|linen|silk|nylon|polyamide|elastane|spandex|lyocell|modal|cashmere|acrylic|rayon|hemp)\s*\d{1,3}\s?%)/i;
+// 스크립트 속 글 — compFromHtml 의 스크립트 경로와 같은 방식으로 이스케이프를 풀고 태그를 벗긴다.
+function pageScriptText(s) {
+  return String(s || '')
+    .replace(/\\u003c/gi, '<').replace(/\\u003e/gi, '>').replace(/\\u0026/gi, '&')
+    .replace(/\\"/g, '"').replace(/\\\//g, '/').replace(/\\[nrt]/g, ' ')
+    .replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+}
+// 긴 글에서 소재 단서 자리 앞뒤 6000자씩만 남긴다(compWindow 4000자 · 부위 JSON 6000자보다 넉넉히).
+function pageClues(s, budget) {
+  if (s.length <= budget) return s;
+  const rx = new RegExp(PAGE_FIBRE_RX.source, 'gi');
+  const parts = [];
+  let end = 0, used = 0, m;
+  while (used < budget && (m = rx.exec(s))) {
+    const a = Math.max(end, m.index - 6000);
+    const b = Math.min(s.length, m.index + 6000, a + (budget - used));
+    if (b > a) { parts.push(s.slice(a, b)); used += b - a; end = b; }
+    if (rx.lastIndex < end) rx.lastIndex = end;
+  }
+  return parts.join(' … ');
+}
+function fitPageHtml(doc, shadow, limit = PAGE_LIMIT) {
+  const tail = shadow ? '<div data-rack-shadow>' + shadow + '</div>' : '';
+  const room = limit - tail.length;
+  let h = String(doc || '');
+  if (h.length <= room) return h + tail;
+  h = h.replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/(<style\b[^>]*>)[\s\S]*?<\/style>/gi, '$1</style>')
+    .replace(/(<svg\b[^>]*>)[\s\S]*?<\/svg>/gi, '$1</svg>');
+  const kept = [];
+  h = h.replace(/(<script\b([^>]*)>)([\s\S]*?)<\/script>/gi, (all, open, attrs, body) => {
+    if (/ld\+json/i.test(attrs)) return all;   // 상품 구조 정보(JSON-LD)는 제자리에 그대로
+    if (body.indexOf('%') >= 0) { const t = pageScriptText(body); if (PAGE_FIBRE_RX.test(t)) kept.push(t); }
+    return open + '</script>';
+  });
+  // 남은 페이지는 모은 글이 들어갈 자리를 비워 두되, 최소 절반은 쓴다(상품 이름·본문 글 확인용).
+  const keptLen = kept.reduce((n, s) => n + s.length + 40, 40);
+  const restMax = Math.max(Math.floor(room / 2), room - keptLen);
+  if (h.length > restMax) h = h.slice(0, h.lastIndexOf('>', restMax) + 1);
+  const budget = Math.floor((room - h.length - 40) / Math.max(1, kept.length)) - 40;
+  const block = kept.length
+    ? '<div data-rack-kept>' + kept.map((s) => '<script type="text/plain">' + pageClues(s, budget) + '</script>').join('') + '</div>'
+    : '';
+  return (h + block).slice(0, room) + tail;
 }
 
 async function readByTab(url, winId, name) {
@@ -805,6 +870,7 @@ async function readByTab(url, winId, name) {
     const r = (inj && inj[0] && inj[0].result) || null;
     if (!r) return { blocked: true };
     if (CHALLENGE_RX.test(r.title + ' ' + r.head)) return { blocked: true };
+    r.html = fitPageHtml(r.doc, r.shadow);
     const bits = jsonLdBits(r.html);
     const isThis = productRead(r.html, name || '');
     const comp = compFromHtml(r.html) || (isThis ? partsComp(r.html, url) : '');
