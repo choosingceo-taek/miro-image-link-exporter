@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {customProductUrl} from './custom-product.mjs';
+test('custom input accepts an exact supported product URL including selected color',()=>{const url='https://www.aritzia.com/us/en/product/legging/124708.html?color=1274';assert.equal(customProductUrl(' '+url+' ','aritzia'),url);});
+test('custom input rejects category pages, unsupported sites and wrong brands',()=>{for(const [url,brand]of [['https://www.aritzia.com/us/en/new','aritzia'],['https://www.pullandbear.com/us/pants-l12345','aritzia'],['javascript:alert(1)','aritzia'],['https://example.com/product/a/124708.html','aritzia']])assert.throws(()=>customProductUrl(url,brand));});
