@@ -56,5 +56,22 @@ const log = readFileSync(join(EXT, "CHANGELOG.md"), "utf8");
 const top = (log.match(/^## (\d+\.\d+\.\d+)/m) || [])[1];
 if (top !== m.version) fail(`CHANGELOG 맨 위(${top})와 manifest 버전(${m.version})이 다르다`);
 
+// 업데이트 도우미(updater/rack-update.ps1)가 받는 파일 목록 — 폴더의 파일과 같아야 한다. 빠지면 회사 PC 확장에
+// 그 파일이 안 내려가고(새 파일을 부르는 순간 확장이 깨진다), 남으면 없는 파일을 받다가 업데이트가 통째로 실패한다.
+{
+  const { readdirSync, statSync } = await import("node:fs");
+  const walk = (d, pre = "") => readdirSync(d).flatMap((n) => statSync(join(d, n)).isDirectory() ? walk(join(d, n), pre + n + "/") : [pre + n]);
+  const onDisk = walk(EXT).filter((f) => f !== "updater/update-log.txt").sort();
+  const listed = readFileSync(join(EXT, "updater/files.txt"), "utf8").split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !l.startsWith("#")).sort();
+  for (const f of onDisk) if (!listed.includes(f)) fail(`updater/files.txt 에 ${f} 가 없다 — 업데이트 때 이 파일이 안 내려간다`);
+  for (const f of listed) if (!onDisk.includes(f)) fail(`updater/files.txt 의 ${f} 가 폴더에 없다 — 업데이트가 실패한다`);
+  // Windows PowerShell 5.1 은 BOM 없는 .ps1 을 ANSI 로 읽는다 — 한글이 들어가면 깨진다. .bat 도 코드 페이지를 탄다.
+  for (const f of listed.filter((x) => /\.(?:ps1|bat)$/.test(x))) {
+    const b = readFileSync(join(EXT, f));
+    if ([...b].some((c) => c > 127)) fail(`${f}: ASCII 가 아닌 글자가 있다 — 윈도우에서 깨진다`);
+    if (/\.bat$/.test(f) && /[^\r]\n/.test(b.toString("latin1"))) fail(`${f}: 줄 끝이 CRLF 가 아니다 — cmd 가 goto 를 헛짚는다`);
+  }
+}
+
 if (bad) { console.error(`\n확장 폴더 ${bad}건 실패`); process.exit(1); }
 console.log(`✅ 확장 폴더 통과 — v${m.version} · 참조 파일 ${refs.length}개 · 확장 페이지 ${pages.length}개`);

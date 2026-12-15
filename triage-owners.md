@@ -1,147 +1,151 @@
-# 담당 재분류 (2026-08-05T16:27Z)
+# 담당 재분류 (2026-12-14T10:05Z)
 
 상품 페이지를 서버 IP 로 읽을 수 있는지로 나눴다. 목록 페이지가 긁히는 것과는 다른 문제다 —
 목록은 되는데 상품 페이지가 막히면 카탈로그는 쌓이지만 혼용률은 영원히 0% 다.
 
 | 판정 | 브랜드 | 뜻 |
 |---|---:|---|
-| 확장 필요 | 26 | 서버 IP 로 상품 페이지가 막힌다 |
+| 확장 필요 | 30 | 서버 IP 로 상품 페이지가 막힌다 |
 | 서버 가능 | 4 | 서버로 읽힌다 |
-| 규칙 보완 | 61 | 읽히는데 우리가 못 뽑는다 |
-| 정보 없음 | 33 | 사이트가 혼용률을 안 적는다 |
-| 그대로 | 9 | 이미 다 찼다 |
+| 규칙 보완 | 45 | 읽히는데 우리가 못 뽑는다 |
+| 정보 없음 | 45 | 사이트가 혼용률을 안 적는다 |
+| 그대로 | 10 | 이미 다 찼다 |
 
-## ⛔ 서버 → 확장 (2)
+## ⛔ 서버 → 확장 (3)
 
 서버가 아무리 돌아도 이 브랜드의 혼용률은 안 채워진다.
 
 | 브랜드 | 지금 담당 | 채움 | 빈 상품 | 표본 |
 |---|---|---:|---:|---|
-| Seasalt cornwall | 서버 | 46% | 152 | 차단 5 |
-| Sessun | 서버 | 95% | 2 | 차단 2 |
+| Reformation | 서버 | 62% | 304 | 차단 4 |
+| Whitestuff | 서버 | 95% | 43 | 차단 4 |
+| rouje | 서버 | 88% | 28 | 차단 3 · 정보없음 1 |
 
-## — 사이트가 혼용률을 안 적는 브랜드 (33)
+## ↩ 확장 → 서버 (1)
+
+서버 IP 로 잘 읽힌다. 확장이 붙들고 있으면 밤 시간만 쓴다 — 확장 목록에서 빼면
+그 시간이 정말 확장이 필요한 브랜드로 간다.
+
+| 브랜드 | 지금 담당 | 채움 | 빈 상품 | 표본 |
+|---|---|---:|---:|---|
+| Old Navy | 확장 | 94% | 42 | 규칙누락 1 · 성공 3 |
+
+## — 사이트가 혼용률을 안 적는 브랜드 (45)
 
 표본을 열어 봤는데 페이지 어디에도 소재 표기가 없었다. 아무리 다시 읽어도 안 나온다.
 엑셀에서는 '확인 필요' 가 아니라 '정보 없음' 으로 나가야 하는 대상이다.
 
 | 브랜드 | 담당 | 채움 | 빈 상품 | 확인한 상품 URL |
 |---|---|---:|---:|---|
-| Loft | 확장 | 5% | 583 | https://www.loft.com/new-arrivals/all-new-arrivals/catl00009/<br>https://www.loft.com/clothing/essential-shop/cat1340018/ |
-| Zara | 서버 | 0% | 421 | https://www.zara.com/us/en/asymmetric-knit-top-p02756032.html?v1=555528881<br>https://www.zara.com/us/en/flowy-v-neck-knit-top-p03471006.html?v1=562236633 |
-| Splendid | 서버 | 8% | 369 | https://splendid.com/products/violet-short-sleeve-top-copy-rf6w222<br>https://splendid.com/products/lainey-lace-trim-short-sleeve-tee |
-| Mint velvet | 서버 | 1% | 354 | https://mintvelvet.com/products/black-scoop-neck-layering-top<br>https://mintvelvet.com/products/green-cotton-ultimate-t-shirt |
-| Ann Taylor | 확장 | 49% | 200 | https://www.anntaylor.com/cat5310001<br>https://www.anntaylor.com/clothing/all-clothing/cat3630020/ |
-| rouje | 서버 | 40% | 180 | https://www.rouje.com/products/tarek-top-crochet-ecru<br>https://www.rouje.com/products/dolly-t-shirt-solid-red |
-| Scoth & soda | 서버 | 60% | 136 | https://scotchandsoda.com/products/basquiat-washed-artwork-t-shirt-u9a01301t_u137-eggnog<br>https://scotchandsoda.com/products/basquiat-breton-t-shirt-u9b01304t_u124-blue-white-stripe |
-| Stateside | 서버 | 61% | 124 | https://shopstateside.us/products/faux-fur-vest-in-tutu<br>https://shopstateside.us/products/softest-fleece-hood-pullover-in-ballet-pink |
-| Coldwatercreek | 헤드리스 | 39% | 123 | https://www.coldwatercreek.com/waffle-knit-button-front-tee/25757/<br>https://www.coldwatercreek.com/textured-knit-henley/19701/ |
-| Boden | 서버 | 58% | 123 | https://us.boden.com/products/women-clara-tie-neck-denim-top-dark-indigo-t2174den<br>https://us.boden.com/products/women-sienna-frill-cotton-shirt-embroidered-pink-maroon-check-t2165chk |
-| The white company | 확장 | 0% | 79 | https://www.thewhitecompany.com/uk/Clothing/c/holiday-shop<br>https://www.thewhitecompany.com/uk/magazine/home |
-| Prana | 서버 | 0% | 67 | https://www.prana.com/p/mountain-maven-denim-shirt/2163521.html?dwvar_2163521_color=Blue%20Denim<br>https://www.prana.com/p/everyday-daisy-crop-tee/2178941.html?dwvar_2178941_color=Black |
-| The upside | 확장 | 85% | 52 | https://www.theupside.com/active/all-in-one/dresses/<br>https://www.theupside.com/active/bottoms/leggings/ |
-| Nike | 헤드리스 | 92% | 36 | https://www.nike.com/t/revolution-8-mens-road-running-shoes-U0b8oy8S/HJ9198-122<br>https://www.nike.com/t/air-jordan-4-toro-mens-shoes-Aey77D4l/FQ8138-600 |
-| Tuckernuck | 서버 | 92% | 31 | https://tnuck.com/products/vibrant-stripe-boatneck-top<br>https://tnuck.com/products/cafe-check-button-front-wide-hem-top |
-| Project Social T | 서버 | 91% | 22 | https://www.projectsocialt.com/products/osper-ivory-textured-stripe-tee-ivory-navy<br>https://www.projectsocialt.com/products/zadie-ivory-striped-tee-ivory-navy |
-| Z Supply | 서버 | 92% | 21 | https://zsupplyclothing.com/products/rowe-scoop-tank-3-pack<br>https://zsupplyclothing.com/products/select-airy-tank-3-pack-1 |
-| Oasis | 서버 | 67% | 20 | https://www.oasisfashion.com/product/apricot-floral-cotton-broderie-anglaise-midi-dress_p-11a05601-d99a-41fc-8f0a-06e38a50de3f?colour=White<br>https://www.oasisfashion.com/product/apricot-paisley-crochet-maxi-dress_p-fa0c1a56-4f0c-4bfb-b094-29de8d04a253?colour=Pink |
-| Jigsaw | 서버 | 91% | 19 | https://www.jigsaw-online.com/products/cotton-slub-boxy-raglan-tee-navy<br>https://www.jigsaw-online.com/products/ribbed-henley-vest-brown |
-| Me+Em | 헤드리스 | 96% | 19 | https://www.meandem.com/us/luxe-boxy-t-shirt-cigaro-brown<br>https://www.meandem.com/us/luxe-boxy-t-shirt-navy |
-| Oysho | 확장 | 0% | 18 | https://www.oysho.com/gb/womens-sports-tank-tops-n4770<br>https://www.oysho.com/gb/short-sleeve-womens-t-shirts-n4766 |
-| Frame | 서버 | 91% | 16 | https://frame-store.com/products/relaxed-pocket-tee<br>https://frame-store.com/products/sothebys-sweatshirt |
-| English factory | 서버 | 94% | 13 | https://shopenglishfactory.com/products/stripe-sleeveless-t-shirt-jj2529t-new<br>https://shopenglishfactory.com/products/puff-sleeve-knit-top-jj2456t-brown |
-| Splits59 | 서버 | 90% | 11 | https://www.splits59.com/products/taylor-knit-polo-2<br>https://www.splits59.com/products/djuna-oversized-crop-jersey-tee-3 |
-| Bash | 서버 | 94% | 8 | https://ba-sh.com/fr/fr/p/top-salda-kaki-3667436122316.html<br>https://ba-sh.com/fr/fr/p/top-salda-ecru-3667436027574.html |
-| Sundry | 서버 | 98% | 7 | https://sundryclothing.com/products/gift-card<br>https://sundryclothing.com/products/softest-fleece-hoodie-in-signature-green |
-| ALC | 서버 | 99% | 5 | https://alcltd.com/products/joan-bra-top-ganache<br>https://alcltd.com/collections/tees-tanks/products/joan-bra-top-ganache |
-| Banana Republic | 확장 | 20% | 4 | https://br.attn.tv/p/ubl/landing-page<br>https://bananarepublic.gap.com/browse/product.do |
-| Massimo Dutti | 확장 | 0% | 4 | https://www.massimodutti.com/us/100-cotton-poplin-draped-dress-l06652511<br>https://www.massimodutti.com/us/flowing-blouse-with-tie-detail-l05166542 |
-| Eddie bauer | 서버 | 97% | 3 | https://www.eddiebauer.com/fr-ca/products/womens-departure-3-ls-shirt-21624297<br>https://www.eddiebauer.com/fr-ca/products/womens-guide-pant-23551062 |
-| Gap | 확장 | 0% | 2 | https://www.gap.com/browse/info.do<br>https://www.gap.com/browse/product.do |
-| La Ligne | 서버 | 99% | 2 | https://lalignenyc.com/products/molly-tee-white-cobalt |
-| Athleta | 확장 | 0% | 1 | https://athleta.gap.com/browse/product.do |
+| Everlane | 서버 | 75% | 118 | https://www.everlane.com/products/womens-retrack-barrel-sweatpant-heathered-grey<br>https://www.everlane.com/products/womens-retrack-jogger-heathered-grey |
+| Splendid | 서버 | 81% | 89 | https://splendid.com/products/louisa-lurex-stripe-long-sleeve<br>https://splendid.com/products/short-sleeve-paige-indigo-shirt |
+| Oysho | 확장 | 85% | 70 | https://www.oysho.com/gb/thermal-base-layer-seamless-rib-jacquard-tshirt-l37564842<br>https://www.oysho.com/gb/technical-semisheer-longsleeved-tshirt-l37596098 |
+| Stateside | 서버 | 86% | 48 | https://shopstateside.us/products/linen-shirt-in-poppy<br>https://shopstateside.us/products/supima-slub-jersey-long-sleeve-twist-boatneck-in-white |
+| Scoth & soda | 서버 | 88% | 47 | https://scotchandsoda.com/products/regular-fit-t-shirt-with-chest-artwork-u9a00812t-u634-barely-there<br>https://scotchandsoda.com/products/keyhole-sleeve-cotton-t-shirt-u9a01757t-u090-aluminum |
+| Abercrombie & Fitch | 확장 | 79% | 46 | https://www.abercrombie.com/shop/wd/p/bra-free-long-sleeve-scoop-neck-tee-63801824<br>https://www.abercrombie.com/shop/wd/p/bra-free-draped-open-back-top-63899402 |
+| Leset | 헤드리스 | 86% | 32 | https://leset.com/products/the-margo-2-pack-white<br>https://leset.com/products/margo2packwhiteblack |
+| Oasis | 서버 | 79% | 30 | https://www.oasisfashion.com/product/oasis-drape-jersey-cowl-back-bodysuit_baa13685?colour=black<br>https://www.oasisfashion.com/product/apricot-sparkle-mesh-maxi-dress_p-72752dff-2701-4833-9ffd-68ec19b0bf85?colour=Black |
+| CCC | 헤드리스 | 96% | 29 | https://www.crewclothing.co.uk/products/perfect-crew-cotton-slub-tee-in-blue<br>https://www.crewclothing.co.uk/products/perfect-crew-cotton-slub-tee-in-cherry-red |
+| Patagonia | 확장 | 86% | 27 | https://www.patagonia.com/product/womens-alpine-guide-pants-regular/83190.html<br>https://www.patagonia.com/do-not-sell-my-info.html |
+| Michael Stars | 서버 | 90% | 26 | https://www.michaelstars.com/products/amari-tank-ws001<br>https://www.michaelstars.com/products/illana-crochet-tank-top-cro008s |
+| Splits59 | 서버 | 85% | 26 | https://www.splits59.com/products/diana-french-terry-mock-neck-sweatshirt<br>https://www.splits59.com/products/ashby-rib-tank-with-piping-3 |
+| Boden | 서버 | 93% | 25 | https://us.boden.com/products/women-cotton-long-sleeve-t-shirt-ivory-navy-mid-stripe-t2381nav<br>https://us.boden.com/products/women-supersoft-slash-neck-t-shirt-green-tambourine-t2155bgr |
+| Jager | 서버 | 95% | 22 | https://www.marksandspencer.com/pure-cotton-striped-crew-neck-oversized-t-shirt/p/clp61270983?color=BROWNMIX#intid=pid_pg1pip48g2r10c2%7Cprodflag_Just%20Arrived<br>https://www.marksandspencer.com/relaxed-fit-crew-neck-side-split-top/p/clp61266967?color=NAVY#intid=pid_pg1pip39g2r1c1%7Cprodflag_Just%20Arrived |
+| Project Social T | 서버 | 93% | 22 | https://www.projectsocialt.com/products/osper-ivory-textured-stripe-tee-ivory-navy<br>https://www.projectsocialt.com/products/zadie-ivory-striped-tee-ivory-navy |
+| Phase eight | 서버 | 95% | 20 | https://www.phase-eight.com/row/product/novie-satin-shirt-10015590408.html<br>https://www.phase-eight.com/row/product/daphne-floral-frill-blouse-502149050.html |
+| Vanessa bruno | 서버 | 93% | 19 | https://www.vanessabruno.fr/the-gift-edit/the-gift-edit.html<br>https://www.vanessabruno.fr/sacs/jess.html |
+| Eddie bauer | 서버 | 93% | 16 | https://www.eddiebauer.com/products/eddie-bauer-sage-hoodie-with-accent-trim-sage-green<br>https://www.eddiebauer.com/products/wr-departure-crew-neck-tank-eb001073w |
+| Frame | 서버 | 94% | 15 | https://frame-store.com/products/the-rib-splay-top<br>https://frame-store.com/products/the-classic-tee |
+| Ann Taylor | 확장 | 96% | 14 | https://www.anntaylor.com/clothing/tops-and-blouses/cata000010/ruffle-smocked-top/844159.html<br>https://www.anntaylor.com/clothing/tops-and-blouses/cata000010/mock-neck-top/844110.html |
+| Monrow | 서버 | 94% | 14 | https://www.monrow.com/products/supersoft-zip-up-hoody-dark-heather<br>https://www.monrow.com/products/super-soft-crew-neck-sweatshirt-dark-heather |
+| Poetry | 헤드리스 | 95% | 14 | https://www.poetryfashion.co.uk/poekc/cardigans<br>https://www.poetryfashion.co.uk/poeke/sweaters |
+| Tuckernuck | 서버 | 96% | 14 | https://tnuck.com/products/french-blue-sleeveless-bessette-button-down<br>https://tnuck.com/products/black-sleeveless-bessette-button-down |
+| English factory | 서버 | 95% | 13 | https://shopenglishfactory.com/products/button-down-denim-shirt-ss1821t<br>https://shopenglishfactory.com/products/oversized-collared-shirt-1 |
+| Addison bay | 서버 | 92% | 11 | https://addisonbay.com/products/courtside-polo<br>https://addisonbay.com/products/active-mesh-scoop-neck-everyday-tank?variant=42357127118930 |
+| Bash | 서버 | 98% | 11 | https://ba-sh.com/us/skirts-shorts/<br>https://ba-sh.com/us/dresses/midi-dresses/ |
+| Wrap | 헤드리스 | 97% | 10 | https://www.wraplondon.com/swajt/jersey-tops<br>https://www.wraplondon.com/swakw/knitwear |
+| J.jill | 서버 | 91% | 8 | https://www.jjill.com/product/tapestry-printed-smocked-bodice-dress-331121s-1?color=DN2<br>https://www.jjill.com/product/pj-space-dyed-waffle-top?color=4YA |
+| Me+Em | 헤드리스 | 98% | 8 | https://www.meandem.com/us/luxe-boxy-t-shirt-cigaro-brown<br>https://www.meandem.com/us/luxe-boxy-t-shirt-navy |
+| Buck Mason | 서버 | 94% | 7 | https://www.buckmason.com/products/gift<br>https://www.buckmason.com/products/natural-sea-breeze-linen-coastline-cami |
+| Dickies | 서버 | 98% | 6 | https://www.dickies.com/products/dk-dynamix-mid-rise-straight-leg-drawstring-pant-dk130-nav<br>https://www.dickies.com/products/dk-dynamix-mid-rise-straight-leg-drawstring-pant-dk130-blk |
+| Massimo Dutti | 확장 | 99% | 6 | https://www.massimodutti.com/us/wool-blend-bomber-jacket-l06431733<br>https://www.massimodutti.com/us/fluid-drop-dangle-earrings-l04605863 |
+| Citizens of Humanity | 서버 | 97% | 5 | https://citizensofhumanity.com/products/savannah-cigarette-leather-pant-black<br>https://citizensofhumanity.com/products/jen-straight-leather-pant-black |
+| L.L bean | 확장 | 98% | 4 | https://www.llbean.com/llb/shop/21<br>https://www.llbean.com/llb/shop/505 |
+| La Ligne | 서버 | 99% | 4 | https://lalignenyc.com/products/suede-colby-pant-chocolate<br>https://lalignenyc.com/products/suede-colby-pant-navy |
+| The white company | 확장 | 95% | 4 | https://www.thewhitecompany.com/uk/Plush-Cord-Boxy-Henley-Top/p/A20911<br>https://www.thewhitecompany.com/uk/Ultimate-Leggings/p/LLCNG |
+| Beyond yoga | 서버 | 99% | 2 | https://beyondyoga.com/products/beyond-yoga-digital-gift-card |
+| Barbour | 헤드리스 | 99% | 2 | https://www.barbour.com/row/zadie-overshirt-LOS0099RE99.html<br>https://www.barbour.com/row/alix-overshirt-LOS0100MI11.html |
+| James Perse | 서버 | 100% | 2 | https://www.jamesperse.com/products/gift-card |
+| Sanctuary | 서버 | 100% | 2 | https://www.sanctuaryclothing.com/products/ekara-slim-wide-jean-30-inseam-emb-light<br>https://www.sanctuaryclothing.com/products/gift-card |
+| Sweaty betty | 헤드리스 | 100% | 2 | https://www.sweatybetty.com/us/content/gift-guide |
+| The Great | 서버 | 99% | 2 | https://thisisthegreat.com/products/great-gift-card |
+| Sessun | 서버 | 100% | 1 | https://en.sessun.com/catalogue/trousers/carlea-black.html |
+| Rag & bone | 서버 | 100% | 1 | https://www.rag-bone.com/p/sigrid-faux-suede-half-zip-sweater-RG8L26F6MWL_001.html |
+| Vince | 서버 | 100% | 1 | https://www.vince.com/product/mid-rise-ponte-jersey-slim-flare-pull-on-pant-V260622558.html |
 
-### 그중 확장이 시간을 쓰고 있는 브랜드 (9)
+### 그중 확장이 시간을 쓰고 있는 브랜드 (7)
 
 수집은 계속해야 하지만(빼면 상품이 낡는다) 혼용률 찾기에는 시간을 덜 써야 한다.
 
 | 브랜드 | 지금 담당 | 채움 | 빈 상품 | 표본 |
 |---|---|---:|---:|---|
-| Loft | 확장 | 5% | 583 | 정보없음 5 |
-| Ann Taylor | 확장 | 49% | 200 | 정보없음 5 |
-| The white company | 확장 | 0% | 79 | 정보없음 5 |
-| The upside | 확장 | 85% | 52 | 차단 1 · 정보없음 4 |
-| Oysho | 확장 | 0% | 18 | 정보없음 5 |
-| Banana Republic | 확장 | 20% | 4 | 정보없음 4 |
-| Massimo Dutti | 확장 | 0% | 4 | 정보없음 4 |
-| Gap | 확장 | 0% | 2 | 정보없음 2 |
-| Athleta | 확장 | 0% | 1 | 정보없음 1 |
+| Oysho | 확장 | 85% | 70 | 정보없음 4 |
+| Abercrombie & Fitch | 확장 | 79% | 46 | 정보없음 4 |
+| Patagonia | 확장 | 86% | 27 | 정보없음 4 |
+| Ann Taylor | 확장 | 96% | 14 | 정보없음 4 |
+| Massimo Dutti | 확장 | 99% | 6 | 정보없음 4 |
+| L.L bean | 확장 | 98% | 4 | 정보없음 4 |
+| The white company | 확장 | 95% | 4 | 정보없음 4 |
 
-## 🔧 규칙 보완 (61)
+## 🔧 규칙 보완 (45)
 
 페이지에 값이 있는데 못 뽑는다. 담당을 옮길 문제가 아니라 추출 규칙 문제다.
 
 | 브랜드 | 지금 담당 | 채움 | 빈 상품 | 표본 |
 |---|---|---:|---:|---|
-| Boldest | 헤드리스 | 9% | 185 | 규칙누락 4 · 정보없음 1 |
-| Dickies | 서버 | 43% | 172 | 정보없음 2 · 규칙누락 3 |
-| On | 헤드리스 | 50% | 71 | 규칙누락 5 |
-| Gestuz | 헤드리스 | 90% | 67 | 규칙누락 5 |
-| Poetry | 헤드리스 | 86% | 54 | 규칙누락 5 |
-| Rails | 서버 | 84% | 50 | 규칙누락 5 |
-| Leset | 헤드리스 | 81% | 38 | 규칙누락 5 |
-| Wrap | 헤드리스 | 92% | 36 | 규칙누락 5 |
-| Phase eight | 서버 | 92% | 31 | 정보없음 1 · 규칙누락 3 · 성공 1 |
-| Reformation | 서버 | 93% | 28 | 규칙누락 5 |
-| Cotton citizen | 서버 | 93% | 21 | 규칙누락 5 |
-| Good American | 서버 | 86% | 19 | 규칙누락 3 · 정보없음 2 |
-| Monsoon | 서버 | 44% | 18 | 규칙누락 5 |
-| CCC | 헤드리스 | 97% | 17 | 정보없음 2 · 규칙누락 3 |
-| Michael Stars | 서버 | 92% | 17 | 정보없음 2 · 규칙누락 3 |
-| Oak + Fort | 서버 | 95% | 17 | 규칙누락 3 · 정보없음 2 |
-| Bellerose | 서버 | 95% | 16 | 규칙누락 5 |
-| Sweaty betty | 헤드리스 | 95% | 16 | 규칙누락 5 |
-| Evereve | 서버 | 97% | 15 | 규칙누락 5 |
-| Vuori | 서버 | 93% | 15 | 규칙누락 3 · 차단 2 |
-| Monrow | 서버 | 93% | 14 | 규칙누락 4 · 정보없음 1 |
-| Cotton on | 헤드리스 | 97% | 13 | 규칙누락 5 |
-| Whitestuff | 서버 | 97% | 13 | 규칙누락 5 |
-| Addison bay | 서버 | 93% | 11 | 정보없음 2 · 규칙누락 3 |
-| Alo | 서버 | 94% | 11 | 규칙누락 5 |
-| Club monaco | 서버 | 90% | 11 | 규칙누락 5 |
-| Sanctuary | 서버 | 97% | 11 | 규칙누락 5 |
-| Faherty | 서버 | 95% | 10 | 정보없음 1 · 규칙누락 4 |
-| Outdoorvoices | 서버 | 92% | 10 | 규칙누락 5 |
-| Thread & supply | 서버 | 97% | 10 | 규칙누락 5 |
-| Vanessa bruno | 서버 | 89% | 10 | 규칙누락 5 |
-| Nylora | 서버 | 96% | 8 | 규칙누락 5 |
-| Mango | 확장 | 83% | 8 | 규칙누락 5 |
-| Ulla Johnson | 서버 | 97% | 8 | 규칙누락 5 |
-| WHBM | 서버 | 97% | 8 | 규칙누락 3 · 정보없음 2 |
-| Damson Madder | 서버 | 97% | 7 | 규칙누락 4 · 정보없음 1 |
-| Marine Layer | 서버 | 96% | 7 | 규칙누락 5 |
-| Spanx | 서버 | 93% | 7 | 규칙누락 5 |
-| J.jill | 서버 | 93% | 6 | 규칙누락 5 |
-| LNA | 서버 | 97% | 6 | 규칙누락 5 |
-| Chico's | 서버 | 99% | 5 | 규칙누락 5 |
-| Whistles | 서버 | 97% | 5 | 규칙누락 4 · 정보없음 1 |
-| Barbour | 헤드리스 | 98% | 4 | 규칙누락 4 |
-| Bassike | 서버 | 98% | 4 | 규칙누락 4 |
-| Jager | 서버 | 99% | 4 | 규칙누락 3 · 정보없음 1 |
-| Gymshark | 서버 | 98% | 4 | 차단 1 · 정보없음 1 · 규칙누락 2 |
-| Beyond yoga | 서버 | 99% | 3 | 규칙누락 2 · 정보없음 1 |
-| Greyson | 서버 | 95% | 3 | 규칙누락 3 |
-| Gerard darel | 헤드리스 | 99% | 3 | 정보없음 1 · 규칙누락 2 |
-| Varley | 서버 | 99% | 3 | 규칙누락 3 |
-| Citizens of Humanity | 서버 | 99% | 2 | 규칙누락 2 |
-| J.mclaughlin | 헤드리스 | 96% | 2 | 규칙누락 2 |
-| Rag & bone | 서버 | 99% | 2 | 규칙누락 2 |
-| Shopbop | 헤드리스 | 100% | 2 | 규칙누락 2 |
-| Veronica Beard | 서버 | 99% | 2 | 규칙누락 2 |
-| vineyardvines | 서버 | 99% | 2 | 규칙누락 2 |
-| Draper James | 서버 | 99% | 1 | 규칙누락 1 |
-| Frank & Eileen | 서버 | 100% | 1 | 규칙누락 1 |
-| Goldie | 서버 | 99% | 1 | 규칙누락 1 |
+| Loft | 확장 | 41% | 413 | 규칙누락 4 |
+| Coldwatercreek | 헤드리스 | 35% | 128 | 정보없음 1 · 규칙누락 3 |
+| Good American | 서버 | 89% | 74 | 규칙누락 4 |
+| Wilson | 확장 | 58% | 46 | 규칙누락 3 · 정보없음 1 |
+| J.mclaughlin | 헤드리스 | 92% | 45 | 규칙누락 4 |
+| Damson Madder | 서버 | 91% | 44 | 규칙누락 4 |
+| Rails | 서버 | 87% | 41 | 규칙누락 4 |
+| Cotton citizen | 서버 | 87% | 35 | 규칙누락 4 |
+| Nike | 헤드리스 | 94% | 33 | 규칙누락 3 · 성공 1 |
+| Club monaco | 서버 | 81% | 32 | 규칙누락 4 |
+| Gestuz | 헤드리스 | 97% | 23 | 규칙누락 4 |
+| Alo | 서버 | 93% | 17 | 규칙누락 4 |
+| Frank & Eileen | 서버 | 97% | 16 | 규칙누락 4 |
+| Varley | 서버 | 95% | 16 | 규칙누락 4 |
+| Sundry | 서버 | 95% | 15 | 규칙누락 3 · 정보없음 1 |
+| Spanx | 서버 | 83% | 14 | 규칙누락 3 · 정보없음 1 |
+| Mint velvet | 서버 | 97% | 13 | 규칙누락 4 |
+| Evereve | 서버 | 98% | 12 | 정보없음 1 · 규칙누락 3 |
+| Bassike | 서버 | 97% | 11 | 정보없음 1 · 규칙누락 3 |
+| Cotton on | 헤드리스 | 98% | 11 | 규칙누락 4 |
+| Xirena | 서버 | 97% | 11 | 규칙누락 4 |
+| Outdoorvoices | 서버 | 93% | 10 | 규칙누락 4 |
+| Draper James | 서버 | 95% | 9 | 규칙누락 3 · 정보없음 1 |
+| vineyardvines | 서버 | 99% | 9 | 규칙누락 4 |
+| Ulla Johnson | 서버 | 97% | 8 | 규칙누락 4 |
+| Carlhartt | 헤드리스 | 93% | 6 | 규칙누락 4 |
+| Gap | 확장 | 99% | 6 | 규칙누락 4 |
+| Ninety Percent | 서버 | 97% | 6 | 규칙누락 4 |
+| Whistles | 서버 | 98% | 6 | 정보없음 1 · 규칙누락 3 |
+| Bellerose | 서버 | 97% | 5 | 규칙누락 4 |
+| Faherty | 서버 | 98% | 5 | 정보없음 1 · 규칙누락 3 |
+| Z Supply | 서버 | 97% | 5 | 규칙누락 4 |
+| ALC | 서버 | 99% | 4 | 규칙누락 4 |
+| Apiece Apart | 헤드리스 | 97% | 3 | 규칙누락 3 |
+| Greyson | 서버 | 98% | 3 | 규칙누락 3 |
+| On | 헤드리스 | 99% | 3 | 규칙누락 2 · 정보없음 1 |
+| Veronica Beard | 서버 | 99% | 3 | 규칙누락 3 |
+| Gerard darel | 헤드리스 | 99% | 2 | 규칙누락 2 |
+| Hobbs | 서버 | 99% | 2 | 규칙누락 2 |
+| LNA | 서버 | 99% | 2 | 규칙누락 2 |
+| Monsoon | 서버 | 99% | 2 | 규칙누락 2 |
+| Thread & supply | 서버 | 99% | 2 | 규칙누락 2 |
+| Athleta | 확장 | 100% | 1 | 규칙누락 1 |
 | Lilla P | 서버 | 99% | 1 | 규칙누락 1 |
 | Velvet | 서버 | 100% | 1 | 규칙누락 1 |
 

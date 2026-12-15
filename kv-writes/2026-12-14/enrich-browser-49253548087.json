@@ -1,0 +1,13 @@
+{
+ "job": "enrich-browser",
+ "run": "49253548087",
+ "start": "2026-12-14T09:23:27.558Z",
+ "at": "2026-12-14T09:30:19.979Z",
+ "requests": 8,
+ "puts": 8,
+ "deletes": 0,
+ "same": 0,
+ "deferred": 0,
+ "failed": 0,
+ "day": "2026-12-14"
+}

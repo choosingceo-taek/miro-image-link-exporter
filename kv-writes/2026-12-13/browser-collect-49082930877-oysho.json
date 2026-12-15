@@ -1,0 +1,12 @@
+{
+ "job": "browser-collect",
+ "run": "49082930877",
+ "part": "oysho",
+ "start": "2026-12-13T07:40:10.980Z",
+ "at": "2026-12-13T08:20:03.696Z",
+ "requests": 1,
+ "puts": 1,
+ "deletes": 1,
+ "failed": 0,
+ "day": "2026-12-13"
+}

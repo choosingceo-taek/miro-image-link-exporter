@@ -1,95 +1,88 @@
-# 엑셀 4항목 채움률 (2026-11-29T01:20Z)
+# 엑셀 4항목 채움률 (2026-12-15T16:04Z)
 
 보드 스캐너 엑셀에 실제로 찍히는 값이다. 빈 칸은 '확인 필요'로 표시된다.
 
 | 항목 | 채움 | 비율 |
 |---|---:|---:|
-| 가격 | 39551/44955 | 88% |
-| 컬러 | 32054/44955 | 71% |
-| 사이즈 | 19837/44955 | 44% |
-| 혼용률 | 35567/44955 | 79% |
+| 가격 | 42153/46825 | 90% |
+| 컬러 | 37899/46825 | 81% |
+| 사이즈 | 20391/46825 | 44% |
+| 혼용률 | 41389/46825 | 88% |
 
-**가격·혼용률 모두 80% 이상인 브랜드 102개** (시연에 안전)
+**가격·혼용률 모두 80% 이상인 브랜드 109개** (시연에 안전)
 
 | 브랜드 | 상품 | 가격 | 컬러 | 사이즈 | 혼용률 |
 |---|---:|---:|---:|---:|---:|
-| CCC | 800 | 89% | 60% | 45% | 96% |
-| Good American | 685 | 100% | 100% | 100% | 89% |
-| Old Navy | 683 | 100% | 100% | 0% | 99% |
-| Whitestuff | 671 | 100% | 54% | 0% | 97% |
-| American Eagle | 659 | 100% | 100% | 0% | 100% |
-| Gestuz | 638 | 100% | 100% | 1% | 96% |
-| Bash | 633 | 100% | 98% | 0% | 98% |
-| Shopbop | 575 | 100% | 99% | 0% | 99% |
-| vineyardvines | 567 | 84% | 100% | 80% | 99% |
-| Nike | 554 | 99% | 97% | 97% | 94% |
-| Eileen fisher | 545 | 99% | 66% | 0% | 94% |
-| James Perse | 542 | 100% | 99% | 100% | 100% |
-| Nation LTD | 525 | 100% | 100% | 100% | 100% |
-| J.mclaughlin | 516 | 99% | 2% | 0% | 91% |
-| Banana Republic | 504 | 100% | 100% | 0% | 99% |
-| Evereve | 496 | 100% | 100% | 100% | 97% |
-| Cotton on | 483 | 100% | 98% | 0% | 99% |
-| Gap | 475 | 100% | 100% | 0% | 95% |
-| Frank & Eileen | 471 | 100% | 100% | 100% | 96% |
-| Me+Em | 459 | 100% | 100% | 0% | 99% |
-| Lands end | 446 | 86% | 5% | 0% | 86% |
-| Sanctuary | 427 | 100% | 100% | 100% | 100% |
-| Damson Madder | 423 | 100% | 100% | 100% | 99% |
-| ALC | 420 | 100% | 100% | 100% | 99% |
-| Mint velvet | 417 | 100% | 74% | 100% | 94% |
-| Sweaty betty | 416 | 100% | 100% | 0% | 100% |
-| Aerie | 415 | 99% | 100% | 0% | 100% |
-| Xirena | 407 | 100% | 100% | 100% | 98% |
-| Jager | 403 | 100% | 89% | 0% | 95% |
-| Athleta | 400 | 95% | 93% | 0% | 96% |
-| La Ligne | 399 | 92% | 100% | 89% | 99% |
-| Phase eight | 398 | 100% | 100% | 0% | 96% |
-| Scoth & soda | 398 | 100% | 99% | 93% | 96% |
-| Velvet | 395 | 100% | 86% | 100% | 100% |
-| Vince | 382 | 100% | 100% | 100% | 100% |
-| Jigsaw | 376 | 100% | 100% | 100% | 99% |
-| Tuckernuck | 376 | 100% | 100% | 100% | 96% |
-| Theory | 375 | 97% | 97% | 4% | 96% |
-| Wrap | 374 | 99% | 99% | 0% | 97% |
-| Veronica Beard | 371 | 98% | 100% | 98% | 98% |
+| CCC | 800 | 92% | 53% | 52% | 96% |
+| Whitestuff | 800 | 97% | 53% | 0% | 93% |
+| Bash | 718 | 100% | 100% | 0% | 98% |
+| vineyardvines | 706 | 85% | 98% | 80% | 98% |
+| Good American | 696 | 100% | 100% | 100% | 89% |
+| Old Navy | 685 | 98% | 93% | 0% | 94% |
+| Gestuz | 662 | 100% | 100% | 1% | 96% |
+| American Eagle | 631 | 100% | 100% | 0% | 100% |
+| Chico's | 603 | 98% | 97% | 0% | 93% |
+| Banana Republic | 582 | 99% | 100% | 0% | 100% |
+| Shopbop | 579 | 100% | 100% | 0% | 99% |
+| James Perse | 553 | 100% | 99% | 100% | 100% |
+| Eileen fisher | 551 | 99% | 97% | 0% | 95% |
+| Nike | 551 | 100% | 99% | 100% | 95% |
+| Nation LTD | 545 | 100% | 100% | 100% | 100% |
+| J.mclaughlin | 532 | 99% | 2% | 0% | 92% |
+| Cotton on | 528 | 100% | 91% | 0% | 90% |
+| Me+Em | 500 | 99% | 100% | 0% | 98% |
+| Zara | 498 | 100% | 100% | 0% | 100% |
+| Evereve | 487 | 100% | 100% | 100% | 98% |
+| Sweaty betty | 477 | 100% | 100% | 0% | 99% |
+| Gap | 464 | 97% | 100% | 0% | 97% |
+| Damson Madder | 463 | 100% | 99% | 82% | 96% |
+| Lands end | 448 | 96% | 98% | 0% | 97% |
+| Frank & Eileen | 444 | 100% | 100% | 100% | 96% |
+| ALC | 433 | 100% | 100% | 100% | 99% |
+| WHBM | 427 | 98% | 100% | 0% | 97% |
+| Sanctuary | 423 | 100% | 100% | 100% | 100% |
+| Aerie | 422 | 100% | 100% | 0% | 99% |
+| Jager | 402 | 100% | 89% | 0% | 97% |
+| Phase eight | 398 | 100% | 99% | 0% | 95% |
+| Scoth & soda | 396 | 100% | 99% | 92% | 93% |
+| Theory | 392 | 98% | 98% | 4% | 98% |
+| Mint velvet | 389 | 100% | 77% | 100% | 97% |
+| Jigsaw | 384 | 100% | 100% | 100% | 100% |
+| Velvet | 380 | 100% | 86% | 100% | 99% |
+| Athleta | 379 | 93% | 100% | 0% | 100% |
+| Splendid | 379 | 100% | 98% | 100% | 90% |
+| Wrap | 379 | 99% | 99% | 0% | 97% |
+| Tuckernuck | 378 | 100% | 98% | 98% | 95% |
 
-<details><summary>아직 부족한 브랜드 32개</summary>
+<details><summary>아직 부족한 브랜드 25개</summary>
 
 | 브랜드 | 그룹 | 상품 | 가격 | 컬러 | 사이즈 | 혼용률 |
 |---|---|---:|---:|---:|---:|---:|
-| Aritzia | extension | 800 | 63% | 1% | 0% | 63% |
-| Reformation | server | 800 | 35% | 38% | 0% | 35% |
-| H&M | extension | 744 | 100% | 1% | 0% | 0% |
-| Loft | extension | 676 | 0% | 43% | 0% | 38% |
-| Massimo Dutti | extension | 613 | 0% | 20% | 0% | 20% |
-| Chico's | extension | 585 | 98% | 4% | 0% | 4% |
-| Joules | extension | 542 | 64% | 7% | 0% | 7% |
-| Addidas | extension | 537 | 73% | 5% | 0% | 5% |
-| Zara | server | 499 | 100% | 49% | 0% | 49% |
-| Lululemon | extension | 489 | 5% | 5% | 5% | 4% |
-| Splendid | server | 478 | 100% | 94% | 100% | 67% |
-| Everlane | server | 477 | 100% | 63% | 100% | 74% |
-| &Other Stories | extension | 469 | 98% | 25% | 0% | 37% |
-| WHBM | extension | 463 | 98% | 0% | 0% | 0% |
-| Oysho | extension | 451 | 0% | 0% | 0% | 0% |
-| Fatface | extension | 421 | 65% | 9% | 0% | 9% |
-| Ann Taylor | extension | 381 | 4% | 95% | 3% | 93% |
-| Arket | extension | 278 | 94% | 51% | 50% | 51% |
-| Anthropologie | extension | 256 | 100% | 3% | 0% | 3% |
-| Abercrombie & Fitch | extension | 237 | 0% | 0% | 0% | 63% |
-| Sezane | extension | 204 | 0% | 1% | 0% | 0% |
-| Coldwatercreek | browser | 200 | 100% | 57% | 0% | 35% |
-| Free People | extension | 193 | 81% | 9% | 0% | 12% |
-| Barbour | browser | 171 | 0% | 9% | 0% | 99% |
-| Patagonia | extension | 168 | 0% | 4% | 0% | 4% |
-| The upside | browser | 167 | 36% | 63% | 0% | 98% |
-| Garnet hill | extension | 108 | 99% | 0% | 0% | 2% |
-| Mango | extension | 92 | 1% | 0% | 0% | 55% |
-| FP Movement | extension | 74 | 81% | 11% | 0% | 32% |
-| The white company | extension | 67 | 85% | 0% | 0% | 0% |
-| Paige | extension | 60 | 92% | 98% | 0% | 55% |
-| Wilson | extension | 54 | 83% | 74% | 76% | 52% |
+| Reformation | server | 800 | 35% | 75% | 0% | 63% |
+| Mango | extension | 750 | 25% | 0% | 0% | 91% |
+| H&M | extension | 745 | 100% | 1% | 0% | 0% |
+| Massimo Dutti | extension | 716 | 16% | 99% | 16% | 99% |
+| Anthropologie | extension | 706 | 100% | 35% | 0% | 34% |
+| Loft | extension | 687 | 12% | 44% | 12% | 42% |
+| Free People | extension | 625 | 100% | 48% | 0% | 48% |
+| Aritzia | extension | 520 | 78% | 1% | 0% | 76% |
+| Addidas | extension | 516 | 69% | 51% | 1% | 46% |
+| Oysho | extension | 484 | 15% | 85% | 0% | 85% |
+| Everlane | server | 477 | 100% | 64% | 100% | 75% |
+| FP Movement | extension | 409 | 96% | 56% | 0% | 57% |
+| Fatface | extension | 397 | 81% | 63% | 52% | 61% |
+| Arket | extension | 393 | 97% | 63% | 57% | 62% |
+| Ann Taylor | extension | 380 | 7% | 98% | 7% | 95% |
+| &Other Stories | extension | 346 | 99% | 48% | 0% | 45% |
+| Lululemon | extension | 305 | 6% | 98% | 6% | 95% |
+| Joules | extension | 292 | 83% | 60% | 57% | 60% |
+| Abercrombie & Fitch | extension | 212 | 0% | 0% | 0% | 81% |
+| Coldwatercreek | browser | 197 | 100% | 62% | 0% | 37% |
+| The upside | browser | 170 | 50% | 71% | 0% | 99% |
+| Barbour | browser | 169 | 0% | 10% | 0% | 99% |
+| Garnet hill | extension | 125 | 100% | 0% | 0% | 49% |
+| Oasis | server | 123 | 100% | 100% | 0% | 76% |
+| Wilson | extension | 109 | 92% | 83% | 88% | 58% |
 
 </details>
 
@@ -102,42 +95,42 @@
 
 <details><summary>정상 36개</summary>
 
-- Prana — 11시간 전 · 106개
-- WHBM — 11시간 전 · 463개
-- Chico's — 11시간 전 · 585개
-- Fatface — 11시간 전 · 421개
-- Free People — 11시간 전 · 193개
-- Theory — 11시간 전 · 375개
-- Madewell — 11시간 전 · 75개
-- Ann Taylor — 11시간 전 · 381개
-- Loft — 11시간 전 · 676개
-- The white company — 11시간 전 · 67개
-- Massimo Dutti — 11시간 전 · 613개
-- Sezane — 11시간 전 · 204개
-- Garnet hill — 11시간 전 · 108개
-- Anthropologie — 10시간 전 · 256개
-- Paige — 10시간 전 · 60개
-- Eileen fisher — 10시간 전 · 545개
-- Lululemon — 10시간 전 · 489개
-- Abercrombie & Fitch — 10시간 전 · 237개
-- Mango — 10시간 전 · 92개
-- Joules — 10시간 전 · 542개
-- Lands end — 10시간 전 · 446개
-- Aritzia — 10시간 전 · 800개
-- FP Movement — 10시간 전 · 74개
-- Arket — 10시간 전 · 278개
-- &Other Stories — 10시간 전 · 469개
-- Patagonia — 10시간 전 · 168개
-- Addidas — 10시간 전 · 537개
-- Wilson — 10시간 전 · 54개
-- L.L bean — 1시간 전 · 228개
-- H&M — 1시간 전 · 744개
-- Seasalt cornwall — 1시간 전 · 266개
-- Gap — 1시간 전 · 475개
-- Old Navy — 1시간 전 · 683개
-- Athleta — 1시간 전 · 400개
-- Banana Republic — 1시간 전 · 504개
-- Oysho — 1시간 전 · 451개
+- Massimo Dutti — 24시간 전 · 716개
+- Prana — 24시간 전 · 104개
+- Ann Taylor — 24시간 전 · 380개
+- The white company — 24시간 전 · 84개
+- Paige — 24시간 전 · 293개
+- Eileen fisher — 23시간 전 · 551개
+- Gap — 23시간 전 · 464개
+- Old Navy — 23시간 전 · 685개
+- Athleta — 23시간 전 · 379개
+- Banana Republic — 23시간 전 · 582개
+- H&M — 23시간 전 · 745개
+- Lands end — 2시간 전 · 448개
+- Abercrombie & Fitch — 2시간 전 · 212개
+- Aritzia — 2시간 전 · 520개
+- Seasalt cornwall — 2시간 전 · 293개
+- Mango — 2시간 전 · 750개
+- FP Movement — 1시간 전 · 409개
+- WHBM — 1시간 전 · 427개
+- Fatface — 1시간 전 · 397개
+- Sezane — 1시간 전 · 158개
+- Garnet hill — 1시간 전 · 125개
+- Chico's — 1시간 전 · 603개
+- Anthropologie — 1시간 전 · 706개
+- Oysho — 1시간 전 · 484개
+- Lululemon — 1시간 전 · 305개
+- Joules — 1시간 전 · 292개
+- Patagonia — 1시간 전 · 199개
+- Addidas — 0시간 전 · 516개
+- Free People — 0시간 전 · 625개
+- Theory — 0시간 전 · 392개
+- L.L bean — 0시간 전 · 230개
+- Madewell — 0시간 전 · 103개
+- Arket — 0시간 전 · 393개
+- &Other Stories — 0시간 전 · 346개
+- Loft — 0시간 전 · 687개
+- Wilson — 0시간 전 · 109개
 
 </details>
 
@@ -148,127 +141,130 @@
 
 야간 보강(enrich-comp)과 크롬 확장 1.7 이 미리 채운다 — 스캔 때 사이트 접속 없음.
 
-- 전체 35567/44955개 (79%) · 미완 브랜드 115개
+- 전체 41389/46825개 (88%) · 미완 브랜드 118개
 
 <details><summary>브랜드별 진행도</summary>
 
 | 브랜드 | 그룹 | 보유/전체 |
 |---|---|---:|
-| H&M | extension | 0/744 (0%) |
-| WHBM | extension | 0/463 (0%) |
-| Oysho | extension | 0/451 (0%) |
-| Sezane | extension | 1/204 (0%) |
-| The white company | extension | 0/67 (0%) |
-| Garnet hill | extension | 2/108 (2%) |
-| Anthropologie | extension | 7/256 (3%) |
-| Chico's | extension | 25/585 (4%) |
-| Lululemon | extension | 20/489 (4%) |
-| Patagonia | extension | 7/168 (4%) |
-| Addidas | extension | 25/537 (5%) |
-| Joules | extension | 37/542 (7%) |
-| Fatface | extension | 38/421 (9%) |
-| Free People | extension | 24/193 (12%) |
-| Massimo Dutti | extension | 121/613 (20%) |
-| FP Movement | extension | 24/74 (32%) |
-| Reformation | server | 281/800 (35%) |
-| Coldwatercreek | browser | 69/200 (35%) |
-| &Other Stories | extension | 175/469 (37%) |
-| Loft | extension | 256/676 (38%) |
-| Zara | server | 246/499 (49%) |
-| Arket | extension | 141/278 (51%) |
-| Wilson | extension | 28/54 (52%) |
-| Mango | extension | 51/92 (55%) |
-| Paige | extension | 33/60 (55%) |
-| Aritzia | extension | 502/800 (63%) |
-| Abercrombie & Fitch | extension | 150/237 (63%) |
-| Splendid | server | 319/478 (67%) |
-| Everlane | server | 353/477 (74%) |
-| Club monaco | server | 140/171 (82%) |
-| Spanx | server | 103/123 (84%) |
-| Stateside | server | 299/350 (85%) |
-| Lands end | extension | 383/446 (86%) |
-| Rails | server | 260/303 (86%) |
-| Leset | browser | 196/229 (86%) |
-| Cotton citizen | server | 180/207 (87%) |
-| Splits59 | server | 152/174 (87%) |
-| Prana | extension | 93/106 (88%) |
-| Good American | server | 613/685 (89%) |
-| rouje | server | 210/237 (89%) |
-| Madewell | extension | 67/75 (89%) |
-| Michael Stars | server | 225/251 (90%) |
-| J.mclaughlin | browser | 471/516 (91%) |
-| Alo | server | 231/252 (92%) |
-| J crew | browser | 190/207 (92%) |
-| Addison bay | server | 130/141 (92%) |
-| Carlhartt | browser | 81/88 (92%) |
-| Ann Taylor | extension | 353/381 (93%) |
-| Project Social T | server | 277/299 (93%) |
-| Vanessa bruno | server | 240/257 (93%) |
-| Eddie bauer | server | 210/226 (93%) |
-| Monrow | server | 204/219 (93%) |
-| Oasis | server | 161/174 (93%) |
-| Outdoorvoices | server | 117/126 (93%) |
-| Buck Mason | server | 113/121 (93%) |
-| Nike | browser | 518/554 (94%) |
-| Eileen fisher | extension | 515/545 (94%) |
-| Mint velvet | server | 392/417 (94%) |
-| Bassike | server | 339/359 (94%) |
-| Gap | extension | 452/475 (95%) |
-| Jager | server | 384/403 (95%) |
-| Boden | server | 343/362 (95%) |
-| Sundry | server | 273/287 (95%) |
-| English factory | server | 259/272 (95%) |
-| Frame | server | 229/242 (95%) |
-| Draper James | server | 189/198 (95%) |
-| Marine Layer | server | 178/187 (95%) |
-| CCC | browser | 771/800 (96%) |
-| Gestuz | browser | 614/638 (96%) |
-| Frank & Eileen | server | 453/471 (96%) |
-| Athleta | extension | 382/400 (96%) |
-| Phase eight | server | 381/398 (96%) |
-| Scoth & soda | server | 382/398 (96%) |
-| Tuckernuck | server | 360/376 (96%) |
-| Theory | extension | 361/375 (96%) |
-| Varley | server | 273/285 (96%) |
-| Bellerose | server | 237/247 (96%) |
-| Whitestuff | server | 654/671 (97%) |
-| Evereve | server | 483/496 (97%) |
-| Wrap | browser | 364/374 (97%) |
-| Ulla Johnson | server | 301/311 (97%) |
+| H&M | extension | 0/745 (0%) |
+| Anthropologie | extension | 243/706 (34%) |
+| Coldwatercreek | browser | 72/197 (37%) |
+| Loft | extension | 290/687 (42%) |
+| &Other Stories | extension | 157/346 (45%) |
+| Addidas | extension | 236/516 (46%) |
+| Free People | extension | 297/625 (48%) |
+| Garnet hill | extension | 61/125 (49%) |
+| FP Movement | extension | 234/409 (57%) |
+| Wilson | extension | 63/109 (58%) |
+| Joules | extension | 174/292 (60%) |
+| Fatface | extension | 242/397 (61%) |
+| Arket | extension | 245/393 (62%) |
+| Reformation | server | 506/800 (63%) |
+| Everlane | server | 358/477 (75%) |
+| Aritzia | extension | 395/520 (76%) |
+| Oasis | server | 94/123 (76%) |
+| Abercrombie & Fitch | extension | 171/212 (81%) |
+| Club monaco | server | 144/176 (82%) |
+| Splits59 | server | 135/164 (82%) |
+| Spanx | server | 69/83 (83%) |
+| Oysho | extension | 409/484 (85%) |
+| Stateside | server | 300/349 (86%) |
+| Rails | server | 259/300 (86%) |
+| Leset | browser | 205/237 (86%) |
+| Patagonia | extension | 172/199 (86%) |
+| Cotton citizen | server | 230/265 (87%) |
+| rouje | server | 198/226 (88%) |
+| J.jill | server | 75/85 (88%) |
+| Good American | server | 622/696 (89%) |
+| Cotton on | browser | 475/528 (90%) |
+| Splendid | server | 340/379 (90%) |
+| Michael Stars | server | 222/248 (90%) |
+| Mango | extension | 682/750 (91%) |
+| J.mclaughlin | browser | 487/532 (92%) |
+| Addison bay | server | 127/138 (92%) |
+| Prana | extension | 96/104 (92%) |
+| Whitestuff | server | 747/800 (93%) |
+| Chico's | extension | 562/603 (93%) |
+| Scoth & soda | server | 367/396 (93%) |
+| Project Social T | server | 279/300 (93%) |
+| Vanessa bruno | server | 262/282 (93%) |
+| Outdoorvoices | server | 120/129 (93%) |
+| Carlhartt | browser | 81/87 (93%) |
+| Old Navy | extension | 641/685 (94%) |
+| Frame | server | 231/246 (94%) |
+| Monrow | server | 204/218 (94%) |
+| Marine Layer | server | 186/198 (94%) |
+| Buck Mason | server | 108/115 (94%) |
+| Eileen fisher | extension | 523/551 (95%) |
+| Nike | browser | 526/551 (95%) |
+| Phase eight | server | 379/398 (95%) |
+| Ann Taylor | extension | 362/380 (95%) |
+| Tuckernuck | server | 360/378 (95%) |
+| Boden | server | 351/371 (95%) |
+| Lululemon | extension | 289/305 (95%) |
+| Varley | server | 283/299 (95%) |
+| Sundry | server | 265/280 (95%) |
+| English factory | server | 265/278 (95%) |
+| Alo | server | 241/254 (95%) |
+| Draper James | server | 183/192 (95%) |
+| Madewell | extension | 98/103 (95%) |
+| The white company | extension | 80/84 (95%) |
+| CCC | browser | 765/800 (96%) |
+| Gestuz | browser | 638/662 (96%) |
+| Damson Madder | server | 445/463 (96%) |
+| Frank & Eileen | server | 425/444 (96%) |
+| J crew | browser | 220/229 (96%) |
+| Gap | extension | 451/464 (97%) |
+| Lands end | extension | 435/448 (97%) |
+| WHBM | extension | 413/427 (97%) |
+| Jager | server | 388/402 (97%) |
+| Mint velvet | server | 376/389 (97%) |
+| Wrap | browser | 369/379 (97%) |
+| Xirena | server | 361/372 (97%) |
+| Bassike | server | 349/358 (97%) |
 | Poetry | browser | 295/303 (97%) |
-| Whistles | server | 214/221 (97%) |
-| Apiece Apart | browser | 99/102 (97%) |
-| J.jill | server | 89/92 (97%) |
-| Bash | server | 618/633 (98%) |
-| Xirena | server | 397/407 (98%) |
-| Veronica Beard | server | 365/371 (98%) |
-| Seasalt cornwall | extension | 260/266 (98%) |
-| Z Supply | server | 247/251 (98%) |
-| Faherty | server | 245/250 (98%) |
-| L.L bean | extension | 224/228 (98%) |
-| Citizens of Humanity | server | 167/171 (98%) |
-| The upside | browser | 163/167 (98%) |
-| Greyson | server | 125/128 (98%) |
-| Old Navy | extension | 678/683 (99%) |
-| Shopbop | browser | 571/575 (99%) |
-| vineyardvines | server | 562/567 (99%) |
-| Banana Republic | extension | 498/504 (99%) |
-| Cotton on | browser | 477/483 (99%) |
-| Me+Em | browser | 453/459 (99%) |
-| Damson Madder | server | 420/423 (99%) |
-| ALC | server | 415/420 (99%) |
-| La Ligne | server | 396/399 (99%) |
-| Jigsaw | server | 371/376 (99%) |
+| Ulla Johnson | server | 290/298 (97%) |
+| L.L bean | extension | 224/230 (97%) |
+| Bellerose | server | 178/184 (97%) |
+| Ninety Percent | server | 169/175 (97%) |
+| Citizens of Humanity | server | 168/173 (97%) |
+| Eddie bauer | server | 124/128 (97%) |
+| Apiece Apart | browser | 87/90 (97%) |
+| Bash | server | 707/718 (98%) |
+| vineyardvines | server | 689/706 (98%) |
+| Me+Em | browser | 491/500 (98%) |
+| Evereve | server | 475/487 (98%) |
+| Theory | extension | 385/392 (98%) |
+| Veronica Beard | server | 330/336 (98%) |
+| Seasalt cornwall | extension | 288/293 (98%) |
+| La Ligne | server | 274/281 (98%) |
+| Dickies | server | 265/270 (98%) |
+| Whistles | server | 255/260 (98%) |
+| Z Supply | server | 199/204 (98%) |
+| Sezane | extension | 155/158 (98%) |
+| Greyson | server | 127/130 (98%) |
+| Massimo Dutti | extension | 710/716 (99%) |
+| Shopbop | browser | 576/579 (99%) |
+| Sweaty betty | browser | 474/477 (99%) |
+| ALC | server | 429/433 (99%) |
+| Aerie | browser | 418/422 (99%) |
+| Velvet | server | 377/380 (99%) |
 | Thread & supply | server | 348/350 (99%) |
-| LNA | server | 274/276 (99%) |
-| Gymshark | server | 257/259 (99%) |
-| Beyond yoga | server | 242/245 (99%) |
-| The Great | server | 243/245 (99%) |
-| On | browser | 229/232 (99%) |
-| Lilla P | server | 175/176 (99%) |
-| Barbour | browser | 169/171 (99%) |
-| Ninety Percent | server | 155/157 (99%) |
-| Gerard darel | browser | 136/138 (99%) |
+| Hobbs | server | 347/349 (99%) |
+| Faherty | server | 342/347 (99%) |
+| LNA | server | 295/297 (99%) |
+| Gymshark | server | 273/275 (99%) |
+| Beyond yoga | server | 254/256 (99%) |
+| The Great | server | 241/243 (99%) |
+| On | browser | 237/240 (99%) |
+| Rag & bone | server | 228/231 (99%) |
+| Monsoon | server | 224/226 (99%) |
+| Sessun | server | 218/220 (99%) |
+| Lilla P | server | 174/175 (99%) |
+| The upside | browser | 168/170 (99%) |
+| Barbour | browser | 167/169 (99%) |
+| Gerard darel | browser | 140/142 (99%) |
 
 </details>
 
@@ -280,42 +276,33 @@
 목록 카드 텍스트에서 통화기호로 뽑습니다. 통화 표기가 다르거나(zł·kr 등) 가격을
 이미지·지연로딩으로 그리는 사이트는 빈칸이 되고, 엑셀 '가격' 열도 비게 됩니다.
 
-- 전체 134개 브랜드 · ❌ 거의 없음 10개 · ⚠ 일부만 15개
+- 전체 134개 브랜드 · ❌ 거의 없음 7개 · ⚠ 일부만 9개
 
 ## ❌ 가격이 거의 안 잡히는 브랜드 (20% 미만)
 
 | 브랜드 | 그룹 | 가격있음/전체 |
 |---|---|---:|
-| Loft | extension | 1/676 (0%) |
-| Massimo Dutti | extension | 0/613 (0%) |
-| Oysho | extension | 0/451 (0%) |
-| Abercrombie & Fitch | extension | 0/237 (0%) |
-| Sezane | extension | 0/204 (0%) |
-| Barbour | browser | 0/171 (0%) |
-| Patagonia | extension | 0/168 (0%) |
-| Mango | extension | 1/92 (1%) |
-| Ann Taylor | extension | 15/381 (4%) |
-| Lululemon | extension | 23/489 (5%) |
+| Abercrombie & Fitch | extension | 0/212 (0%) |
+| Barbour | browser | 0/169 (0%) |
+| Lululemon | extension | 19/305 (6%) |
+| Ann Taylor | extension | 26/380 (7%) |
+| Loft | extension | 84/687 (12%) |
+| Oysho | extension | 73/484 (15%) |
+| Massimo Dutti | extension | 117/716 (16%) |
 
 ## ⚠ 일부만 잡히는 브랜드 (20~90%)
 
 | 브랜드 | 그룹 | 가격있음/전체 | 예시 |
 |---|---|---:|---|
-| Reformation | server | 276/800 (35%) | $163.50 |
-| The upside | browser | 60/167 (36%) |  |
-| Aritzia | extension | 504/800 (63%) | $50 |
-| Joules | extension | 348/542 (64%) | £45 |
-| Fatface | extension | 275/421 (65%) | £69 |
-| Addidas | extension | 390/537 (73%) | $80 |
-| Free People | extension | 156/193 (81%) | $38.00 |
-| Madewell | extension | 61/75 (81%) | $100 |
-| FP Movement | extension | 60/74 (81%) | $48.00 |
-| Wilson | extension | 45/54 (83%) | $15 |
-| vineyardvines | server | 477/567 (84%) | $55.00 |
-| Gymshark | server | 221/259 (85%) | $39 |
-| The white company | extension | 57/67 (85%) | £56.00 |
-| Lands end | extension | 382/446 (86%) |  |
-| CCC | browser | 712/800 (89%) |  |
+| Mango | extension | 190/750 (25%) | $ 69.99 |
+| Reformation | server | 280/800 (35%) | $198.00 |
+| The upside | browser | 85/170 (50%) |  |
+| Addidas | extension | 354/516 (69%) | $35 |
+| Aritzia | extension | 404/520 (78%) |  |
+| Fatface | extension | 321/397 (81%) | £49.50 |
+| Joules | extension | 243/292 (83%) | £39 |
+| vineyardvines | server | 598/706 (85%) | $128.00 |
+| Patagonia | extension | 169/199 (85%) |  |
 
 
 ---
@@ -325,49 +312,43 @@
 상품을 **한 개도** 주지 못한 주소입니다. 브랜드 사이트에서 개편·삭제됐을 가능성이 큽니다.
 대체 주소를 찾으면 `카테고리 URL 수정` 워크플로로 갈아끼우세요.
 
-- 대상 5개 브랜드 · URL 5개
+- 대상 6개 브랜드 · URL 6개
 
-## Arket (extension) — 현재 278개 저장
-
-- https://www.arket.com/en-ww/women/clothing/tops/
-
-## Fatface (extension) — 현재 421개 저장
+## Fatface (extension) — 현재 397개 저장
 
 - https://www.fatface.com/shop/womens/clothing/tops/t-shirts
 
-## Lucky Brand (browser) — 현재 147개 저장
+## Joules (extension) — 현재 292개 저장
+
+- https://www.joules.com/shop/womens/clothing/shirts-and-blouses
+
+## Lucky Brand (browser) — 현재 144개 저장
 
 - https://www.luckybrand.com/women/clothing/shirts/blouses
 
-## Madewell (extension) — 현재 75개 저장
+## Seasalt cornwall (extension) — 현재 293개 저장
 
-- https://www.madewell.com/womens/clothing/dresses/
+- https://www.seasaltcornwall.com/clothing/shirts-blouses
 
-## The white company (extension) — 현재 67개 저장
+## &Other Stories (extension) — 현재 346개 저장
+
+- https://www.stories.com/en-us/clothing/tops/sweatshirts-hoodies/
+
+## The white company (extension) — 현재 84개 저장
 
 - https://www.thewhitecompany.com/uk/Clothing/View-All-Clothing/Tops/c/tops-and-t-shirts
 
 
 ---
 
-# 저장 카탈로그 점검 — 상품이 아닌 항목 (2026-11-29T01:20Z)
+# 저장 카탈로그 점검 — 상품이 아닌 항목 (2026-12-15T16:04Z)
 
-- 카탈로그 134개 · 상품 44955개 검사 · **문제 항목 37개**
-- 문제가 있는 브랜드 23개
+- 카탈로그 134개 · 상품 46825개 검사 · **문제 항목 27개**
+- 문제가 있는 브랜드 19개
 
 > 출처는 item.src 가 있으면 그대로, 없으면 경로를 카테고리 링크와 대조해 추정한 값입니다.
 
-## Aritzia — 5/800개 (extension)
-
-- **4개** · https://www.aritzia.com/us/en/clothing/tops
-  - [배너 문구가 상품명] tops · sale — https://www.aritzia.com/intl/en/sale
-  - [배너 문구가 상품명] tops · discover — https://www.aritzia.com/intl/en/discover
-  - [배너 문구가 상품명] tops · all gifts — https://www.aritzia.com/intl/en/gifts/all-gifts
-  - [배너 문구가 상품명] tops · back to school — https://www.aritzia.com/intl/en/shop-by/back-to-school
-- **1개** · https://www.aritzia.com/us/en/clothing/dresses-3
-  - [배너 문구가 상품명] dresses · All Dresses — https://www.aritzia.com/intl/en/clothing/dresses
-
-## Sanctuary — 5/427개 (server)
+## Sanctuary — 5/423개 (server)
 
 - **4개** · (출처 불명)
   - [상품 페이지가 아닌 경로] sweatshirts · Gift Card — https://www.sanctuaryclothing.com/products/gift-card
@@ -377,114 +358,97 @@
 - **1개** · https://www.sanctuaryclothing.com/collections/dress
   - [배너 문구가 상품명] dresses · More The Better Halter Dress Navy Blazer — https://www.sanctuaryclothing.com/collections/dress/products/more-the-better-halter-dress-navy-blazer
 
-## Sezane — 4/204개 (extension)
+## Sweaty betty — 4/477개 (browser)
 
-- **4개** · https://www.sezane.com/us-en/collection/t-shirts-sweatshirts-marinieres
-  - [배너 문구가 상품명] tops · NEW IN — https://www.sezane.com/us-en/new-in
-  - [배너 문구가 상품명] tops · GIFT GUIDE — https://www.sezane.com/us-en/gift-guide
-  - [배너 문구가 상품명] tops · New in — https://www.sezane.com/us-en/petit-sezane/enfant/kids-petit-sezane
-  - [배너 문구가 상품명] tops · GIFT GUIDE — https://www.sezane.com/us-en/octobre-editions/Gift-Guide
-
-## Sweaty betty — 3/416개 (browser)
-
-- **2개** · https://www.sweatybetty.com/us/shop/bottoms
+- **3개** · https://www.sweatybetty.com/us/shop/bottoms
+  - [배너 문구가 상품명] pants · explore more adjustable cuff wide leg pants SB04728 AutumnBrown.html — https://www.sweatybetty.com/us/shop/bottoms/pants/explore-more-adjustable-cuff-wide-leg-pants-SB04728_AutumnBrown.html
   - [배너 문구가 상품명] pants · explore more adjustable cuff wide leg pants SB04728 StrataBeige.html — https://www.sweatybetty.com/us/shop/bottoms/pants/explore-more-adjustable-cuff-wide-leg-pants-SB04728_StrataBeige.html
   - [배너 문구가 상품명] pants · explore more adjustable cuff wide leg pants SB04728 BrackenGreen.html — https://www.sweatybetty.com/us/shop/bottoms/pants/explore-more-adjustable-cuff-wide-leg-pants-SB04728_BrackenGreen.html
 - **1개** · https://www.sweatybetty.com/us/shop/tops
   - [배너 문구가 상품명] tops · gift guide — https://www.sweatybetty.com/us/content/gift-guide
 
-## Madewell — 2/75개 (extension)
+## Wrap — 2/379개 (browser)
 
-- **2개** · https://www.madewell.com/womens/clothing/tees/
-  - [배너 문구가 상품명] tops · gift guide — https://www.madewell.com/kr/womens/gift-guide/
-  - [배너 문구가 상품명] tops · gift guide — https://www.madewell.com/kr/mens/gift-guide/
+- **2개** · https://www.wraplondon.com/subcats/SWAKW/knitwear/index.htm
+  - [최상위 경로(랜딩 페이지로 보임)] tops · Garnet — https://www.wraplondon.com/TA63.html
+  - [최상위 경로(랜딩 페이지로 보임)] tops · Light fawn — https://www.wraplondon.com/ZN89.html
 
-## Ann Taylor — 1/381개 (extension)
+## Ann Taylor — 1/380개 (extension)
 
 - **1개** · https://www.anntaylor.com/clothing/tops-and-blouses/cata000010/
   - [최상위 경로(랜딩 페이지로 보임)] tops · points icon — https://www.anntaylor.com/stylerewards
 
-## Buck Mason — 1/121개 (server)
+## Aritzia — 1/520개 (extension)
+
+- **1개** · https://www.aritzia.com/us/en/clothing/dresses-3
+  - [배너 문구가 상품명] dresses · All Dresses — https://www.aritzia.com/intl/en/clothing/dresses
+
+## Buck Mason — 1/115개 (server)
 
 - **1개** · (출처 불명)
   - [배너 문구가 상품명] sweatshirts · Gift — https://www.buckmason.com/products/gift
 
-## Damson Madder — 1/423개 (server)
+## Damson Madder — 1/463개 (server)
 
 - **1개** · (출처 불명)
   - [배너 문구가 상품명] sweatshirts · Gift Card — https://damsonmadder.com/en-us/products/damson-madder-gift-card
 
-## Faherty — 1/250개 (server)
+## Faherty — 1/347개 (server)
 
 - **1개** · (출처 불명)
   - [배너 문구가 상품명] sweatshirts · Gift Card — https://fahertybrand.com/products/copy-of-faherty-e-gift-card-good-vibes-for-all
 
-## Frame — 1/242개 (server)
+## Frame — 1/246개 (server)
 
 - **1개** · https://frame-store.com/collections/pants-women
   - [배너 문구가 상품명] pants · Shop The Low Trouser — https://frame-store.com/collections/pants-women/products/the-low-trouser-wp27wpa030-blk
 
-## FP Movement — 1/74개 (extension)
-
-- **1개** · https://www.freepeople.com/fpmovement/workout-tops/
-  - [배너 문구가 상품명] tops · Download on the App Store — https://itunes.apple.com/us/app/free-people/id659532790
-
-## Free People — 1/193개 (extension)
-
-- **1개** · https://www.freepeople.com/tops/
-  - [배너 문구가 상품명] tops · Download on the App Store — https://itunes.apple.com/us/app/free-people/id659532790
-
-## James Perse — 1/542개 (server)
+## James Perse — 1/553개 (server)
 
 - **1개** · (출처 불명)
   - [상품 페이지가 아닌 경로] sweatshirts · Gift Card — https://www.jamesperse.com/products/gift-card
 
-## Mint velvet — 1/417개 (server)
+## J crew — 1/229개 (browser)
+
+- **1개** · https://www.jcrew.com/plp/womens/categories/clothing/tees-and-tanks
+  - [배너 문구가 상품명] tops · UP TO 50% OFF 1000s of STYLES — https://www.jcrew.com/shop/resort-shop-sunny
+
+## Spanx — 1/83개 (server)
 
 - **1개** · (출처 불명)
-  - [배너 문구가 상품명] sweatshirts · Gift Cards — https://mintvelvet.com/products/mv-gift-card
+  - [상품 페이지가 아닌 경로] sweatshirts · Spanx gift card wrapped up in spaanx airessentials half zips — https://spanx.com/products/gift-card
 
-## Prana — 1/106개 (extension)
-
-- **1개** · https://www.prana.com/women/tops.html
-  - [배너 문구가 상품명] tops · gift guide — https://www.prana.com/gift-guide.html
-
-## Splendid — 1/478개 (server)
+## Splendid — 1/379개 (server)
 
 - **1개** · (출처 불명)
   - [배너 문구가 상품명] pants · Splendid x @Cellajaneblog Interlock Pant — https://splendid.com/products/splendid-x-cellajaneblog-interlock-pant-in-truffle
 
-## &Other Stories — 1/469개 (extension)
-
-- **1개** · https://www.stories.com/en-us/clothing/tops/
-  - [배너 문구가 상품명] tops · gifting — https://www.stories.com/en-us/trending/gifting/
-
-## Sundry — 1/287개 (server)
+## Sundry — 1/280개 (server)
 
 - **1개** · (출처 불명)
   - [상품 페이지가 아닌 경로] sweatshirts · sundry gift card — https://sundryclothing.com/products/gift-card
 
-## Theory — 1/375개 (extension)
-
-- **1개** · https://www.theory.com/women/t-shirts-and-tanks/
-  - [배너 문구가 상품명] tops · Download on the App Store — https://us-theory.onelink.me/VoRa/p47l071y
-
-## The Great — 1/245개 (server)
+## The Great — 1/243개 (server)
 
 - **1개** · (출처 불명)
   - [배너 문구가 상품명] sweatshirts · Gift Cards — https://thisisthegreat.com/products/great-gift-card
 
-## Vanessa bruno — 1/257개 (server)
+## Boden — 1/371개 (server)
+
+- **1개** · (출처 불명)
+  - [배너 문구가 상품명] dresses · SHOP THE DRESS — https://us.boden.com/products/women-collar-detail-jersey-dress-french-navy-cosmic-meadow-d1885nav
+
+## Vanessa bruno — 1/282개 (server)
 
 - **1개** · https://www.vanessabruno.com/last-chance/knitwear.html
   - [카테고리 목록 페이지 자체] sweatshirts · DESKTOP CARRE-3 — https://www.vanessabruno.com/clothing/knitwear.html
 
-## Whistles — 1/221개 (server)
+## Whistles — 1/260개 (server)
 
 - **1개** · (출처 불명)
   - [배너 문구가 상품명] sweatshirts · GIFT CARD 88888 — https://www.whistles.com/product/GIFT-CARD-88888.html
 
-## Wilson — 1/54개 (extension)
+## Wilson — 1/109개 (extension)
 
 - **1개** · https://www.wilson.com/en-us/sportswear/women/tops/tanks
   - [상품 페이지가 아닌 경로] tops · Wilson Sporting Goods Custom Footballs — https://www.wilson.com/en-us/pages/customized-sporting-goods
@@ -492,16 +456,4 @@
 # 수집량이 적은 브랜드 (60개 미만)
 
 카테고리 URL별로 몇 개를 줬는지 — 0개인 URL이 원인이다.
-
-## Wilson — 54개 (extension)
-
--    4개 · https://www.wilson.com/en-us/sportswear/women/tops/sweatshirts
--    5개 · https://www.wilson.com/en-us/sportswear/women/tops/short-sleeve-tops
--    6개 · https://www.wilson.com/en-us/sportswear/women/tops/long-sleeve-tops
--    7개 · https://www.wilson.com/en-us/sportswear/women/bottoms/pants-leggings
--   12개 · https://www.wilson.com/en-us/sportswear/women/dresses-jumpsuits
--   20개 · https://www.wilson.com/en-us/sportswear/women/tops/tanks
-  - 표본: Wilson Sporting Goods Baseball Holiday Gift Shop — https://www.wilson.com/en-us/collections/deals-baseball
-  - 표본: Wilson Sporting Goods Caitlin Clark Evo NXT Basketball — https://www.wilson.com/en-us/collections/deals-basketball
-  - 표본: Wilson Sporting Goods Fastpitch Holiday Gift Shop — https://www.wilson.com/en-us/collections/deals-fastpitch
 

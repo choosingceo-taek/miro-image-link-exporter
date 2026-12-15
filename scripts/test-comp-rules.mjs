@@ -4,7 +4,7 @@
 // 실제 페이지에서 본 글을 줄여 넣었다(어느 브랜드·어느 측정에서 봤는지는 각 줄에). 기대값은 사람이 페이지 글을 읽고 적었다.
 // 같은 페이지 전체는 scripts/fixtures/detail-pages/expected.json 의 2026-11-26 항목이 시험한다(test-detail.mjs).
 //
-// 확장(chrome-extension/background.js)의 복사본은 이 규칙이 아직 없다 — test-composition.mjs 는 두 구현이 같은 것만 본다.
+// 확장(chrome-extension/background.js)은 1.7.31 부터 이 블록을 글자 그대로 품는다 — test-composition.mjs 가 같은지 본다.
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";

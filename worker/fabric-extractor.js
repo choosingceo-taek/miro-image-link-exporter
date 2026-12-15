@@ -246,6 +246,17 @@ export default {
         return new Response(raw || '{}', { status: 200, headers: { 'Content-Type': 'application/json', ...cors } });
       }
 
+      // 확장 자가 진단 조회 (GET ?diag=<site>) — 확장이 탭으로 연 상품에서 혼용률을 못 얻었을 때 그 페이지에서 잰 값
+      // (페이지 길이 · 첫 퍼센트+섬유 자리 · 화면 글에 있었나 · 소재 칸 제목 · 누른 버튼 …). 사람이 콘솔에 스크립트를
+      // 넣지 않아도 원격에서 원인을 볼 수 있게 한다(scripts/diag-report.mjs).
+      const diagSite = reqUrl.searchParams.get('diag');
+      if (diagSite) {
+        if (!tokOk) return new Response('unauthorized', { status: 401, headers: cors });
+        if (!env.RACK_CACHE) return json({}, 200, cors);
+        const raw = await env.RACK_CACHE.get('diag:' + diagSite.toLowerCase());
+        return new Response(raw || '{}', { status: 200, headers: { 'Content-Type': 'application/json', ...cors } });
+      }
+
       const catalogSite = reqUrl.searchParams.get('catalog');
       if (catalogSite) {
         if (!tokOk) return new Response('unauthorized', { status: 401, headers: cors });
@@ -357,6 +368,28 @@ export default {
         await env.RACK_CACHE.put('detail:' + site, text);
       } catch (e) {
         return json({ error: 'store=details: ' + String((e && e.message) || e) }, 200, cors);
+      }
+      return json({ ok: true, site, bytes: text.length }, 200, cors);
+    }
+
+    // 확장 자가 진단 저장 (POST ?store=diag&site=) — 브랜드당 실행마다 한 번(실패가 있을 때만), 마지막 실행 것으로 덮는다.
+    // 무료 플랜 KV 쓰기는 하루 1,000회라 상품마다 쓰지 않는다. 크기 상한 1MB.
+    if (reqUrl.searchParams.get('store') === 'diag') {
+      const tokOk = !env.ACCESS_TOKEN ||
+        request.headers.get('x-access-token') === env.ACCESS_TOKEN ||
+        reqUrl.searchParams.get('token') === env.ACCESS_TOKEN;
+      if (!tokOk) return json({ error: 'unauthorized' }, 401, cors);
+      if (!env.RACK_CACHE) return json({ error: 'RACK_CACHE KV not configured' }, 500, cors);
+      const site = String(reqUrl.searchParams.get('site') || '').toLowerCase()
+        .replace(/[^a-z0-9.-]/g, '').slice(0, 80);
+      if (!site) return json({ error: 'missing site' }, 400, cors);
+      const text = await request.text();
+      if (!text || text[0] !== '{') return json({ error: 'body must be a JSON object' }, 400, cors);
+      if (text.length > 1024 * 1024) return json({ error: 'diag too large' }, 413, cors);
+      try {
+        await env.RACK_CACHE.put('diag:' + site, text);
+      } catch (e) {
+        return json({ error: 'store=diag: ' + String((e && e.message) || e) }, 200, cors);
       }
       return json({ ok: true, site, bytes: text.length }, 200, cors);
     }
@@ -1462,7 +1495,8 @@ function validColor(s) {
 // 연다. 첫 자리가 메뉴·배너의 조각("100% WOOL | CASHMERE")이고 진짜 소재가 4000자 밖에 있으면
 // 조각 하나만 창에 들어와 그대로 틀린 값이 된다(2026-11-24 Zara 에서 본 모양).
 function compWindow(s) {
-  const COMP_HEAD_RX = /(?:composition|materials?|fabric(?:ation)?|content|outer shell|lining|소재|혼용률?)\s*[:：&a-z ]{0,20}$/i;
+  // 제목과 값 사이에 글머리 기호·대시가 끼는 표기도 제목으로 본다 — The White Company "Fabric • 100% cotton (organic)"(2026-11-30).
+  const COMP_HEAD_RX = /(?:composition|materials?|fabric(?:ation)?|content|outer shell|lining|소재|혼용률?)\s*[:：&a-z \u2022\u00b7|\u2013\u2014-]{0,20}$/i;
   const bare = bareRunAt(s);   // 배지·메뉴 목록에서는 창을 열지 않는다(Splendid)
   let first = null, headed = null;
   for (const m of compMatchAll(s)) {
@@ -1740,7 +1774,8 @@ function dtBody(html) {
 // 칸 제목 — 이 제목이 붙은 칸의 글을 상품 디테일로 본다.
 // 이음말: "Fabric & Care" · "Fabric and Care" · "SIZE + FIT" · "Fit/Size"
 const DT_DESC_HEAD = /^(?:product\s+)?(?:description|overview|about\s+(?:this|the)\s+(?:product|style|item|piece)|editor'?s?\s+notes?|the\s+story|design\s+notes?|description\s*(?:&|and|\+|\/)\s*details?)$/i;
-const DT_FEAT_HEAD = /^(?:(?:product|style|design|more|the|key|garment)\s+)?(?:details?|features?|highlights?|specifications?|specs|characteristics)$|^(?:details?\s*(?:&|and|\+|\/)\s*(?:care|fit|fabric|composition)|fit|the\s+fit|fit\s*(?:&|and|\+|\/)\s*(?:size|sizing|measurements?|details?|style)|size\s*(?:&|and|\+|\/)\s*fit|sizing|(?:fabric|fabrics|materials?|composition|content)\s*(?:&|and|\+|\/)\s*(?:care|fit)|care|care\s+(?:instructions|guide)|fabric(?:\s+details)?|materials?|composition)$/i;
+// 2026-11-30 Patagonia: 칸 이름이 'Specs & Features' · 'Materials & Care Instructions' 다(접힌 탭).
+const DT_FEAT_HEAD = /^(?:(?:product|style|design|more|the|key|garment)\s+)?(?:details?|features?|highlights?|specifications?|specs|characteristics)$|^(?:details?\s*(?:&|and|\+|\/)\s*(?:care|fit|fabric|composition)|(?:specs?|specifications?)\s*(?:&|and|\+|\/)\s*(?:features?|details?)|(?:materials?|fabrics?)\s*(?:&|and|\+|\/)\s*care\s+instructions|fit|the\s+fit|fit\s*(?:&|and|\+|\/)\s*(?:size|sizing|measurements?|details?|style)|size\s*(?:&|and|\+|\/)\s*fit|sizing|(?:fabric|fabrics|materials?|composition|content)\s*(?:&|and|\+|\/)\s*(?:care|fit)|care|care\s+(?:instructions|guide)|fabric(?:\s+details)?|materials?|composition)$/i;
 // 이음말로 이은 칸 제목("Fabric & care details" · "Style & Fit + Measurements +" · "Fabric & Details") — 디테일 칸이다.
 const DT_HEADISH_RX = /^(?:[a-z ]{0,30}(?:&|\+|\band\b)\s*)?(?:fabric|care|details?|fit|measurements?|size|style|materials?|composition)(?:\s*(?:&|\+|\band\b)\s*[a-z ]{0,20})?(?:\s+details)?\s*\+?$/i;
 function dtHeadKind(t) {
@@ -2009,7 +2044,10 @@ function compFromPartsJson(html, url) {
       const items = [...pm[2].matchAll(/"material"\s*:\s*"([A-Za-z][A-Za-z ]{1,30})"\s*,\s*"percentage"\s*:\s*"?(\d{1,3}(?:[.,]\d+)?)\s*%?"?/g)]
         .map((c) => ({ material: titleCase(c[1].trim()), percent: Math.round(Number(c[2].replace(',', '.'))) }));
       const sum = items.reduce((n, c) => n + c.percent, 0);
-      if (items.length && sum >= 95 && sum <= 105) lines.push(items);
+      // 같은 구성이 순서만 바꿔 두 부위로 들어 있으면 한 줄이다 — 2026-11-30 Oysho 119개 중 25개가
+      // 'Cotton 95% / Elastane 5%\nElastane 5% / Cotton 95%' 로 저장됐다(부위 두 개에 같은 원단).
+      const lineKey = (l) => l.map((c) => c.material + ' ' + c.percent).sort().join('|');
+      if (items.length && sum >= 95 && sum <= 105 && !lines.some((l) => lineKey(l) === lineKey(items))) lines.push(items);
       if (lines.length >= 2) break;
     }
     if (lines.length) groups.push({ at: m.index, text: lines.map((l) => l.map((c) => c.material + ' ' + c.percent + '%').join(' / ')).join('\n'), lines });

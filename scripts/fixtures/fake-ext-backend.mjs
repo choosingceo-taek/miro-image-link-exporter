@@ -9,7 +9,7 @@
 // 진짜 화면을 주는 것을 그대로 흉내 낸다.
 //
 //   /r/...  Render (blocked-brands.json · category-links.json · brands.json)
-//   /w/?..  Worker (catalogs · store=catalog · catalog · comps · store=overlay · details · store=details)
+//   /w/?..  Worker (catalogs · store=catalog · catalog · comps · store=overlay · details · store=details · store=diag)
 //   /a/...  SmokeBrand — 경우별 상품 10개
 //   /b/...  GiveupBrand — fetch 는 봇 확인, 탭은 오류 화면(WHBM 문구 · 일반 오류)인 상품 7개 (TAB_GIVEUP 확인용)
 import { createServer } from "node:http";
@@ -133,6 +133,7 @@ export function startFakeBackend(port) {
     catalogPosts: [],     // store=catalog 요청 원문
     overlayPosts: [],     // { site, body } — store=overlay 요청
     detailPosts: [],      // { site, body } — store=details 요청(상품 상세)
+    diagPosts: [],        // { site, body } — store=diag 요청(확장 자가 진단, 1.7.34~)
     other: [],            // 예상 밖의 요청
   };
   const aItems = Object.entries(A).map(([slug, v]) => [slug, v.name]);
@@ -193,6 +194,12 @@ export function startFakeBackend(port) {
       if (q.get("store") === "details" && req.method === "POST") {
         return readBody().then((b) => {
           rec.detailPosts.push({ site: q.get("site"), body: JSON.parse(b) });
+          json({ ok: true });
+        });
+      }
+      if (q.get("store") === "diag" && req.method === "POST") {
+        return readBody().then((b) => {
+          rec.diagPosts.push({ site: q.get("site"), body: JSON.parse(b) });
           json({ ok: true });
         });
       }

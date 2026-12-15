@@ -10,8 +10,9 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%PS1%"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%PS1%" -Show
 echo.
 echo [OK] Automatic update is on. RACK collector checks GitHub every hour.
 echo      Result log: %~dp0update-log.txt
+echo      To update right away at any time: double-click update-now.bat in this folder.
 pause
