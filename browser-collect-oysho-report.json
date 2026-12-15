@@ -1,5 +1,5 @@
 {
- "when": "2026-12-14T08:47:14.717Z",
+ "when": "2026-12-15T15:12:03.823Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -39,22 +39,22 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 481,
-   "stored": 481,
+   "collected": 484,
+   "stored": 484,
    "storeErr": "",
    "cats": {
     "tops": 220,
-    "sweatshirts": 36,
+    "sweatshirts": 38,
     "pants": 151,
-    "shirts": 16,
-    "dresses": 58
+    "shirts": 15,
+    "dresses": 60
    },
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
-     "count": 157,
-     "productShaped": 157,
-     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
+     "count": 161,
+     "productShaped": 161,
+     "note": "",
      "sample": [
       {
        "name": "Technical long-sleeved polar primaloft® hooded t-shirt",
@@ -62,8 +62,8 @@
        "price": ""
       },
       {
-       "name": "Fitted short-sleeved cotton blend rib T-shirt",
-       "productUrl": "https://www.oysho.com/gb/fitted-shortsleeved-cotton-blend-rib-tshirt-l35419359",
+       "name": "Technical sleeveless T-shirt with text",
+       "productUrl": "https://www.oysho.com/gb/technical-sleeveless-tshirt-with-text-l35969092",
        "price": ""
       },
       {
@@ -73,13 +73,13 @@
       }
      ],
      "rej": {
-      "total": 577,
+      "total": 583,
       "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 299,
+      "dup": 301,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 95,
@@ -88,18 +88,18 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-sports-tops-n5484",
-     "count": 72,
-     "productShaped": 72,
+     "count": 73,
+     "productShaped": 73,
      "note": "",
      "sample": [
       {
-       "name": "Comfortlux mesh tank top with knot",
-       "productUrl": "https://www.oysho.com/gb/comfortlux-mesh-tank-top-with-knot-l37153904",
+       "name": "Comfortlux overlay tank top",
+       "productUrl": "https://www.oysho.com/gb/comfortlux-overlay-tank-top-l35711904",
        "price": ""
       },
       {
-       "name": "Comfortlux seam-detail tank top",
-       "productUrl": "https://www.oysho.com/gb/comfortlux-seamdetail-tank-top-l35714904",
+       "name": "Long comfortlux tank top with mandarin collar",
+       "productUrl": "https://www.oysho.com/gb/long-comfortlux-tank-top-with-mandarin-collar-l35713904",
        "price": ""
       },
       {
@@ -109,13 +109,13 @@
       }
      ],
      "rej": {
-      "total": 326,
+      "total": 328,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 136,
+      "dup": 137,
       "nonProduct": 8,
       "landing": 0,
       "siteMenu": 95,
@@ -134,24 +134,24 @@
        "price": ""
       },
       {
-       "name": "Short hooded jacket with modal",
-       "productUrl": "https://www.oysho.com/us/short-hooded-jacket-with-modal-l35533321",
+       "name": "Brushed piqué cotton collar jacket",
+       "productUrl": "https://www.oysho.com/us/brushed-pique-cotton-collar-jacket-l35126941",
        "price": ""
       },
       {
-       "name": "Cropped piqué utility jacket with belt",
-       "productUrl": "https://www.oysho.com/us/cropped-pique-utility-jacket-with-belt-l35506338",
+       "name": "Long modal soft-touch cape jacket",
+       "productUrl": "https://www.oysho.com/us/long-modal-softtouch-cape-jacket-l36902321",
        "price": ""
       }
      ],
      "rej": {
-      "total": 296,
+      "total": 298,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 114,
+      "dup": 116,
       "nonProduct": 12,
       "landing": 0,
       "siteMenu": 93,
@@ -160,8 +160,8 @@
     },
     {
      "url": "https://www.oysho.com/gb/dresses-jumpsuits-n4954",
-     "count": 60,
-     "productShaped": 60,
+     "count": 62,
+     "productShaped": 62,
      "note": "",
      "sample": [
       {
@@ -175,19 +175,19 @@
        "price": ""
       },
       {
-       "name": "Short strappy 100% linen jumpsuit",
-       "productUrl": "https://www.oysho.com/gb/short-strappy-100-linen-jumpsuit-l35035119",
+       "name": "Flare FELLEX® Wool Blend stretch SKI jumpsuit, water-resistant 10k",
+       "productUrl": "https://www.oysho.com/gb/flare-fellex-wool-blend-stretch-ski-jumpsuit-waterresistant-10k-l36750626",
        "price": ""
       }
      ],
      "rej": {
-      "total": 288,
+      "total": 290,
       "noImage": 53,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 80,
+      "dup": 81,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 94,
@@ -196,8 +196,8 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
-     "count": 177,
-     "productShaped": 177,
+     "count": 179,
+     "productShaped": 179,
      "note": "",
      "sample": [
       {
@@ -206,13 +206,13 @@
        "price": ""
       },
       {
-       "name": "Cocoon herringbone pleat trousers",
-       "productUrl": "https://www.oysho.com/gb/cocoon-herringbone-pleat-trousers-l36665977",
+       "name": "Balloon flannel trousers with cotton checks",
+       "productUrl": "https://www.oysho.com/gb/balloon-flannel-trousers-with-cotton-checks-l36667670",
        "price": ""
       },
       {
-       "name": "100% linen straight-leg trousers with turn-up waist",
-       "productUrl": "https://www.oysho.com/gb/100-linen-straightleg-trousers-with-turnup-waist-l35615134",
+       "name": "100% linen wide-leg trousers",
+       "productUrl": "https://www.oysho.com/gb/100-linen-wideleg-trousers-l34116134",
        "price": ""
       }
      ],
@@ -223,7 +223,7 @@
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 379,
+      "dup": 377,
       "nonProduct": 18,
       "landing": 0,
       "siteMenu": 95,
@@ -231,7 +231,7 @@
      }
     }
    ],
-   "secs": 2362,
+   "secs": 3275,
    "dropped": 0,
    "cut": false,
    "sample": [
