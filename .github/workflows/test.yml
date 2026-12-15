@@ -26,6 +26,8 @@ jobs:
         run: node scripts/test-composition.mjs
       - name: Composition rules added 2026-11-26 (abbreviations · brand+generic fibre · part breaks · fragments)
         run: node scripts/test-comp-rules.mjs
+      - name: Long pages keep their composition (1.5M tab cut · 800K script cut)
+        run: node scripts/test-page-fit.mjs
       - name: Run colorway extraction tests
         run: node scripts/test-color.mjs
       - name: Colorway from page title (White Stuff · The Upside)

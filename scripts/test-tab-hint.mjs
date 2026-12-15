@@ -36,7 +36,8 @@ const reader = fnEnd("async function readRenderedPage()");
 const ext = new Function(
   cut("const WCOMP = (() => {", "// 상품 페이지 HTML 의 schema.org Product") +
   fnEnd("function compFromHint(") +
-  "return { compFromHtml, compFromHint };",
+  cut("const PAGE_LIMIT", "// 탭이 떼어 준 소재 칸 글") +
+  "return { compFromHtml, compFromHint, fitPageHtml };",
 )();
 
 let bad = 0;
@@ -146,7 +147,7 @@ try {
     } finally { await p.close(); }
   }));
   for (const { c, r } of results) {
-    const got = ext.compFromHint(r.hint) || ext.compFromHtml(r.html);
+    const got = ext.compFromHint(r.hint) || ext.compFromHtml(ext.fitPageHtml(r.doc, r.shadow));   // readByTab 과 같은 순서
     if (got === c.want) ok(c.name + (got ? ` → ${got}` : " → (빈 값)"));
     else fail(`${c.name}\n     기대 ${JSON.stringify(c.want)} · 실제 ${JSON.stringify(got)}\n     hint ${JSON.stringify(r.hint).slice(0, 400)}`);
   }
