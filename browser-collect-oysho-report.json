@@ -1,5 +1,5 @@
 {
- "when": "2026-12-15T15:12:03.823Z",
+ "when": "2026-12-16T09:29:39.518Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -39,21 +39,21 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 484,
-   "stored": 484,
+   "collected": 483,
+   "stored": 483,
    "storeErr": "",
    "cats": {
-    "tops": 220,
-    "sweatshirts": 38,
+    "tops": 221,
+    "sweatshirts": 37,
     "pants": 151,
     "shirts": 15,
-    "dresses": 60
+    "dresses": 59
    },
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
-     "count": 161,
-     "productShaped": 161,
+     "count": 160,
+     "productShaped": 160,
      "note": "",
      "sample": [
       {
@@ -62,8 +62,8 @@
        "price": ""
       },
       {
-       "name": "Technical sleeveless T-shirt with text",
-       "productUrl": "https://www.oysho.com/gb/technical-sleeveless-tshirt-with-text-l35969092",
+       "name": "Technical Sleeveless T-shirt",
+       "productUrl": "https://www.oysho.com/gb/technical-sleeveless-tshirt-l35446092",
        "price": ""
       },
       {
@@ -73,13 +73,13 @@
       }
      ],
      "rej": {
-      "total": 583,
+      "total": 581,
       "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 301,
+      "dup": 300,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 95,
@@ -103,19 +103,19 @@
        "price": ""
       },
       {
-       "name": "Halter houndstooth print tank top",
-       "productUrl": "https://www.oysho.com/gb/halter-houndstooth-print-tank-top-l35759816",
+       "name": "Short-sleeve modal blend rib contrast tank top",
+       "productUrl": "https://www.oysho.com/gb/shortsleeve-modal-blend-rib-contrast-tank-top-l35717058",
        "price": ""
       }
      ],
      "rej": {
-      "total": 328,
+      "total": 326,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 137,
+      "dup": 135,
       "nonProduct": 8,
       "landing": 0,
       "siteMenu": 95,
@@ -134,24 +134,24 @@
        "price": ""
       },
       {
-       "name": "Brushed piqué cotton collar jacket",
-       "productUrl": "https://www.oysho.com/us/brushed-pique-cotton-collar-jacket-l35126941",
+       "name": "Short hooded jacket with modal",
+       "productUrl": "https://www.oysho.com/us/short-hooded-jacket-with-modal-l35533321",
        "price": ""
       },
       {
-       "name": "Long modal soft-touch cape jacket",
-       "productUrl": "https://www.oysho.com/us/long-modal-softtouch-cape-jacket-l36902321",
+       "name": "Cropped piqué utility jacket with belt",
+       "productUrl": "https://www.oysho.com/us/cropped-pique-utility-jacket-with-belt-l35506338",
        "price": ""
       }
      ],
      "rej": {
-      "total": 298,
+      "total": 302,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 116,
+      "dup": 120,
       "nonProduct": 12,
       "landing": 0,
       "siteMenu": 93,
@@ -160,8 +160,8 @@
     },
     {
      "url": "https://www.oysho.com/gb/dresses-jumpsuits-n4954",
-     "count": 62,
-     "productShaped": 62,
+     "count": 61,
+     "productShaped": 61,
      "note": "",
      "sample": [
       {
@@ -170,13 +170,13 @@
        "price": ""
       },
       {
-       "name": "Comfortlux long jumpsuit with knots",
-       "productUrl": "https://www.oysho.com/gb/comfortlux-long-jumpsuit-with-knots-l34821332",
+       "name": "Long Compressive colour-block jumpsuit",
+       "productUrl": "https://www.oysho.com/gb/long-compressive-colourblock-jumpsuit-l36351254",
        "price": ""
       },
       {
-       "name": "Flare FELLEX® Wool Blend stretch SKI jumpsuit, water-resistant 10k",
-       "productUrl": "https://www.oysho.com/gb/flare-fellex-wool-blend-stretch-ski-jumpsuit-waterresistant-10k-l36750626",
+       "name": "Short strappy 100% linen jumpsuit",
+       "productUrl": "https://www.oysho.com/gb/short-strappy-100-linen-jumpsuit-l35035119",
        "price": ""
       }
      ],
@@ -196,9 +196,9 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
-     "count": 179,
-     "productShaped": 179,
-     "note": "",
+     "count": 180,
+     "productShaped": 180,
+     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
      "sample": [
       {
        "name": "Contrast V-cut Comfortlux flare trousers",
@@ -206,8 +206,8 @@
        "price": ""
       },
       {
-       "name": "Balloon flannel trousers with cotton checks",
-       "productUrl": "https://www.oysho.com/gb/balloon-flannel-trousers-with-cotton-checks-l36667670",
+       "name": "Mottled wide-leg trousers",
+       "productUrl": "https://www.oysho.com/gb/mottled-wideleg-trousers-l36618947",
        "price": ""
       },
       {
@@ -217,13 +217,13 @@
       }
      ],
      "rej": {
-      "total": 690,
+      "total": 692,
       "noImage": 20,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 377,
+      "dup": 378,
       "nonProduct": 18,
       "landing": 0,
       "siteMenu": 95,
@@ -231,7 +231,7 @@
      }
     }
    ],
-   "secs": 3275,
+   "secs": 2640,
    "dropped": 0,
    "cut": false,
    "sample": [
