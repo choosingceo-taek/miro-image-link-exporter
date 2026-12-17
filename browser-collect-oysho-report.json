@@ -1,5 +1,5 @@
 {
- "when": "2026-12-17T01:08:30.521Z",
+ "when": "2026-12-17T23:05:36.441Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -39,21 +39,21 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 484,
-   "stored": 484,
+   "collected": 483,
+   "stored": 483,
    "storeErr": "",
    "cats": {
-    "tops": 221,
-    "sweatshirts": 37,
+    "tops": 222,
+    "sweatshirts": 36,
     "pants": 151,
     "shirts": 16,
-    "dresses": 59
+    "dresses": 58
    },
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
-     "count": 158,
-     "productShaped": 158,
+     "count": 156,
+     "productShaped": 156,
      "note": "",
      "sample": [
       {
@@ -62,8 +62,8 @@
        "price": ""
       },
       {
-       "name": "Technical sleeveless T-shirt with text",
-       "productUrl": "https://www.oysho.com/gb/technical-sleeveless-tshirt-with-text-l35969092",
+       "name": "Technical Sleeveless T-shirt",
+       "productUrl": "https://www.oysho.com/gb/technical-sleeveless-tshirt-l35446092",
        "price": ""
       },
       {
@@ -73,13 +73,13 @@
       }
      ],
      "rej": {
-      "total": 573,
+      "total": 571,
       "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 297,
+      "dup": 294,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 95,
@@ -98,8 +98,8 @@
        "price": ""
       },
       {
-       "name": "Long comfortlux tank top with mandarin collar",
-       "productUrl": "https://www.oysho.com/gb/long-comfortlux-tank-top-with-mandarin-collar-l35713904",
+       "name": "Comfortlux seam-detail tank top",
+       "productUrl": "https://www.oysho.com/gb/comfortlux-seamdetail-tank-top-l35714904",
        "price": ""
       },
       {
@@ -109,13 +109,13 @@
       }
      ],
      "rej": {
-      "total": 330,
+      "total": 326,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 138,
+      "dup": 134,
       "nonProduct": 8,
       "landing": 0,
       "siteMenu": 95,
@@ -160,8 +160,8 @@
     },
     {
      "url": "https://www.oysho.com/gb/dresses-jumpsuits-n4954",
-     "count": 61,
-     "productShaped": 61,
+     "count": 60,
+     "productShaped": 60,
      "note": "",
      "sample": [
       {
@@ -170,8 +170,8 @@
        "price": ""
       },
       {
-       "name": "Long Compressive colour-block jumpsuit",
-       "productUrl": "https://www.oysho.com/gb/long-compressive-colourblock-jumpsuit-l36351254",
+       "name": "Comfortlux long jumpsuit with knots",
+       "productUrl": "https://www.oysho.com/gb/comfortlux-long-jumpsuit-with-knots-l34821332",
        "price": ""
       },
       {
@@ -181,13 +181,13 @@
       }
      ],
      "rej": {
-      "total": 290,
+      "total": 288,
       "noImage": 53,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 81,
+      "dup": 80,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 94,
@@ -196,9 +196,9 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
-     "count": 180,
-     "productShaped": 180,
-     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
+     "count": 179,
+     "productShaped": 179,
+     "note": "",
      "sample": [
       {
        "name": "Contrast V-cut Comfortlux flare trousers",
@@ -211,19 +211,19 @@
        "price": ""
       },
       {
-       "name": "100% linen wide-leg trousers",
-       "productUrl": "https://www.oysho.com/gb/100-linen-wideleg-trousers-l34116134",
+       "name": "100% linen straight-leg trousers with turn-up waist",
+       "productUrl": "https://www.oysho.com/gb/100-linen-straightleg-trousers-with-turnup-waist-l35615134",
        "price": ""
       }
      ],
      "rej": {
-      "total": 692,
+      "total": 690,
       "noImage": 20,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 378,
+      "dup": 377,
       "nonProduct": 18,
       "landing": 0,
       "siteMenu": 95,
@@ -231,7 +231,7 @@
      }
     }
    ],
-   "secs": 2334,
+   "secs": 2579,
    "dropped": 0,
    "cut": false,
    "sample": [
