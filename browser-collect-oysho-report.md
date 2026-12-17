@@ -1,4 +1,4 @@
-# 헤드리스 브라우저 수집 테스트 (2026-12-16T09:29Z)
+# 헤드리스 브라우저 수집 테스트 (2026-12-17T01:08Z)
 
 GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 브랜드를 돌린 결과.
 
@@ -10,12 +10,12 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
 
 ## ✅ 자동화 가능 (1)
 
-- **Oysho** [firefox·새 창] — 483개 {"tops":221,"sweatshirts":37,"pants":151,"shirts":15,"dresses":59} (2640s)
-  - 160개 (상품 주소 모양 160) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764
+- **Oysho** [firefox·새 창] — 484개 {"tops":221,"sweatshirts":37,"pants":151,"shirts":16,"dresses":59} (2334s)
+  - 158개 (상품 주소 모양 158) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764
     - Technical long-sleeved polar primaloft® hooded t-shirt — https://www.oysho.com/gb/technical-longsleeved-polar-primaloft-hooded-tshirt-l36042063
-    - Technical Sleeveless T-shirt — https://www.oysho.com/gb/technical-sleeveless-tshirt-l35446092
+    - Technical sleeveless T-shirt with text — https://www.oysho.com/gb/technical-sleeveless-tshirt-with-text-l35969092
     - Comfortlux cross-back T-shirt — https://www.oysho.com/gb/comfortlux-crossback-tshirt-l32962292
-  - 73개 (상품 주소 모양 73) · https://www.oysho.com/gb/womens-sports-tops-n5484
+  - 74개 (상품 주소 모양 74) · https://www.oysho.com/gb/womens-sports-tops-n5484
     - Comfortlux overlay tank top — https://www.oysho.com/gb/comfortlux-overlay-tank-top-l35711904
     - Long comfortlux tank top with mandarin collar — https://www.oysho.com/gb/long-comfortlux-tank-top-with-mandarin-collar-l35713904
     - Short-sleeve modal blend rib contrast tank top — https://www.oysho.com/gb/shortsleeve-modal-blend-rib-contrast-tank-top-l35717058
@@ -29,7 +29,7 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
     - Short strappy 100% linen jumpsuit — https://www.oysho.com/gb/short-strappy-100-linen-jumpsuit-l35035119
   - 180개 (상품 주소 모양 180) · https://www.oysho.com/gb/womens-pants-n4813 ← 수집 중 페이지가 다시 떠서 다시 읽음
     - Contrast V-cut Comfortlux flare trousers — https://www.oysho.com/gb/contrast-vcut-comfortlux-flare-trousers-l37865332
-    - Mottled wide-leg trousers — https://www.oysho.com/gb/mottled-wideleg-trousers-l36618947
+    - Balloon flannel trousers with cotton checks — https://www.oysho.com/gb/balloon-flannel-trousers-with-cotton-checks-l36667670
     - 100% linen wide-leg trousers — https://www.oysho.com/gb/100-linen-wideleg-trousers-l34116134
   - 표본: Technical long-sleeved polar primaloft® hooded t-shirt — https://www.oysho.com/gb/technical-longsleeved-polar-primaloft-hooded-tshirt-l36042063
   - 표본: Technical long-sleeve polar t-shirt, 11% wool — https://www.oysho.com/gb/technical-longsleeve-polar-tshirt-11-wool-l36044066

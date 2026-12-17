@@ -1,5 +1,5 @@
 {
- "when": "2026-12-16T09:29:39.518Z",
+ "when": "2026-12-17T01:08:30.521Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -39,21 +39,21 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 483,
-   "stored": 483,
+   "collected": 484,
+   "stored": 484,
    "storeErr": "",
    "cats": {
     "tops": 221,
     "sweatshirts": 37,
     "pants": 151,
-    "shirts": 15,
+    "shirts": 16,
     "dresses": 59
    },
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
-     "count": 160,
-     "productShaped": 160,
+     "count": 158,
+     "productShaped": 158,
      "note": "",
      "sample": [
       {
@@ -62,8 +62,8 @@
        "price": ""
       },
       {
-       "name": "Technical Sleeveless T-shirt",
-       "productUrl": "https://www.oysho.com/gb/technical-sleeveless-tshirt-l35446092",
+       "name": "Technical sleeveless T-shirt with text",
+       "productUrl": "https://www.oysho.com/gb/technical-sleeveless-tshirt-with-text-l35969092",
        "price": ""
       },
       {
@@ -73,13 +73,13 @@
       }
      ],
      "rej": {
-      "total": 581,
+      "total": 573,
       "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 300,
+      "dup": 297,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 95,
@@ -88,8 +88,8 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-sports-tops-n5484",
-     "count": 73,
-     "productShaped": 73,
+     "count": 74,
+     "productShaped": 74,
      "note": "",
      "sample": [
       {
@@ -109,13 +109,13 @@
       }
      ],
      "rej": {
-      "total": 326,
+      "total": 330,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 135,
+      "dup": 138,
       "nonProduct": 8,
       "landing": 0,
       "siteMenu": 95,
@@ -206,8 +206,8 @@
        "price": ""
       },
       {
-       "name": "Mottled wide-leg trousers",
-       "productUrl": "https://www.oysho.com/gb/mottled-wideleg-trousers-l36618947",
+       "name": "Balloon flannel trousers with cotton checks",
+       "productUrl": "https://www.oysho.com/gb/balloon-flannel-trousers-with-cotton-checks-l36667670",
        "price": ""
       },
       {
@@ -231,7 +231,7 @@
      }
     }
    ],
-   "secs": 2640,
+   "secs": 2334,
    "dropped": 0,
    "cut": false,
    "sample": [
