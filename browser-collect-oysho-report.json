@@ -1,5 +1,5 @@
 {
- "when": "2026-12-17T23:05:36.441Z",
+ "when": "2026-12-18T23:04:55.704Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -43,8 +43,8 @@
    "stored": 483,
    "storeErr": "",
    "cats": {
-    "tops": 222,
-    "sweatshirts": 36,
+    "tops": 221,
+    "sweatshirts": 37,
     "pants": 151,
     "shirts": 16,
     "dresses": 58
@@ -52,8 +52,8 @@
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
-     "count": 156,
-     "productShaped": 156,
+     "count": 158,
+     "productShaped": 158,
      "note": "",
      "sample": [
       {
@@ -62,8 +62,8 @@
        "price": ""
       },
       {
-       "name": "Technical Sleeveless T-shirt",
-       "productUrl": "https://www.oysho.com/gb/technical-sleeveless-tshirt-l35446092",
+       "name": "Technical sleeveless T-shirt with text",
+       "productUrl": "https://www.oysho.com/gb/technical-sleeveless-tshirt-with-text-l35969092",
        "price": ""
       },
       {
@@ -73,13 +73,13 @@
       }
      ],
      "rej": {
-      "total": 571,
+      "total": 575,
       "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 294,
+      "dup": 296,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 95,
@@ -98,8 +98,8 @@
        "price": ""
       },
       {
-       "name": "Comfortlux seam-detail tank top",
-       "productUrl": "https://www.oysho.com/gb/comfortlux-seamdetail-tank-top-l35714904",
+       "name": "Long comfortlux tank top with mandarin collar",
+       "productUrl": "https://www.oysho.com/gb/long-comfortlux-tank-top-with-mandarin-collar-l35713904",
        "price": ""
       },
       {
@@ -109,13 +109,13 @@
       }
      ],
      "rej": {
-      "total": 326,
+      "total": 328,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 134,
+      "dup": 136,
       "nonProduct": 8,
       "landing": 0,
       "siteMenu": 95,
@@ -134,13 +134,13 @@
        "price": ""
       },
       {
-       "name": "Short hooded jacket with modal",
-       "productUrl": "https://www.oysho.com/us/short-hooded-jacket-with-modal-l35533321",
+       "name": "Brushed piqué cotton collar jacket",
+       "productUrl": "https://www.oysho.com/us/brushed-pique-cotton-collar-jacket-l35126941",
        "price": ""
       },
       {
-       "name": "Cropped piqué utility jacket with belt",
-       "productUrl": "https://www.oysho.com/us/cropped-pique-utility-jacket-with-belt-l35506338",
+       "name": "Long jacket with modal brushed piping",
+       "productUrl": "https://www.oysho.com/us/long-jacket-with-modal-brushed-piping-l36910746",
        "price": ""
       }
      ],
@@ -196,8 +196,8 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
-     "count": 179,
-     "productShaped": 179,
+     "count": 178,
+     "productShaped": 178,
      "note": "",
      "sample": [
       {
@@ -206,8 +206,8 @@
        "price": ""
       },
       {
-       "name": "Balloon flannel trousers with cotton checks",
-       "productUrl": "https://www.oysho.com/gb/balloon-flannel-trousers-with-cotton-checks-l36667670",
+       "name": "Mottled wide-leg trousers",
+       "productUrl": "https://www.oysho.com/gb/mottled-wideleg-trousers-l36618947",
        "price": ""
       },
       {
@@ -217,13 +217,13 @@
       }
      ],
      "rej": {
-      "total": 690,
+      "total": 688,
       "noImage": 20,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 377,
+      "dup": 376,
       "nonProduct": 18,
       "landing": 0,
       "siteMenu": 95,
@@ -231,7 +231,7 @@
      }
     }
    ],
-   "secs": 2579,
+   "secs": 2830,
    "dropped": 0,
    "cut": false,
    "sample": [
@@ -252,8 +252,8 @@
      "productUrl": "https://www.oysho.com/gb/longsleeved-technical-tshirt-l36036886"
     },
     {
-     "name": "Looney Tunes™ 100% cotton t-shirt",
-     "productUrl": "https://www.oysho.com/gb/looney-tunesTM-100-cotton-tshirt-l37143350"
+     "name": "Technical long-sleeved half-zip t-shirt",
+     "productUrl": "https://www.oysho.com/gb/technical-longsleeved-halfzip-tshirt-l37593896"
     }
    ],
    "verdict": "자동화 가능"
