@@ -348,6 +348,15 @@
     "at": "2026-12-11",
     "ratio": 100
    }
+  },
+  "shopstateside.us.stateside": {
+   "firefox": {
+    "brand": "Stateside",
+    "until": 1797812417487,
+    "at": "2026-12-19",
+    "ratio": 100,
+    "suspect": 1
+   }
   }
  }
 }
