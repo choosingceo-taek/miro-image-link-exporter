@@ -1,4 +1,4 @@
-# 헤드리스 브라우저 수집 테스트 (2026-12-18T23:04Z)
+# 헤드리스 브라우저 수집 테스트 (2026-12-19T22:25Z)
 
 GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 브랜드를 돌린 결과.
 
@@ -10,14 +10,14 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
 
 ## ✅ 자동화 가능 (1)
 
-- **Oysho** [firefox·새 창] — 483개 {"tops":221,"sweatshirts":37,"pants":151,"shirts":16,"dresses":58} (2830s)
-  - 158개 (상품 주소 모양 158) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764
+- **Oysho** [firefox·새 창] — 483개 {"tops":222,"sweatshirts":36,"pants":151,"shirts":16,"dresses":58} (3053s)
+  - 157개 (상품 주소 모양 157) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764
     - Technical long-sleeved polar primaloft® hooded t-shirt — https://www.oysho.com/gb/technical-longsleeved-polar-primaloft-hooded-tshirt-l36042063
     - Technical sleeveless T-shirt with text — https://www.oysho.com/gb/technical-sleeveless-tshirt-with-text-l35969092
     - Comfortlux cross-back T-shirt — https://www.oysho.com/gb/comfortlux-crossback-tshirt-l32962292
   - 74개 (상품 주소 모양 74) · https://www.oysho.com/gb/womens-sports-tops-n5484
     - Comfortlux overlay tank top — https://www.oysho.com/gb/comfortlux-overlay-tank-top-l35711904
-    - Long comfortlux tank top with mandarin collar — https://www.oysho.com/gb/long-comfortlux-tank-top-with-mandarin-collar-l35713904
+    - Comfortlux seam-detail tank top — https://www.oysho.com/gb/comfortlux-seamdetail-tank-top-l35714904
     - Short-sleeve modal blend rib contrast tank top — https://www.oysho.com/gb/shortsleeve-modal-blend-rib-contrast-tank-top-l35717058
   - 62개 (상품 주소 모양 62) · https://www.oysho.com/us/womens-sweatshirts-n4922
     - Brushed cotton zip sweatshirt — https://www.oysho.com/us/brushed-cotton-zip-sweatshirt-l36927301
@@ -27,7 +27,7 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
     - Semi-transparent mesh long jumpsuit — https://www.oysho.com/gb/semitransparent-mesh-long-jumpsuit-l36369089
     - Comfortlux long jumpsuit with knots — https://www.oysho.com/gb/comfortlux-long-jumpsuit-with-knots-l34821332
     - Short strappy 100% linen jumpsuit — https://www.oysho.com/gb/short-strappy-100-linen-jumpsuit-l35035119
-  - 178개 (상품 주소 모양 178) · https://www.oysho.com/gb/womens-pants-n4813
+  - 178개 (상품 주소 모양 178) · https://www.oysho.com/gb/womens-pants-n4813 ← 수집 중 페이지가 다시 떠서 다시 읽음
     - Contrast V-cut Comfortlux flare trousers — https://www.oysho.com/gb/contrast-vcut-comfortlux-flare-trousers-l37865332
     - Mottled wide-leg trousers — https://www.oysho.com/gb/mottled-wideleg-trousers-l36618947
     - 100% linen straight-leg trousers with turn-up waist — https://www.oysho.com/gb/100-linen-straightleg-trousers-with-turnup-waist-l35615134

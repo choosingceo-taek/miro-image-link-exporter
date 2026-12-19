@@ -1,5 +1,5 @@
 {
- "when": "2026-12-18T23:04:55.704Z",
+ "when": "2026-12-19T22:25:55.194Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -43,8 +43,8 @@
    "stored": 483,
    "storeErr": "",
    "cats": {
-    "tops": 221,
-    "sweatshirts": 37,
+    "tops": 222,
+    "sweatshirts": 36,
     "pants": 151,
     "shirts": 16,
     "dresses": 58
@@ -52,8 +52,8 @@
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
-     "count": 158,
-     "productShaped": 158,
+     "count": 157,
+     "productShaped": 157,
      "note": "",
      "sample": [
       {
@@ -73,13 +73,13 @@
       }
      ],
      "rej": {
-      "total": 575,
+      "total": 573,
       "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 296,
+      "dup": 295,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 95,
@@ -98,8 +98,8 @@
        "price": ""
       },
       {
-       "name": "Long comfortlux tank top with mandarin collar",
-       "productUrl": "https://www.oysho.com/gb/long-comfortlux-tank-top-with-mandarin-collar-l35713904",
+       "name": "Comfortlux seam-detail tank top",
+       "productUrl": "https://www.oysho.com/gb/comfortlux-seamdetail-tank-top-l35714904",
        "price": ""
       },
       {
@@ -109,13 +109,13 @@
       }
      ],
      "rej": {
-      "total": 328,
+      "total": 330,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 136,
+      "dup": 138,
       "nonProduct": 8,
       "landing": 0,
       "siteMenu": 95,
@@ -145,13 +145,13 @@
       }
      ],
      "rej": {
-      "total": 302,
+      "total": 304,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 120,
+      "dup": 122,
       "nonProduct": 12,
       "landing": 0,
       "siteMenu": 93,
@@ -198,7 +198,7 @@
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
      "count": 178,
      "productShaped": 178,
-     "note": "",
+     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
      "sample": [
       {
        "name": "Contrast V-cut Comfortlux flare trousers",
@@ -217,13 +217,13 @@
       }
      ],
      "rej": {
-      "total": 688,
+      "total": 692,
       "noImage": 20,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 376,
+      "dup": 380,
       "nonProduct": 18,
       "landing": 0,
       "siteMenu": 95,
@@ -231,7 +231,7 @@
      }
     }
    ],
-   "secs": 2830,
+   "secs": 3053,
    "dropped": 0,
    "cut": false,
    "sample": [
