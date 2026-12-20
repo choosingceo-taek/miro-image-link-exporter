@@ -1,5 +1,5 @@
 {
- "when": "2026-12-19T22:25:55.194Z",
+ "when": "2026-12-20T22:32:54.478Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -39,22 +39,22 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 483,
-   "stored": 483,
+   "collected": 484,
+   "stored": 484,
    "storeErr": "",
    "cats": {
-    "tops": 222,
-    "sweatshirts": 36,
+    "tops": 220,
+    "sweatshirts": 38,
     "pants": 151,
     "shirts": 16,
-    "dresses": 58
+    "dresses": 59
    },
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
-     "count": 157,
-     "productShaped": 157,
-     "note": "",
+     "count": 159,
+     "productShaped": 159,
+     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
      "sample": [
       {
        "name": "Technical long-sleeved polar primaloft® hooded t-shirt",
@@ -62,8 +62,8 @@
        "price": ""
       },
       {
-       "name": "Technical sleeveless T-shirt with text",
-       "productUrl": "https://www.oysho.com/gb/technical-sleeveless-tshirt-with-text-l35969092",
+       "name": "Printed boxy cotton blend short-sleeved T-shirt",
+       "productUrl": "https://www.oysho.com/gb/printed-boxy-cotton-blend-shortsleeved-tshirt-l37135169",
        "price": ""
       },
       {
@@ -73,13 +73,13 @@
       }
      ],
      "rej": {
-      "total": 573,
+      "total": 583,
       "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 295,
+      "dup": 303,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 95,
@@ -134,24 +134,24 @@
        "price": ""
       },
       {
-       "name": "Brushed piqué cotton collar jacket",
-       "productUrl": "https://www.oysho.com/us/brushed-pique-cotton-collar-jacket-l35126941",
+       "name": "Short hooded jacket with modal",
+       "productUrl": "https://www.oysho.com/us/short-hooded-jacket-with-modal-l35533321",
        "price": ""
       },
       {
-       "name": "Long jacket with modal brushed piping",
-       "productUrl": "https://www.oysho.com/us/long-jacket-with-modal-brushed-piping-l36910746",
+       "name": "Cropped piqué utility jacket with belt",
+       "productUrl": "https://www.oysho.com/us/cropped-pique-utility-jacket-with-belt-l35506338",
        "price": ""
       }
      ],
      "rej": {
-      "total": 304,
+      "total": 306,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 122,
+      "dup": 124,
       "nonProduct": 12,
       "landing": 0,
       "siteMenu": 93,
@@ -160,8 +160,8 @@
     },
     {
      "url": "https://www.oysho.com/gb/dresses-jumpsuits-n4954",
-     "count": 60,
-     "productShaped": 60,
+     "count": 61,
+     "productShaped": 61,
      "note": "",
      "sample": [
       {
@@ -170,8 +170,8 @@
        "price": ""
       },
       {
-       "name": "Comfortlux long jumpsuit with knots",
-       "productUrl": "https://www.oysho.com/gb/comfortlux-long-jumpsuit-with-knots-l34821332",
+       "name": "Long Compressive colour-block jumpsuit",
+       "productUrl": "https://www.oysho.com/gb/long-compressive-colourblock-jumpsuit-l36351254",
        "price": ""
       },
       {
@@ -181,13 +181,13 @@
       }
      ],
      "rej": {
-      "total": 288,
+      "total": 290,
       "noImage": 53,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 80,
+      "dup": 81,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 94,
@@ -196,9 +196,9 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
-     "count": 178,
-     "productShaped": 178,
-     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
+     "count": 180,
+     "productShaped": 180,
+     "note": "",
      "sample": [
       {
        "name": "Contrast V-cut Comfortlux flare trousers",
@@ -206,8 +206,8 @@
        "price": ""
       },
       {
-       "name": "Mottled wide-leg trousers",
-       "productUrl": "https://www.oysho.com/gb/mottled-wideleg-trousers-l36618947",
+       "name": "Balloon flannel trousers with cotton checks",
+       "productUrl": "https://www.oysho.com/gb/balloon-flannel-trousers-with-cotton-checks-l36667670",
        "price": ""
       },
       {
@@ -217,13 +217,13 @@
       }
      ],
      "rej": {
-      "total": 692,
+      "total": 696,
       "noImage": 20,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 380,
+      "dup": 382,
       "nonProduct": 18,
       "landing": 0,
       "siteMenu": 95,
@@ -231,7 +231,7 @@
      }
     }
    ],
-   "secs": 3053,
+   "secs": 2490,
    "dropped": 0,
    "cut": false,
    "sample": [

@@ -1,4 +1,4 @@
-# 헤드리스 브라우저 수집 테스트 (2026-12-19T22:25Z)
+# 헤드리스 브라우저 수집 테스트 (2026-12-20T22:32Z)
 
 GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 브랜드를 돌린 결과.
 
@@ -10,10 +10,10 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
 
 ## ✅ 자동화 가능 (1)
 
-- **Oysho** [firefox·새 창] — 483개 {"tops":222,"sweatshirts":36,"pants":151,"shirts":16,"dresses":58} (3053s)
-  - 157개 (상품 주소 모양 157) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764
+- **Oysho** [firefox·새 창] — 484개 {"tops":220,"sweatshirts":38,"pants":151,"shirts":16,"dresses":59} (2490s)
+  - 159개 (상품 주소 모양 159) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764 ← 수집 중 페이지가 다시 떠서 다시 읽음
     - Technical long-sleeved polar primaloft® hooded t-shirt — https://www.oysho.com/gb/technical-longsleeved-polar-primaloft-hooded-tshirt-l36042063
-    - Technical sleeveless T-shirt with text — https://www.oysho.com/gb/technical-sleeveless-tshirt-with-text-l35969092
+    - Printed boxy cotton blend short-sleeved T-shirt — https://www.oysho.com/gb/printed-boxy-cotton-blend-shortsleeved-tshirt-l37135169
     - Comfortlux cross-back T-shirt — https://www.oysho.com/gb/comfortlux-crossback-tshirt-l32962292
   - 74개 (상품 주소 모양 74) · https://www.oysho.com/gb/womens-sports-tops-n5484
     - Comfortlux overlay tank top — https://www.oysho.com/gb/comfortlux-overlay-tank-top-l35711904
@@ -21,15 +21,15 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
     - Short-sleeve modal blend rib contrast tank top — https://www.oysho.com/gb/shortsleeve-modal-blend-rib-contrast-tank-top-l35717058
   - 62개 (상품 주소 모양 62) · https://www.oysho.com/us/womens-sweatshirts-n4922
     - Brushed cotton zip sweatshirt — https://www.oysho.com/us/brushed-cotton-zip-sweatshirt-l36927301
-    - Brushed piqué cotton collar jacket — https://www.oysho.com/us/brushed-pique-cotton-collar-jacket-l35126941
-    - Long jacket with modal brushed piping — https://www.oysho.com/us/long-jacket-with-modal-brushed-piping-l36910746
-  - 60개 (상품 주소 모양 60) · https://www.oysho.com/gb/dresses-jumpsuits-n4954
+    - Short hooded jacket with modal — https://www.oysho.com/us/short-hooded-jacket-with-modal-l35533321
+    - Cropped piqué utility jacket with belt — https://www.oysho.com/us/cropped-pique-utility-jacket-with-belt-l35506338
+  - 61개 (상품 주소 모양 61) · https://www.oysho.com/gb/dresses-jumpsuits-n4954
     - Semi-transparent mesh long jumpsuit — https://www.oysho.com/gb/semitransparent-mesh-long-jumpsuit-l36369089
-    - Comfortlux long jumpsuit with knots — https://www.oysho.com/gb/comfortlux-long-jumpsuit-with-knots-l34821332
+    - Long Compressive colour-block jumpsuit — https://www.oysho.com/gb/long-compressive-colourblock-jumpsuit-l36351254
     - Short strappy 100% linen jumpsuit — https://www.oysho.com/gb/short-strappy-100-linen-jumpsuit-l35035119
-  - 178개 (상품 주소 모양 178) · https://www.oysho.com/gb/womens-pants-n4813 ← 수집 중 페이지가 다시 떠서 다시 읽음
+  - 180개 (상품 주소 모양 180) · https://www.oysho.com/gb/womens-pants-n4813
     - Contrast V-cut Comfortlux flare trousers — https://www.oysho.com/gb/contrast-vcut-comfortlux-flare-trousers-l37865332
-    - Mottled wide-leg trousers — https://www.oysho.com/gb/mottled-wideleg-trousers-l36618947
+    - Balloon flannel trousers with cotton checks — https://www.oysho.com/gb/balloon-flannel-trousers-with-cotton-checks-l36667670
     - 100% linen straight-leg trousers with turn-up waist — https://www.oysho.com/gb/100-linen-straightleg-trousers-with-turnup-waist-l35615134
   - 표본: Technical long-sleeved polar primaloft® hooded t-shirt — https://www.oysho.com/gb/technical-longsleeved-polar-primaloft-hooded-tshirt-l36042063
   - 표본: Technical long-sleeve polar t-shirt, 11% wool — https://www.oysho.com/gb/technical-longsleeve-polar-tshirt-11-wool-l36044066
