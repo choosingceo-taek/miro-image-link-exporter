@@ -1,4 +1,4 @@
-# 혼용률 미채움 원인 (2026-12-14T10:54Z)
+# 혼용률 미채움 원인 (2026-12-21T02:25Z)
 
 브랜드 12개 · 표본 96개
 
@@ -17,22 +17,22 @@
 
 | 브랜드 | 저장 키 | 빈 상품 | 표본 차단 |
 |---|---|---:|---:|
-| H&M | www2.hm.com.hm | 746/746 | 8/8 |
-| Anthropologie | anthropologie.com.anthropologie | 481/707 | 8/8 |
-| Addidas | adidas.com.addidas | 291/516 | 8/8 |
-| Free People | freepeople.com.freepeople | 333/614 | 8/8 |
-| &Other Stories | stories.com.otherstories | 177/334 | 8/8 |
-| Garnet hill | garnethill.com.garnethill | 66/128 | 8/8 |
-| Joules | joules.com.joules | 101/230 | 8/8 |
-| FP Movement | freepeople.com.fpmovement | 178/411 | 8/8 |
-| Fatface | fatface.com.fatface | 154/393 | 8/8 |
+| H&M | www2.hm.com.hm | 744/744 | 8/8 |
+| Anthropologie | anthropologie.com.anthropologie | 432/696 | 8/8 |
+| Free People | freepeople.com.freepeople | 309/593 | 8/8 |
+| &Other Stories | stories.com.otherstories | 191/376 | 8/8 |
+| Addidas | adidas.com.addidas | 246/516 | 8/8 |
+| Garnet hill | garnethill.com.garnethill | 61/130 | 8/8 |
+| FP Movement | freepeople.com.fpmovement | 157/390 | 8/8 |
+| Joules | joules.com.joules | 90/226 | 8/8 |
+| Fatface | fatface.com.fatface | 143/396 | 8/8 |
 
 ## 🔧 추출 규칙을 고쳐야 하는 브랜드 (3)
 
 | 브랜드 | 저장 키 | 빈 상품 | 표본 규칙누락 |
 |---|---|---:|---:|
-| Coldwatercreek | coldwatercreek.com.coldwatercreek | 128/197 | 7/8 |
-| Loft | loft.com.loft | 413/702 | 8/8 |
+| Coldwatercreek | coldwatercreek.com.coldwatercreek | 128/202 | 7/8 |
+| Loft | loft.com.loft | 312/686 | 8/8 |
 | Wilson | wilson.com.wilson | 46/109 | 6/8 |
 
 ### 못 뽑은 본문
@@ -42,8 +42,8 @@
 - (페이지 JSON/스크립트) `…argin: 0 auto; padding: 0; display: block; max-width: 100%; } #modal-size-chart .modal-body-inner .disclaimer { padding: 16px; border-radius: 4px; background: #f3f5f7; width: 100%; dis…`
 
 **Loft**
-- (페이지 본문) `…ackets & Outerwear Sleepwear Stocking Stuffers New Arrivals 25% Off Cashmere All New Arrivals New in Tops & Sweaters New in Dresses & Skirts New in Pants & Jeans New in Jackets & Blazers New in Lou &…`
-- (페이지 본문) `…ackets & Outerwear Sleepwear Stocking Stuffers New Arrivals 25% Off Cashmere All New Arrivals New in Tops & Sweaters New in Dresses & Skirts New in Pants & Jeans New in Jackets & Blazers New in Lou &…`
+- (페이지 본문) `…ipping!&nbsp; Shop Now&gt; $20 sweaters!&nbsp; Shop Now&gt; 25% off cashmere!&nbsp; Shop Now&gt; true Order Status Order Status My Account Sign In Sign Up Wallet Track An Order StyleRewards styleREWAR…`
+- (페이지 본문) `…ipping!&nbsp; Shop Now&gt; $20 sweaters!&nbsp; Shop Now&gt; 25% off cashmere!&nbsp; Shop Now&gt; true Order Status Order Status My Account Sign In Sign Up Wallet Track An Order StyleRewards styleREWAR…`
 
 **Wilson**
 - (페이지 본문) `…Anti-Odor Product Details Product details table Composition 88% Polyester Fabric Family Designed for compressive hold — a smooth, sculpting knit with UPF 40+ and quick-wicking tech, built for high-swe…`
