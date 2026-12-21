@@ -250,8 +250,8 @@
    },
    "firefox": {
     "brand": "Abercrombie & Fitch",
-    "until": 1797733451319,
-    "at": "2026-12-06",
+    "until": 1799022210649,
+    "at": "2026-12-21",
     "ratio": 100
    }
   },
@@ -354,6 +354,15 @@
     "brand": "Stateside",
     "until": 1797812417487,
     "at": "2026-12-19",
+    "ratio": 100,
+    "suspect": 1
+   }
+  },
+  "bananarepublic.gap.com.bananarepublic": {
+   "firefox": {
+    "brand": "Banana Republic",
+    "until": 1797985292589,
+    "at": "2026-12-21",
     "ratio": 100,
     "suspect": 1
    }
