@@ -102,6 +102,9 @@ const ld = (o) => `<script type="application/ld+json">${JSON.stringify({ "@conte
   eq("parts: 여럿인데 번호를 모르면 버림", compOf(two, "https://x/no-id").comp, "");
   const lined = `<script>{"parts":[{"description":"OUTER SHELL","components":[{"material":"wool","percentage":"100%"}]},{"description":"LINING","components":[{"material":"viscose","percentage":"100%"}]}]}</script>`;
   eq("parts: 겉감·안감 두 줄", compFromPartsJson(lined, "").map((c) => `${c.line}:${c.material} ${c.percent}`), ["0:Wool 100", "1:Viscose 100"]);
+  // 2026-11-30 Oysho — 같은 원단이 순서만 바뀌어 두 부위로 들어 있으면 한 줄(예전엔 'Cotton 95% / Elastane 5%\nElastane 5% / Cotton 95%').
+  const same = `<script>{"parts":[{"description":"OUTER SHELL","components":[{"material":"cotton","percentage":"95%"},{"material":"elastane","percentage":"5%"}]},{"description":"MAIN FABRIC","components":[{"material":"elastane","percentage":"5%"},{"material":"cotton","percentage":"95%"}]}]}</script>`;
+  eq("parts: 순서만 다른 같은 구성은 한 줄", compFromPartsJson(same, "").map((c) => `${c.line}:${c.material} ${c.percent}`), ["0:Cotton 95", "0:Elastane 5"]);
 }
 
 {

@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readSettingsImport} from './settings-import.mjs';
+const data=()=>({version:3,brands:[{id:'aritzia',name:'Aritzia',url:'https://www.aritzia.com/'}],brandSettings:{aritzia:[{category:'Bottoms',subcategory:'Leggings',url:'https://www.aritzia.com/us/en/clothing/leggings'}]},bannerSettings:{aritzia:[{name:'Home',url:'https://www.aritzia.com/'}]}});
+test('settings export imports catalog, category rows and banner sources',()=>{const d=data(),result=readSettingsImport(d);assert.equal(result.brands[0].id,'aritzia');assert.deepEqual(result.brandSettings,d.brandSettings);assert.equal(result.bannerSettings.aritzia[0].name,'Home');assert.equal(result.products,undefined);});
+test('invalid file and unsafe URLs fail before saving',()=>{assert.throws(()=>readSettingsImport({products:[]}));const d=data();d.brandSettings.aritzia[0].url='javascript:alert(1)';assert.throws(()=>readSettingsImport(d));});

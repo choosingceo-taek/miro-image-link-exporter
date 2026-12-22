@@ -1,5 +1,5 @@
 {
- "when": "2026-11-29T00:36:32.784Z",
+ "when": "2026-12-22T01:37:51.237Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -11,6 +11,25 @@
   "The upside: Render browser 그룹 브랜드 — 엔진 firefox · 새 창으로 바꿔 돎"
  ],
  "deferred": [],
+ "kvWrites": {
+  "requests": 1,
+  "puts": 1,
+  "deletes": 1,
+  "byKind": {
+   "catalog": {
+    "requests": 1,
+    "puts": 1,
+    "would": 0
+   }
+  },
+  "same": 0,
+  "deferred": 0,
+  "failed": 0,
+  "would": 0,
+  "wouldPuts": 0,
+  "limitHit": "",
+  "blocked": 0
+ },
  "results": [
   {
    "brand": "Oysho",
@@ -20,103 +39,103 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 451,
-   "stored": 451,
+   "collected": 486,
+   "stored": 486,
    "storeErr": "",
    "cats": {
-    "tops": 207,
-    "sweatshirts": 29,
+    "tops": 222,
+    "sweatshirts": 37,
     "pants": 151,
     "shirts": 16,
-    "dresses": 48
+    "dresses": 60
    },
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
-     "count": 144,
-     "productShaped": 144,
+     "count": 159,
+     "productShaped": 159,
      "note": "",
      "sample": [
       {
-       "name": "Extra-fine regular-fit lyocell-blend t-shirt",
-       "productUrl": "https://www.oysho.com/gb/extrafine-regularfit-lyocellblend-tshirt-l37581348",
+       "name": "Thermal base layer half-zip t-shirt",
+       "productUrl": "https://www.oysho.com/gb/thermal-base-layer-halfzip-tshirt-l30231890",
        "price": ""
       },
       {
-       "name": "Regular short sleeve cotton blend T-shirt",
-       "productUrl": "https://www.oysho.com/gb/regular-short-sleeve-cotton-blend-tshirt-l37141736",
+       "name": "Short-sleeve modal blend rib contrast tank top",
+       "productUrl": "https://www.oysho.com/gb/shortsleeve-modal-blend-rib-contrast-tank-top-l35717058",
        "price": ""
       },
       {
-       "name": "Comfortlux cross-back T-shirt",
-       "productUrl": "https://www.oysho.com/gb/comfortlux-crossback-tshirt-l32962292",
+       "name": "Cotton blend sleeveless T-shirt",
+       "productUrl": "https://www.oysho.com/gb/cotton-blend-sleeveless-tshirt-l30403378",
        "price": ""
       }
      ],
      "rej": {
-      "total": 531,
-      "noImage": 14,
+      "total": 579,
+      "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 266,
+      "dup": 299,
       "nonProduct": 10,
       "landing": 0,
-      "siteMenu": 96,
+      "siteMenu": 95,
       "offSite": 1
      }
     },
     {
      "url": "https://www.oysho.com/gb/womens-sports-tops-n5484",
-     "count": 62,
-     "productShaped": 62,
-     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
+     "count": 74,
+     "productShaped": 74,
+     "note": "",
      "sample": [
       {
-       "name": "Comfortlux raglan short-sleeved striped tank top",
-       "productUrl": "https://www.oysho.com/gb/comfortlux-raglan-shortsleeved-striped-tank-top-l35780086",
+       "name": "Comfortlux overlay tank top",
+       "productUrl": "https://www.oysho.com/gb/comfortlux-overlay-tank-top-l35711904",
        "price": ""
       },
       {
-       "name": "Comfortlux smock tank top",
-       "productUrl": "https://www.oysho.com/gb/comfortlux-smock-tank-top-l34281906",
+       "name": "Long Comfortlux tank top, square neckline, neck",
+       "productUrl": "https://www.oysho.com/gb/long-comfortlux-tank-top-square-neckline-neck-l34788906",
        "price": ""
       },
       {
-       "name": "Halter houndstooth print tank top",
-       "productUrl": "https://www.oysho.com/gb/halter-houndstooth-print-tank-top-l35759816",
+       "name": "Short-sleeve modal blend rib contrast tank top",
+       "productUrl": "https://www.oysho.com/gb/shortsleeve-modal-blend-rib-contrast-tank-top-l35717058",
        "price": ""
       }
      ],
      "rej": {
-      "total": 295,
+      "total": 328,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 114,
+      "dup": 136,
       "nonProduct": 8,
       "landing": 0,
-      "siteMenu": 96,
+      "siteMenu": 95,
       "offSite": 1
      }
     },
     {
      "url": "https://www.oysho.com/us/womens-sweatshirts-n4922",
-     "count": 55,
-     "productShaped": 55,
+     "count": 61,
+     "productShaped": 61,
      "note": "",
      "sample": [
       {
-       "name": "Half-zip sweatshirt with modal brushed",
-       "productUrl": "https://www.oysho.com/us/halfzip-sweatshirt-with-modal-brushed-l36923158",
+       "name": "Polar zip sweatshirt",
+       "productUrl": "https://www.oysho.com/us/polar-zip-sweatshirt-l37415602",
        "price": ""
       },
       {
-       "name": "High-neck jacket with modal",
-       "productUrl": "https://www.oysho.com/us/highneck-jacket-with-modal-l36900321",
+       "name": "High-neck zip-up jacket",
+       "productUrl": "https://www.oysho.com/us/highneck-zipup-jacket-l36903920",
        "price": ""
       },
       {
@@ -126,28 +145,28 @@
       }
      ],
      "rej": {
-      "total": 285,
+      "total": 293,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 109,
+      "dup": 112,
       "nonProduct": 12,
       "landing": 0,
-      "siteMenu": 94,
+      "siteMenu": 93,
       "offSite": 1
      }
     },
     {
      "url": "https://www.oysho.com/gb/dresses-jumpsuits-n4954",
-     "count": 50,
-     "productShaped": 50,
+     "count": 62,
+     "productShaped": 62,
      "note": "",
      "sample": [
       {
-       "name": "Long flare Comfortlux fine-strap jumpsuit",
-       "productUrl": "https://www.oysho.com/gb/long-flare-comfortlux-finestrap-jumpsuit-l36282332",
+       "name": "Long seamless super extra warm jumpsuit",
+       "productUrl": "https://www.oysho.com/gb/long-seamless-super-extra-warm-jumpsuit-l36370825",
        "price": ""
       },
       {
@@ -162,33 +181,33 @@
       }
      ],
      "rej": {
-      "total": 261,
-      "noImage": 51,
+      "total": 292,
+      "noImage": 53,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 64,
+      "dup": 82,
       "nonProduct": 0,
       "landing": 0,
-      "siteMenu": 95,
+      "siteMenu": 94,
       "offSite": 1
      }
     },
     {
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
-     "count": 170,
-     "productShaped": 170,
+     "count": 180,
+     "productShaped": 180,
      "note": "",
      "sample": [
       {
-       "name": "Extra warm seamless jogger trousers in a cotton marl blend",
-       "productUrl": "https://www.oysho.com/gb/extra-warm-seamless-jogger-trousers-in-a-cotton-marl-blend-l36631398",
+       "name": "High rise Comfortlux flare trousers",
+       "productUrl": "https://www.oysho.com/gb/high-rise-comfortlux-flare-trousers-l31796222",
        "price": ""
       },
       {
-       "name": "Mottled wide-leg trousers",
-       "productUrl": "https://www.oysho.com/gb/mottled-wideleg-trousers-l36618947",
+       "name": "100% cashmere balloon knit trousers",
+       "productUrl": "https://www.oysho.com/gb/100-cashmere-balloon-knit-trousers-l36617631",
        "price": ""
       },
       {
@@ -198,43 +217,43 @@
       }
      ],
      "rej": {
-      "total": 653,
+      "total": 696,
       "noImage": 20,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 350,
-      "nonProduct": 16,
+      "dup": 382,
+      "nonProduct": 18,
       "landing": 0,
-      "siteMenu": 96,
+      "siteMenu": 95,
       "offSite": 1
      }
     }
    ],
-   "secs": 2656,
+   "secs": 2458,
    "dropped": 0,
    "cut": false,
    "sample": [
     {
-     "name": "Extra-fine regular-fit lyocell-blend t-shirt",
-     "productUrl": "https://www.oysho.com/gb/extrafine-regularfit-lyocellblend-tshirt-l37581348"
+     "name": "Thermal base layer half-zip t-shirt",
+     "productUrl": "https://www.oysho.com/gb/thermal-base-layer-halfzip-tshirt-l30231890"
     },
     {
-     "name": "Base layers long-sleeved lyocell blend t-shirt",
-     "productUrl": "https://www.oysho.com/gb/base-layers-longsleeved-lyocell-blend-tshirt-l37571632"
+     "name": "Technical long-sleeved half-zip t-shirt",
+     "productUrl": "https://www.oysho.com/gb/technical-longsleeved-halfzip-tshirt-l37593896"
     },
     {
-     "name": "Relaxed fit t-shirt with baker neckline and long sleeve",
-     "productUrl": "https://www.oysho.com/gb/relaxed-fit-tshirt-with-baker-neckline-and-long-sleeve-l37585350"
+     "name": "Technical semi-sheer long-sleeved t-shirt",
+     "productUrl": "https://www.oysho.com/gb/technical-semisheer-longsleeved-tshirt-l37596098"
     },
     {
-     "name": "Striped relaxed long-sleeved 100% cotton T-shirt",
-     "productUrl": "https://www.oysho.com/gb/striped-relaxed-longsleeved-100-cotton-tshirt-l37575172"
+     "name": "Relaxed fit long-sleeved 100% cotton T-shirt",
+     "productUrl": "https://www.oysho.com/gb/relaxed-fit-longsleeved-100-cotton-tshirt-l37583350"
     },
     {
-     "name": "Brushed relaxed long-sleeved T-shirt",
-     "productUrl": "https://www.oysho.com/gb/brushed-relaxed-longsleeved-tshirt-l37573352"
+     "name": "Relaxed raglan 100% cotton contrast t-shirt",
+     "productUrl": "https://www.oysho.com/gb/relaxed-raglan-100-cotton-contrast-tshirt-l37574350"
     }
    ],
    "verdict": "자동화 가능"

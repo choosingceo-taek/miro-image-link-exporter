@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readPacsunDetails} from './pacsun-details.mjs';import {makeRecord} from './product-record.mjs';
+for(const hasFabric of [true,false])test('Pacsun Details bullets '+(hasFabric?'capture composition':'return immediately when composition is absent'),async()=>{
+ const prior={document:globalThis.document,location:globalThis.location};const bullets=['Low rise','Elastic waistband',...(hasFabric?['88% nylon, 12% elastane']:[]),'Machine washable'];const scope={querySelectorAll:()=>bullets.map(textContent=>({textContent}))};globalThis.location={hostname:'www.pacsun.com'};globalThis.document={querySelectorAll:s=>s.includes('.product-details')?[scope]:[]};
+ try{const result=await readPacsunDetails();assert.equal(result.material,hasFabric?'88% nylon, 12% elastane':null);assert.match(result.description,/Elastic waistband/);const record=makeRecord({name:'Pants',image:'https://example.com/a.jpg',material:'cotton'},result,'https://www.pacsun.com/pants-12345678.html','pacsun');assert.equal(record.material,result.material);}finally{Object.assign(globalThis,prior);}
+});

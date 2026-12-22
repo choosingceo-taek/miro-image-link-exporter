@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {prepareCategory} from './queue.mjs';
+test('category preparation waits for load and performs bounded lazy loading',async()=>{let calls=0;await prepareCategory({tabs:{get:async()=>({status:'complete'})},scripting:{executeScript:async()=>{calls++;return[{result:{blocked:false}}];}}},1,{pause:async()=>{}});assert.equal(calls,5);});
+test('access restriction halts preparation',async()=>{await assert.rejects(prepareCategory({tabs:{get:async()=>({status:'complete'})},scripting:{executeScript:async()=>[{result:{blocked:true}}]}},1,{pause:async()=>{}}),e=>e.accessBlocked);});
+test('queue cancellation is honored before another page request',async()=>{await assert.rejects(prepareCategory({},1,{cancelled:()=>true}),/stopped/);});

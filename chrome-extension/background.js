@@ -163,7 +163,8 @@ async function selfUpdateCheck() {
     return true;
   } catch (e) { return false; }   // 덮어쓰는 도중(반쯤 쓴 manifest)이면 다음 확인 때
 }
-try { chrome.alarms.create(SELF_UPDATE, { periodInMinutes: 20 }); } catch (e) {}
+// 1분마다 — 폴더의 manifest 를 읽는 것뿐이라 싸다. update-now.bat 을 누르면 1분 안에 새 버전으로 바뀐다(1.7.32 전에는 20분).
+try { chrome.alarms.create(SELF_UPDATE, { periodInMinutes: 1 }); } catch (e) {}
 
 chrome.alarms.onAlarm.addListener(async (alarm) => {
   if (alarm.name === KEEPALIVE) return;   // 깨우는 것 자체가 목적 — 할 일 없음
@@ -300,9 +301,13 @@ function asGroups(input) {
   return [...byHost.values()];
 }
 
-// ── 혼용률 추출 — worker/fabric-extractor.js 의 compFromText 와 같은 규칙.
-// 확장은 단일 파일로 자립해야 해서 복사본을 두되, scripts/test-composition.mjs 가
-// 두 파일의 FIBRES·정규식이 어긋나면 CI에서 실패시킨다.
+// ── 혼용률 추출 — worker/fabric-extractor.js 의 'const FIBRES' 부터 LABELLED_COMP_RX 까지를 글자 그대로 옮긴 것.
+// 확장은 단일 파일로 자립해야 해서 복사본을 두되, scripts/test-composition.mjs 가 두 구간이 글자 하나라도 다르면 CI 에서 실패시킨다.
+// 1.7.31 전에는 손으로 옮긴 옛 규칙(11/26 규칙 없음)이라 "57% Pima Cotton 38% Modal" 이 "Cotton 95% / Modal 5%",
+// "95% Supima Cotton 5% Spandex" 가 "Cotton 100%", "48% TENCEL™ Modal" 이 Lyocell 로 읽혔다(2026-11-30 Lululemon 실측 구조).
+// worker 함수는 [{material, percent, line}] 을 돌려준다 — 확장은 아래 compFromText/compFromHtml 로 저장 형식 문자열을 쓴다.
+const WCOMP = (() => {
+// ── worker 혼용률 블록 시작
 const FIBRES = {
   cotton: 'Cotton', 'organic cotton': 'Cotton', polyester: 'Polyester',
   'recycled polyester': 'Polyester', elastane: 'Elastane', spandex: 'Elastane',
@@ -318,6 +323,18 @@ const FIBRES = {
   ecovero: 'Viscose', micromodal: 'Modal', 'micro modal': 'Modal', 'sea cell': 'Lyocell',
   // 금속사 — Oasis 는 "Main: 60% Nylon, 40% Metal", "8% Metallic" 로 적는다. 모르면 겉감 줄이 조각이 되어 안감 줄이 대신 뽑혔다.
   metallic: 'Metallic', 'metallic fibre': 'Metallic', 'metallic fiber': 'Metallic', metal: 'Metallic', lurex: 'Metallic',
+  // 2026-11-26 Mint velvet "31% metallised fibre, 69% viscose" · ba&sh "62% VISCOSE / 38% METALLIZED FIBER" — 철자만 다른 금속사.
+  'metallised fibre': 'Metallic', 'metallized fibre': 'Metallic', 'metallised fiber': 'Metallic', 'metallized fiber': 'Metallic',
+  // 2026-11-26 ba&sh 데님 "92% COTTON / 6% ELASTOMULTIESTER / 2% ELASTANE" — 폴리에스테르계 신축사(EU 섬유 이름 그대로 둔다).
+  elastomultiester: 'Elastomultiester',
+  // 2026-11-26 Poetry "50% hemp 44% organic cotton 6% yak" — 야크 털을 몰라 합 94% 조각이 되어 통째로 비었다.
+  yak: 'Yak',
+  // 줄임말 — 2026-11-26 Dickies "77%Poly 20%Rayon 3%Spandex" · "55%CTN 34%POLY 8%NYLON 3%SPAN". 퍼센트 바로 뒤에서만 섬유로
+  // 읽힌다(COMP_RX 의 앞 방향은 수식어가 없을 때 이 낱말 자체가 섬유 자리다). 두 글자 줄임말(PA·EL·CO)은 오탐이 커서 넣지 않는다.
+  poly: 'Polyester', ctn: 'Cotton', span: 'Elastane',
+  // 프랑스어 표기 — 2026-11-26 ba&sh 프랑스어 페이지 "85% LAINE / 14% POLYAMIDE / 1% ELASTHANNE". 'lin'(리넨)은 짧아 오탐이 커서 뺀다.
+  laine: 'Wool', coton: 'Cotton', soie: 'Silk', cachemire: 'Cashmere', 'élasthanne': 'Elastane', elasthanne: 'Elastane',
+  // 한국어 표기. 한 글자짜리(면·울)는 '화면'·'서울' 같은 낱말에 걸려 오탐이 나므로 뺀다.
   폴리에스테르: 'Polyester', 나일론: 'Nylon', 스판덱스: 'Elastane', 레이온: 'Viscose',
   모달: 'Modal', 리넨: 'Linen', 실크: 'Silk', 캐시미어: 'Cashmere', 아크릴: 'Acrylic',
   비스코스: 'Viscose', 텐셀: 'Lyocell', 라이오셀: 'Lyocell',
@@ -326,6 +343,8 @@ const FIBRE_ALT = Object.keys(FIBRES)
   .sort((a, z) => z.length - a.length)
   .map((k) => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
   .join('|');
+// \b 는 한글에 걸리지 않는다(한글은 \w 가 아니라 '폴리에스테르' 앞뒤에 경계가 없다).
+// 그래서 경계 대신 "라틴 문자와 붙어 있지 않을 것" 으로 판정한다.
 // 퍼센트와 섬유 이름 사이에 수식어가 끼는 표기가 흔하다:
 //   "100% Peruvian pima cotton"  "90% LENZING™ ECOVERO™ Viscose"  "29% Organically Grown Cotton"
 // 반대 방향도 마찬가지다 — "Silk (mulberry) 5%" 처럼 괄호나 낱말이 끼면 놓친다.
@@ -348,6 +367,14 @@ const MOD_BAD_RX = /\b(off|sale|extra|save|discount|up|only|from|code|order|ship
 //    진짜 소재("Waffle Thermal: 60% Cotton, 40% Polyester")와 섞여 판단을 못 하거나, 메뉴 값이 그대로 저장됐다.
 const PCT_THEN_FIBRE_RX = new RegExp('^\\d{1,3}\\s*%\\s*(?:of\\s+)?(?:[A-Za-z™®\'’-]{2,20}\\s+){0,4}?(?:' + FIBRE_ALT + ')(?![A-Za-z])', 'i');
 const NAV_AFTER_RX = /^\s+(?:shop|collection|edit|essentials|capsule|store)\b/i;
+// 상표 이름 뒤에 섬유의 일반 이름이 붙은 표기 — 일반 이름이 섬유다. 2026-11-26 Spanx "44% Tencel™ Modal"(텐셀은 상표 — 모달인데
+// Lyocell 로 읽혔다) · Poetry "79% TENCEL™ lyocell 21% virgin wool"(뒤의 'lyocell 21%' 를 섬유+퍼센트로 다시 읽어 조각이 됐다) ·
+// Athleta "25% LYCRA® Elastane". 상표 뒤의 일반 이름까지 한 항목으로 먹고, 섬유는 일반 이름으로 적는다(m.fibKey).
+const BRAND_FIBRE_RX = /^(?:tencel|lycra|ecovero)$/i;
+const ABBR_FIBRE_RX = /^(?:poly|ctn|span)$/i;
+// 같은 섬유의 다른 이름이 바로 붙은 표기도 한 항목이다 — 2026-11-26 Banana Republic "84% viscose rayon, 15% LENZING™ ECOVERO™
+// (viscose rayon), 1% elastane spandex": 'rayon'·'(viscose rayon)'·'spandex' 꼬리 때문에 같은 섬유 둘이 이어지지 못해 통째로 비었다.
+const BRAND_TAIL_RX = new RegExp('^\\s*[\u2122\u00ae]?\\s*\\(?\\s*(' + FIBRE_ALT + ')(?![A-Za-z])(?:\\s+(?:' + FIBRE_ALT + ')(?![A-Za-z]))?\\s*\\)?', 'i');
 function compMatchAll(src) {
   const rx = new RegExp(COMP_RX.source, 'gi');
   const out = [];
@@ -359,11 +386,29 @@ function compMatchAll(src) {
       if (PCT_THEN_FIBRE_RX.test(src.slice(pctAt, pctAt + 120))) { rx.lastIndex = pctAt; continue; }
     }
     if (NAV_AFTER_RX.test(src.slice(m.index + m[0].length, m.index + m[0].length + 20))) continue;
+    // 줄임말(poly·ctn·span)은 퍼센트 바로 뒤에 수식어 없이 붙었을 때만 섬유다 — "Wing span 100%"·"100% of the span" 같은 글을 섬유로 읽지 않게.
+    if (ABBR_FIBRE_RX.test(String(g.fibr || '').trim()) || (ABBR_FIBRE_RX.test(String(g.fibf || '').trim()) && String(g.modf || '').trim())) continue;
+    if (g.fibf) {
+      const end = m.index + m[0].length;
+      const tail = src.slice(end, end + 40).match(BRAND_TAIL_RX);
+      const own = FIBRES[g.fibf.toLowerCase().trim()];
+      if (tail && BRAND_FIBRE_RX.test(g.fibf.trim()) && !BRAND_FIBRE_RX.test(tail[1])) { m.fibKey = tail[1]; m.tailEnd = end + tail[0].length; rx.lastIndex = m.tailEnd; }
+      else if (tail && FIBRES[tail[1].toLowerCase()] === own && !/\d/.test(tail[0])) { m.tailEnd = end + tail[0].length; rx.lastIndex = m.tailEnd; }
+    }
     out.push(m);
   }
   return out;
 }
-// 두 줄(두 원단)로 볼 수 있는 거리·부위 이름 — worker 의 PART_GAP 주석 참고(같은 규칙).
+// 이 자리의 섬유 이름(상표 뒤 일반 이름이 있으면 그것)
+const fibKeyOf = (m) => String(m.fibKey || m.groups.fibf || m.groups.fibr || '').toLowerCase().trim();
+const matchEnd = (m) => m.tailEnd || (m.index + m[0].length);
+
+// 두 원단(겉감/안감 등)으로 볼 수 있는 거리. 두 벌이 이보다 멀리 떨어져 있고 둘 다 부위 이름
+// (OUTER SHELL · LINING …)이 붙어 있지 않으면, 한 옷의 두 원단이 아니라 서로 다른 곳에서 온
+// 조각이다. 2026-11-24 Zara: 숨은 메뉴의 "PARTYWEAR 100% WOOL | CASHMERE" 와 3,400자 뒤의 진짜
+// 소재 "100% cotton" 이 두 줄로 묶여 면 티셔츠가 "Wool 100% / Cotton 100%" 로 읽혔다.
+// 어느 쪽이 맞는지 글만으로는 알 수 없으므로 그럴 때는 아무것도 돌려주지 않는다 —
+// 틀린 값이 저장되는 것보다 비어 있는 편이 낫다.
 const PART_GAP = 300;
 const PART_LABEL_RX = /(?<![A-Za-z])(?:outer|shell|lining|lined|main|body|contrast|trim|inner|filling|fill|padding|wadding|insert|pocket|sleeve|collar|cuff|rib|lace|embroidery|겉감|안감|배색|충전재)(?![A-Za-z])[^%]{0,24}$/i;
 // 낱말 없이 "100% 섬유" 만 셋 이상 줄줄이 붙은 자리는 한 옷의 소재가 아니라 배지·메뉴·필터 목록이다.
@@ -378,8 +423,8 @@ function bareRunAt(src) {
   const ms = [];
   for (const m of compMatchAll(String(src || ''))) {
     const g = m.groups;
-    const fib = FIBRES[String(g.fibf || g.fibr || '').toLowerCase().trim()];
-    if (fib) ms.push({ at: m.index, end: m.index + m[0].length, pct: Number(g.pctf || g.pctr), fib });
+    const fib = FIBRES[fibKeyOf(m)];
+    if (fib) ms.push({ at: m.index, end: matchEnd(m), pct: Number(g.pctf || g.pctr), fib });
   }
   const out = new Set();
   for (let i = 0; i < ms.length;) {
@@ -396,9 +441,13 @@ function bareRunAt(src) {
 // 부위 이름 — 겉감(main)이 보이면 장식(trim·rib·주머니 안감 …) 줄은 혼용률이 아니다. 2026-11-25 Boden:
 // "Main: 50% recycled polyester, 30% polyester, 20% elastane · Trims: 100% polyester" 에서 겉감이 같은 섬유 두 번
 // (재생 폴리 + 폴리)이라 조각으로 끊기고, 온전한 한 벌인 장식 줄 "Polyester 100%" 만 남아 저장됐다.
-const PART_MINOR_RX = /(?<![A-Za-z])(?:trims?|trimming|rib(?:bing|bed)?|pocket(?:\s+lining)?|pocketing|contrast|combo|embroidery|lace|cuffs?|collar|binding|piping|insert|applique|appliqué|패치|배색)(?![A-Za-z])[^%]{0,24}$/i;
+// 'secondary fabric' · 'tertiary fabric' — 2026-11-26 Vanessa Bruno "Composition : 100% viscose. Secondary fabric 100% cotton. Embroidery 100% polyester"
+// (배색 원단 — combo 와 같이 본다).
+const PART_MINOR_RX = /(?<![A-Za-z])(?:trims?|trimming|rib(?:bing|bed)?|pocket(?:\s+lining)?|pocketing|contrast|combo|secondary(?:\s+fabric)?|tertiary(?:\s+fabric)?|embroidery|lace|cuffs?|collar|binding|piping|insert|applique|appliqué|패치|배색)(?![A-Za-z])[^%]{0,24}$/i;
 const PART_LINING_RX = /(?<![A-Za-z])(?:lining|lined|안감)(?![A-Za-z])[^%]{0,24}$/i;
-const PART_MAIN_RX = /(?<![A-Za-z])(?:main|shell|outer|body|self|base\s+fabric|겉감)(?![A-Za-z])[^%]{0,24}$/i;
+// 하이픈에 붙은 낱말은 부위 이름이 아니다 — 2026-11-26 Spanx: 깨진 클래스 글 'leading-[var(--body-leading)]"> Bodice:' 의 'body' 를
+// 겉감으로 읽어 'Bottom:' 줄을 장식으로 뺐다.
+const PART_MAIN_RX = /(?<![A-Za-z-])(?:main|shell|outer|body|self|base\s+fabric|겉감)(?![A-Za-z-])[^%]{0,24}$/i;
 function partRole(src, at, end) {
   // 값 뒤 괄호에 부위가 붙는 표기가 먼저다 — Tuckernuck "100% Cotton (outer), 100% Viscose (embroidery), 100% Polyester (lace)"
   // (앞쪽 40자에는 앞 줄의 "(outer)," 가 들어 있어 앞에서 찾으면 틀린다)
@@ -415,13 +464,22 @@ function partRole(src, at, end) {
   return '';
 }
 // 소재 제목("Materials & Care" · "Composition:" · "Fabric content") 바로 뒤에 온 줄 — 여러 조성이 섞인 창에서 이 상품의 것.
-const COMP_TITLE_RX = /(?:composition|materials?(?:\s*(?:&|and)\s*care)?|fabric(?:\s+content)?|content|소재|혼용률?)\s*[:：]?\s*$/i;
+// 'Fabric & care' 도 소재 제목이다 — 2026-11-26 Gap 계열(Gap·Old Navy·Banana Republic·Athleta)이 이 제목을 쓰고, 같은 창의 추천 카드 이름
+// "100% Cotton Track Sweater Pants" 가 둘째 조성으로 잡혀 통째로 비었다.
+const COMP_TITLE_RX = /(?:composition|materials?(?:\s*(?:&|and)\s*care)?|fabric(?:\s+content|\s*(?:&|and)\s*care)?|content|소재|혼용률?)\s*[:：]?\s*$/i;
 // 같은 섬유가 쉼표·빗금만 사이에 두고 곧바로 다시 나오면(재생 폴리 + 폴리) 한 벌 안의 같은 섬유다 — 더한다.
 const SAME_FIBRE_GAP_RX = /^[\s,;\/&+]*(?:and\s+)?$/i;
+// 쉼표로 이어진 한 목록 안에 부위 이름이 끼면 거기서 한 벌이 끝난다 — 2026-11-26 Mint Velvet
+// "Composition: Main, 41% polyamide, 59% viscose,lining, 3% elastane, 97% polyester": 겉감(100%) 뒤 3% 가 105% 안이라 겉감에
+// 붙고, 97% 에서 넘쳐 '합 100% 넘는 목록'으로 통째로 버려졌다. 부위 이름 뒤에 콜론이 오거나(Lining:) 안감·Main N 뒤에 쉼표가 오면 끊는다.
+const ITEM_GAP = 120;
+const PART_BREAK_RX = /(?<![A-Za-z])(?:(?:lining|main(?:\s*\d+)?|shell|outer(?:\s+shell)?|body|trims?|contrast|pocket(?:ing|\s+lining)?|rib|lace|insert)\s*[:：]|(?:lining|main\s*\d+)\s*,)/i;
 function compFromText(text) {
   // 한 옷에 원단이 두 가지인 경우가 있다 — 겉감/안감, 몸판/배색, 색상별 사양.
+  //   "Shell: 100% Cotton. Lining: 100% Polyester"
+  //   "100% Cotton Jersey, Heather Gray: 90% Cotton/10% Polyester"
   // 한 줄로 더하면 200% 나 110% 가 되어 없는 조성이 되고, 하나만 남기면 나머지
-  // 원단을 잃는다. 한 벌이 100% 에 차면 줄을 바꿔 이어 담는다(worker 와 같은 규칙).
+  // 원단을 잃는다. 그래서 한 벌이 100% 에 차면 줄을 바꿔 이어 담는다.
   const src = String(text || '').slice(0, 16000);
   const bare = bareRunAt(src);   // 배지·메뉴 목록(위 bareRunAt 주석)은 건너뛴다
   const groups = [];
@@ -433,80 +491,153 @@ function compFromText(text) {
     const g = m.groups;
     const pct = Number(g.pctf || g.pctr);
     const mods = String(g.modf || g.modr || '');
-    const key = String(g.fibf || g.fibr || '').toLowerCase().trim();
+    const key = fibKeyOf(m);
     const material = FIBRES[key];
     if (!material || !Number.isFinite(pct) || pct <= 0 || pct > 100) continue;
     // "20% off cotton tees" 같은 판촉 문구를 소재로 읽지 않는다.
     if (mods && MOD_BAD_RX.test(mods)) continue;
-    // 같은 섬유가 곧바로 다시 나오면(재생 폴리 + 폴리) 더한다(worker 와 같은 규칙).
+    // 목록 안에 부위 이름(Lining: · ",lining," · ",main 2,")이 끼면 앞 벌을 닫는다(PART_BREAK_RX).
+    if (cur.length && PART_BREAK_RX.test(src.slice(gEnd, m.index))) flush();
+    // 한 목록의 항목은 붙어 있다 — 120자 넘게 떨어진 퍼센트는 다른 글이다. 2026-11-26 Gap: 설명의 "Made with 14% recycled
+    // polyester" 와 몇 문장 뒤 "Fabric & care 86% Cotton, 14% Recycled Polyester" 가 한 벌로 묶였다.
+    if (cur.length && m.index - gEnd > ITEM_GAP) flush();
+    // 같은 섬유가 곧바로 다시 나오면(재생 폴리 + 폴리) 더한다(SAME_FIBRE_GAP_RX).
     if (cur.length && seen.has(material) && total + pct <= 105 && SAME_FIBRE_GAP_RX.test(src.slice(gEnd, m.index))) {
-      const k = cur.findIndex((c) => c.startsWith(material + ' '));
-      cur[k] = material + ' ' + (Number(cur[k].match(/(\d+)%/)[1]) + pct) + '%';
-      total += pct; gEnd = m.index + m[0].length;
+      cur.find((c) => c.material === material).percent += pct;
+      total += pct; gEnd = matchEnd(m);
       continue;
     }
+    // 같은 섬유가 다시 나오거나 합이 100 을 넘기려 하면 한 벌이 끝난 것이다.
     if (cur.length && !seen.has(material) && pct < 100 && total + pct > 105 && /^\s*[,\/;+&]\s*$/.test(src.slice(gEnd, m.index))) { ovf = true; flush(); groups[groups.length - 1].ovfNext = true; }
     if (cur.length && (seen.has(material) || total + pct > 105)) flush();
     if (!cur.length) gStart = m.index;
-    cur.push(material + ' ' + pct + '%');
-    gEnd = m.index + m[0].length;
+    cur.push({ material, percent: pct });
+    gEnd = matchEnd(m);
     total += pct;
     seen.add(material);
     if (cur.length >= 8) flush();
-    if (groups.length >= 4) break;
+    if (groups.length >= 4) break;   // 그만큼 나오면 여러 상품이 섞인 페이지다
   }
   flush();
-  if (!groups.length) return '';
-  const sum = (g) => g.items.reduce((n, c) => n + Number(c.match(/(\d+)%/)[1]), 0);
-  // 겉감(main) 줄이 있으면 장식(minor) 줄은 뺀다. 겉감이 온전하지 않으면 빈 값(worker 와 같은 규칙).
+  if (!groups.length) return [];
+  // 겉감(main) 줄이 있으면 장식(minor) 줄은 뺀다. 겉감이 온전한 한 벌이 아니면 아무것도 돌려주지 않는다 —
+  // 장식 줄만 남겨 그것을 상품 소재로 저장하는 것보다 빈 칸이 낫다.
   // 사이트 공통 '원단 안내'(FABRIC GUIDE · glossary) 안의 조성은 이 상품의 것이 아니다(Goldie).
   for (let i = groups.length - 1; i >= 0; i--) if (/(?:fabric|material)s?\s+guide|glossary/i.test(src.slice(Math.max(0, groups[i].start - 120), groups[i].start))) groups.splice(i, 1);
   for (const g of groups) g.role = partRole(src, g.start, g.end);
   if (groups.some((g) => g.role === 'main')) {
-    if (!groups.some((g) => g.role === 'main' && sum(g) >= 95 && sum(g) <= 105)) return '';
+    const mains = groups.filter((g) => g.role === 'main');
+    const mainWhole = mains.some((g) => { const t = g.items.reduce((n, c) => n + c.percent, 0); return t >= 95 && t <= 105; });
+    if (!mainWhole) return [];
     // 부위 이름이 없는 줄도 뺀다 — 설명 글의 "100% Wool 100% Cotton" 처럼 겉감·장식을 이름 없이 늘어놓은 줄이
     // 'Body: 100% wool · Trim: 100% cotton' 보다 앞에 오면 장식이 둘째 줄로 붙었다(Rag & bone Lucy henley).
     for (let i = groups.length - 1; i >= 0; i--) if (groups[i].role !== 'main' && groups[i].role !== 'lining') groups.splice(i, 1);
+  } else if (groups.some((g) => g.role === 'minor') && groups.some((g) => g.role !== 'minor' && (() => { const t = g.items.reduce((n, c) => n + c.percent, 0); return t >= 95 && t <= 105; })())) {
+    // 겉감이라는 이름은 없어도 이름 없는 온전한 한 벌이 있으면 장식·배색(minor) 줄은 뺀다 —
+    // Vanessa Bruno "Composition : 100% viscose. Secondary fabric 100% cotton. Embroidery 100% polyester" 는 세 줄이라 통째로 비었다.
+    for (let i = groups.length - 1; i >= 0; i--) if (groups[i].role === 'minor') groups.splice(i, 1);
   }
-  // 100% 를 넘긴 목록과 그 꼬리 조각은 버린다(worker 와 같은 규칙).
+
+  const asLine = (g) => g.items.map((c) => c.material + ' ' + c.percent + '%').join(' / ');
+  // 온전한 한 벌(합 95~105)만 남긴다. 어중간한 조각은 다른 상품에서 새어 든 것이다.
+  // 100% 를 넘긴 목록(ovf)과 그 꼬리 조각은 둘 다 버린다 — 어느 숫자가 틀렸는지 알 수 없다.
   const titledAt = (g) => COMP_TITLE_RX.test(src.slice(Math.max(0, g.start - 30), g.start));
   const ovfTitled = groups.some((g, i) => (g.ovf || (i > 0 && groups[i - 1].ovf)) && titledAt(g));
   for (let i = groups.length - 1; i >= 0; i--) if (groups[i].ovf || (i > 0 && groups[i - 1].ovf)) groups.splice(i, 1);
   // 소재 제목 바로 뒤의 목록이 틀린 표기라 버렸으면, 뒤에 남은 다른 조성(추천 카드 등)으로 대신하지 않는다.
-  if (ovfTitled) return '';
-  const whole = groups.filter((g) => sum(g) >= 95 && sum(g) <= 105);
+  if (ovfTitled) return [];
+  const whole = groups.filter((g) => {
+    const t = g.items.reduce((n, c) => n + c.percent, 0);
+    return t >= 95 && t <= 105;
+  });
+  // 다른 줄의 일부를 되풀이한 줄은 뺀다 — 2026-11-26 Everlane "Materials: 97% Organic Cotton 3% Elastane Why It's Better This style is
+  // made with 97% organic cotton" 이 'Cotton 97% / Elastane 3% ‖ Cotton 97%' 두 줄이 됐다(97% 하나도 95~105 라 '온전한 한 벌'로 쳤다).
+  for (let i = whole.length - 1; i >= 0; i--) {
+    const g = whole[i];
+    if (whole.some((o) => o !== g && o.items.length > g.items.length && g.items.every((c) => o.items.some((x) => x.material === c.material && x.percent === c.percent)))) whole.splice(i, 1);
+  }
+  // 같은 줄이 반복되면 한 번만 ("100% Cotton ... 100% Cotton lining").
   const uniq = [];
   const seenLine = new Set();
   for (const g of whole) {
-    const k = g.items.join(' / ');
+    const k = asLine(g);
     if (seenLine.has(k)) continue;
     seenLine.add(k);
     uniq.push(g);
   }
-  // 셋 이상이면 섞인 것 — 단 첫 줄만 소재 제목 바로 뒤면 그 줄(worker 와 같은 규칙).
+  // 서로 다른 조성이 셋 이상이면 한 옷의 원단이 아니라 여러 상품이 섞인 것이다 — 단 첫 줄이 소재 제목 바로 뒤이고
+  // 다른 줄은 그렇지 않으면 첫 줄이 이 상품의 것이다(Oak + Fort 'Materials & Care 55% Cotton, …' 뒤에 메뉴·추천의 조성).
   const titled = (g) => COMP_TITLE_RX.test(src.slice(Math.max(0, g.start - 30), g.start));
   if (uniq.length >= 2 && titled(uniq[0]) && !uniq.slice(1).some(titled) && uniq[1].start - uniq[0].end > PART_GAP) uniq.splice(1);
-  if (!uniq.length || uniq.length > 2) return '';
-  // 두 줄이면 가깝거나 둘 다 부위 이름이 붙어 있어야 한 옷의 두 원단이다.
+  if (!uniq.length || uniq.length > 2) return [];
+  // 두 줄이면 한 옷의 두 원단인지 본다 — 가깝거나, 둘 다 부위 이름이 붙어 있어야 한다(PART_GAP 주석).
   if (uniq.length === 2) {
     const near = uniq[1].start - uniq[0].end <= PART_GAP;
     const labelled = (g) => PART_LABEL_RX.test(src.slice(Math.max(0, g.start - 40), g.start));
-    if (!near && !(labelled(uniq[0]) && labelled(uniq[1]))) return '';
+    if (!near && !(labelled(uniq[0]) && labelled(uniq[1]))) return [];
   }
-  return uniq.map((g) => g.items.join(' / ')).join('\n');
+  // 줄 번호를 달아 돌려준다 — 문자열로 바꿀 때 이 번호로 줄을 나눈다.
+  return uniq.flatMap((g, n) => g.items.map((c) => ({ ...c, line: n })));
 }
 
 
-// ── 페이지 HTML 전체에서 혼용률 — worker 의 compFromHtml 과 같은 규칙.
-// ① compFromText 는 앞 16000자만 본다. 메뉴·배너가 길면 소재가 그 뒤로 밀려
-//    페이지에 적혀 있는데도 못 읽는다 → 퍼센트+섬유 주변만 잘라서 넘긴다.
-// ② 소재 설명이 페이지 JSON 안에만 있는 사이트가 많다. 본문에서 못 찾았을 때만
-//    스크립트를 보고, 여러 상품이 섞였을 수 있어 합이 105%를 넘으면 버린다.
+// ── 값이 "쓸 수 있는" 값인지 ────────────────────────────────────────────
+// 엑셀 열을 여는 기준(95%)은 "채워졌나"가 아니라 "옳은가"여야 한다. 채움률만
+// 세면 '[object Object]' 도, "Cotton 60%" 처럼 절반만 뽑힌 것도 채운 것으로
+// 잡혀서, 기준선을 넘겨 놓고 정작 표는 못 쓰는 상태가 된다.
+//
+// 혼용률이 옳다 = 모든 항목이 "섬유 NN%" 꼴이고, 합이 한 겹(100% 안팎)이거나
+// 겉감+안감 두 겹(200% 안팎)이다. 60% 하나만 있으면 나머지를 놓친 것이므로 버린다.
+const COMP_ITEM_RX = /^[A-Za-z][A-Za-z ]{1,24} (\d{1,3})%$/;
+function validComp(s) {
+  const t = String(s || '').trim();
+  if (!t || t.includes('[object Object]')) return false;
+  // 원단이 두 가지면 줄이 나뉜다("Cotton 100%\nPolyester 100%"). 줄마다 따로 본다.
+  const lines = t.split('\n').map((x) => x.trim()).filter(Boolean);
+  if (!lines.length || lines.length > 2) return false;
+  for (const line of lines) {
+    const parts = line.split(' / ');
+    if (parts.length > 8) return false;
+    let total = 0;
+    for (const p of parts) {
+      const m = p.match(COMP_ITEM_RX);
+      if (!m) return false;
+      const n = Number(m[1]);
+      if (!(n > 0 && n <= 100)) return false;
+      total += n;
+    }
+    // 190~210 은 겉감+안감이 한 줄에 담긴 예전 저장분 — 그대로 인정한다.
+    const ok = (total >= 95 && total <= 105) || (lines.length === 1 && total >= 190 && total <= 210);
+    if (!ok) return false;
+  }
+  return true;
+}
+// 컬러가 옳다 = 사람이 읽는 색 이름이다. 안내 문구("Select")·색상코드(#fff)·
+// 숫자만 있는 값은 엑셀에 실리면 오히려 헷갈린다.
+const COLOR_BAD_RX = /^(?:select|choose|colou?r|색상|컬러|선택|기타|없음|n\/a|none|null|undefined|\d+|#[0-9a-f]{3,8})$/i;
+function validColor(s) {
+  const t = String(s || '').trim();
+  if (!t || t.length > 40 || t.includes('[object Object]')) return false;
+  return !COLOR_BAD_RX.test(t);
+}
+
+// ── 페이지 HTML 전체에서 혼용률 ────────────────────────────────────────
+// compFromText 만 쓰면 두 가지를 놓친다.
+//
+// ① 앞 16000자만 본다. 상품 페이지는 메뉴·배너가 길어서 소재 설명이 그 뒤로
+//    밀리는 일이 흔하다 — 페이지에 버젓이 적혀 있는데 못 읽는다. 그래서 먼저
+//    "퍼센트+섬유" 가 처음 나오는 곳을 찾아 그 주변만 잘라서 넘긴다.
+//
+// ② 스크립트를 통째로 지우고 본다. 요즘 사이트는 소재 설명을 아코디언에 넣고
+//    내용은 페이지 JSON(__NEXT_DATA__, Shopify 하이드레이션 등)에만 담아 둔다.
+//    본문에서 못 찾았을 때만 스크립트 안을 본다 — 추천 상품 블록에 다른 상품의
+//    소재가 섞여 있을 수 있어서, 이 경로는 합이 105%를 넘으면 통째로 버린다.
 // 창은 "소재 제목(Composition·Materials·Fabric…)이 바로 앞에 붙은 자리"를 먼저 찾고, 없으면 첫 자리에서
 // 연다. 첫 자리가 메뉴·배너의 조각("100% WOOL | CASHMERE")이고 진짜 소재가 4000자 밖에 있으면
 // 조각 하나만 창에 들어와 그대로 틀린 값이 된다(2026-11-24 Zara 에서 본 모양).
 function compWindow(s) {
-  const COMP_HEAD_RX = /(?:composition|materials?|fabric(?:ation)?|content|outer shell|lining|소재|혼용률?)\s*[:：&a-z ]{0,20}$/i;
+  // 제목과 값 사이에 글머리 기호·대시가 끼는 표기도 제목으로 본다 — The White Company "Fabric • 100% cotton (organic)"(2026-11-30).
+  const COMP_HEAD_RX = /(?:composition|materials?|fabric(?:ation)?|content|outer shell|lining|소재|혼용률?)\s*[:：&a-z \u2022\u00b7|\u2013\u2014-]{0,20}$/i;
   const bare = bareRunAt(s);   // 배지·메뉴 목록에서는 창을 열지 않는다(Splendid)
   let first = null, headed = null;
   for (const m of compMatchAll(s)) {
@@ -523,8 +654,9 @@ function compWindow(s) {
 }
 function compFromHtml(html) {
   const h = String(html || '');
-  if (!h) return '';
-  // 메뉴(<nav>)·<template> 은 상품 본문이 아니다(worker 와 같은 규칙 — Zara 숨은 메뉴의 "100% WOOL").
+  if (!h) return [];
+  // 메뉴(<nav>)와 <template> 은 상품 본문이 아니다. Zara 의 숨은 메뉴에는 "100% WOOL | CASHMERE"
+  // 라는 기획전 이름이 있어, 그게 첫 "퍼센트+섬유"로 잡혀 엉뚱한 울 100% 가 섞였다(2026-11-24).
   const visible = h
     .replace(/<script[\s\S]*?<\/script>/gi, ' ')
     .replace(/<nav\b[\s\S]*?<\/nav>/gi, ' ')
@@ -535,29 +667,70 @@ function compFromHtml(html) {
     .replace(/<[^>]+>/g, ' ')
     .replace(/&nbsp;/gi, ' ').replace(/&amp;/gi, '&').replace(/\s+/g, ' ');
   const shown = compFromText(compWindow(visible) || visible);
-  if (shown) return shown;
+  if (shown.length) return shown;
 
+  // 스크립트는 소재 단서(퍼센트+섬유)가 든 것만 모은다. 예전엔 앞에서부터 80만 자를 채우면 멈춰,
+  // 페이지 맨 뒤에 붙는 상품 데이터(H&M 처럼 소재가 화면엔 없고 데이터에만 있는 페이지)를 못 봤다(2026-12-15).
+  // JSON 안에서는 \u003c, \", \/ 로 이스케이프돼 있다. 되돌리지 않으면 태그가
+  // 안 벗겨지고 "95% Cotton" 이 끊겨 보인다 — 하나씩 풀어서 본다.
+  const hasComp = new RegExp(COMP_RX.source, 'i');
   let scripts = '';
   for (const m of h.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/gi)) {
-    scripts += ' ' + m[1];
+    if (m[1].indexOf('%') < 0) continue;   // 퍼센트가 없으면 혼용률이 있을 수 없다
+    const t = m[1]
+      .replace(/\\u003c/gi, '<').replace(/\\u003e/gi, '>').replace(/\\u0026/gi, '&')
+      .replace(/\\"/g, '"').replace(/\\\//g, '/').replace(/\\[nrt]/g, ' ')
+      .replace(/<[^>]+>/g, ' ');
+    if (!hasComp.test(t)) continue;
+    scripts += ' ' + t;
     if (scripts.length > 800000) break;
   }
-  if (!scripts) return '';
-  const unesc = scripts
-    .replace(/\\u003c/gi, '<').replace(/\\u003e/gi, '>').replace(/\\u0026/gi, '&')
-    .replace(/\\"/g, '"').replace(/\\\//g, '/').replace(/\\[nrt]/g, ' ')
-    .replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  if (!scripts) return [];
+  const unesc = scripts.replace(/\s+/g, ' ');
   const win = compWindow(unesc);
-  if (!win) return '';
+  if (!win) return [];
   const out = compFromText(win);
-  if (!out) return '';
   // 스크립트 경로는 여러 상품이 섞이기 쉽다. 줄이 나뉘어 있으면(원단 두 가지)
   // 그건 한 상품의 표기가 아니라 다른 상품이 섞인 것으로 본다 — 본문과 달리
   // 여기서는 어느 상품의 것인지 확인할 방법이 없다.
-  if (out.includes('\n')) return '';
-  const total = out.split(' / ').reduce((n, c) => n + Number((c.match(/(\d+)%/) || [0, 0])[1]), 0);
-  return total > 105 ? '' : out;
+  // 단, "Composition: Main, …,main 2, …" 처럼 이 상품의 소재 문자열이 부위 이름과 함께 통째로 있으면 그 두 줄은 한 상품의 것이다 —
+  // 2026-11-26 Mint Velvet: 평 fetch 로 받은 HTML 에는 소재가 테마 설정 JSON('"content": " Composition: Main, 52% polyamide, 48% viscose,
+  // main 2, 84% lyocell, 16% polyester "')에만 있어 두 줄이라는 이유로 버려졌다(측정 실행 45779388161 표본).
+  if (out.some((c) => (c.line || 0) > 0)) return LABELLED_COMP_RX.test(win) ? out : [];
+  const total = out.reduce((n, c) => n + c.percent, 0);
+  return total > 105 ? [] : out;   // 여러 상품이 섞였을 가능성 — 버린다
 }
+// ── 페이지 JSON(parts/components) 소재가 이 상품의 것인가 ───────────────────
+// Massimo Dutti 형 페이지는 색상마다 상품 객체가 있고, 객체마다 "reference":"C<상품번호><색상>-…" 가 먼저 오고 그 뒤에
+// "compositionDetail":{"parts":[…]} 가 온다. 주소의 상품번호(…-l06863575)와 '바로 앞 reference' 가 다른 블록만 있으면
+// (추천·다른 상품의 JSON) 그 소재는 이 상품의 것이 아니다 — 쓰지 않는다. 주소에 상품번호가 없거나 reference 를 못 찾으면
+// 예전처럼 둔다(compFromPartsJson 이 고른다). 2026-11-26 실측: 읽힌 9쪽(측정 45794717936)의 블록은 모두 그 쪽 상품번호의 것이었다.
+function partsOwnerOk(html, url) {
+  const id = (String(url || '').match(/[lp](\d{7,9})(?:[?#./]|$)/i) || [])[1];
+  if (!id) return true;
+  const h = String(html || '').replace(/\\"/g, '"');
+  let own = false, other = false;
+  for (const m of h.matchAll(/"parts"\s*:\s*\[/g)) {
+    const before = h.slice(Math.max(0, m.index - 60000), m.index);
+    let last = '';
+    for (const r of before.matchAll(/"reference"\s*:\s*"C(\d{7,9})/g)) last = r[1];
+    if (!last) continue;
+    if (last.startsWith(id) || id.startsWith(last)) own = true; else other = true;
+  }
+  return own || !other;
+}
+const LABELLED_COMP_RX = /composition\s*[:：]\s*(?:main|shell|outer(?:\s+shell)?|body)\s*[,:：]/i;
+// ── worker 혼용률 블록 끝
+  return { compFromText, compFromHtml };
+})();
+// 항목 배열 → 저장 형식("Cotton 57% / Modal 38%", 원단이 둘이면 줄바꿈).
+function compStr(v) {
+  const lines = [];
+  for (const c of Array.isArray(v) ? v : []) { const n = c.line || 0; (lines[n] = lines[n] || []).push(c.material + ' ' + c.percent + '%'); }
+  return lines.filter(Boolean).map((l) => l.join(' / ')).join('\n');
+}
+function compFromText(text) { return compStr(WCOMP.compFromText(text)); }
+function compFromHtml(html) { return compStr(WCOMP.compFromHtml(html)); }
 
 // 상품 페이지 HTML 의 schema.org Product 에서 컬러·사이즈·가격을 뽑는다.
 // worker 의 fromJsonLd 축약판 — 확장은 자립형이라 복사가 불가피하다.
@@ -685,16 +858,18 @@ const DETAIL_PER_RUN = 100;
 // 혼용률은 0% 로 남았다. 그런 상품만 실제 탭으로 열어 렌더링된 화면에서 읽는다.
 // 탭은 느리므로(상품당 5~10초) 브랜드당 실행마다 상한을 둔다 — 남은 것은 다음 차례에.
 const TAB_PER_RUN = 40;
-// 혼용률이 거의 비어 있는 브랜드(저장된 상품 중 혼용률 있는 것이 20% 미만 — H&M·WHBM·Oysho·Sezane 등)는
+// 혼용률이 덜 찬 브랜드(저장된 상품 중 혼용률 있는 것이 80% 미만 — 1.7.33 전에는 20% 미만 — H&M·WHBM·Oysho·Sezane 등)는
 // 서버로도 fetch 로도 못 읽고 탭으로만 채워지므로, 하룻밤 40개로는 몇 주가 걸린다. 이런 브랜드만 상한을 올린다.
 // 대신 브랜드당 탭 읽기 시간을 묶어 뒤 브랜드의 목록 수집이 마감(06:00)에 밀려나지 않게 하고,
 // 마감이 가까우면(남은 시간 90분 미만) 평소 상한으로 돌아간다.
 const TAB_PER_RUN_LOW = 150;
-const TAB_LOW_COVERAGE = 0.2;
+// 채움률이 이보다 낮으면 탭 상한을 올린다. 0.2 였을 때는 한 번 실행으로 20% 를 넘긴 브랜드(Fatface 37% · Oysho 28% · Chico's 27%)가
+// 다음 실행부터 40개로 떨어져, 남은 수백 개를 채우는 데 열흘 넘게 걸릴 판이었다(2026-11-30). 마감·브랜드당 15분 묶음은 그대로다.
+const TAB_LOW_COVERAGE = 0.8;
 const TAB_LOW_BRAND_MS = 15 * 60 * 1000;
 const TAB_LOW_MIN_LEFT_MS = 90 * 60 * 1000;
-const TAB_GIVEUP = 6;
-const EMPTY_MARK_TRUSTED_SINCE = Date.UTC(2026, 10, 30, 9, 0);   // 1.7.31 배포 뒤(11/30 18:00 KST) — 이전의 혼용률 빈 표시(잘린 큰 페이지 포함)는 다시 읽는다
+const DIAG_PER_BRAND = 12;   // 브랜드마다 저장하는 자가 진단 표본 수(혼용률을 못 얻은 탭)
+const TAB_GIVEUP = 6;   // 처음 이만큼이 탭으로도 전부 막히면 이 브랜드는 오늘 탭 읽기를 접는다
 const CHALLENGE_RX = /access denied|pardon our interruption|are you a human|attention required|verify you are human|unusual traffic|press (and|&) hold|just a moment|enable javascript and cookies|request unsuccessful|incapsula incident|unable to process your request|internal server error/i;
 // fetch 로 받은 HTML 이 상품 페이지를 실제로 읽은 것인가(scripts/enrich-comp.mjs 의 realPage 와 같은 규칙).
 function realPage(html) {
@@ -754,19 +929,91 @@ function productRead(html, name) {
 //   ② 닫힌 소재·상세 칸만 펼친다 — 이미 열린 칸을 다시 눌러 닫지 않게 aria-expanded="true" 는 건너뜀
 //   ③ 퍼센트+섬유 글이 보일 때까지 기다리고, 늦게 그려지면 한 번 더 펼친다(최대 약 8초)
 //   ④ 웹 컴포넌트 안(shadow DOM)에 그려진 글도 HTML 뒤에 붙여 돌려준다
+//   ⑤ 소재 칸(Materials·Fabric·Composition·Care & Fabric·Product Details …)의 글을 DOM 에서 직접 떼어 hint 로 준다.
+//      숨은 칸(display:none·hidden)의 글도 textContent 로 읽는다. 추천 상품·메뉴·머리/꼬리 안의 칸은 뺀다.
+//      2026-11-30 실측: 페이지 전체에서 첫 퍼센트+섬유를 찾으면 추천 상품 제목(Joules "…100% Cotton T-Shirt")·
+//      판촉 문구(Garnet Hill "40% OFF CASHMERE")·마케팅 문구(Patagonia "50-100% recycled polyester")가 먼저 걸렸다.
 async function readRenderedPage() {
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
   const text = () => (document.body && document.body.innerText) || '';
   const rx = /composition|material|fabric|소재|혼용|content|details|description|features|fit\b|care|specifications|overview|highlights|product info/i;
-  const expand = () => {
+  // 같은 이름의 칸 버튼이 둘이면(데스크톱·모바일용, Lululemon "Materials & Care" ×2) 둘 다 누르면 같은 칸이
+  // 열렸다 도로 닫힌다. 이름마다 한 번만 누르고(화면에 보이는 것 먼저), 두 번째 펼치기에서는
+  // aria-expanded="false"(분명히 닫힘)인 것만 누른다 — 상태 표시가 없는 버튼을 또 누르면 닫힌다.
+  const clicked = new Set();
+  const expand = (again) => {
     for (const d of document.querySelectorAll('details')) d.open = true;
-    for (const b of document.querySelectorAll('button,[role="button"],[aria-expanded="false"]')) {
+    const bs = [...document.querySelectorAll('button,[role="button"],[aria-expanded="false"]')];
+    bs.sort((a, z) => (z.offsetParent !== null) - (a.offsetParent !== null));
+    for (const b of bs) {
       if (b.closest('nav,header,footer')) continue;
-      if (b.getAttribute('aria-expanded') === 'true') continue;   // 이미 열림 — 누르면 닫힌다
+      const st = b.getAttribute('aria-expanded');
+      if (st === 'true') continue;                                // 이미 열림 — 누르면 닫힌다
       if (b.tagName === 'SUMMARY') continue;                     // details 는 위에서 열었다
       const t = (b.textContent || '') + ' ' + (b.getAttribute('aria-label') || '');
-      if (t.length < 80 && rx.test(t)) { try { b.click(); } catch (e) {} }
+      if (!(t.length < 80 && rx.test(t))) continue;
+      const key = t.replace(/\s+/g, ' ').trim().toLowerCase();
+      if (again ? st !== 'false' : clicked.has(key)) continue;
+      clicked.add(key);
+      try { b.click(); } catch (e) {}
     }
+  };
+  // ⑤ 소재 칸의 글 — 제목 요소를 찾아 그 칸(aria-controls 대상, 없으면 제목을 품은 가장 가까운 상자)의 글을 모은다.
+  const HEAD_COMP = /^[a-z ,&+\/]{0,25}(?:composition|materials?|fabrics?|fabric content|소재|혼용률?)[a-z ,&+\/]{0,30}$/i;
+  const HEAD_DET = /^(?:product\s+)?details?(?:\s*(?:&|and|\+|\/)\s*[a-z]+)?$/i;
+  const HEAD_BAD = /guide|glossary|chart|shop|filter|sort|skip/i;
+  const NOISE = /recommend|related|also[-_ ]?(?:like|love|bought|viewed)|you[-_ ]?may|may[-_ ]?also|upsell|cross[-_ ]?sell|recently[-_ ]?viewed|complete[-_ ]?(?:the|your)[-_ ]?look|shop[-_ ]?the[-_ ]?look|wear[-_ ]?it[-_ ]?with|mega[-_ ]?menu|menu[-_ ]?drawer|site[-_ ]?nav|newsletter|cookie|consent|mini[-_ ]?cart|cart[-_ ]?drawer|size[-_ ]?(?:guide|chart)|review|rating|promo[-_ ]?bar|announcement|search[-_ ]?(?:form|bar|overlay)|filter|facet/i;
+  const flat = (el) => {
+    const out = [];
+    try {
+      const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+      let n;
+      while ((n = w.nextNode())) {
+        const p = n.parentElement;
+        if (p && /^(?:SCRIPT|STYLE|NOSCRIPT|TEMPLATE)$/.test(p.tagName)) continue;
+        const t = String(n.nodeValue || '').trim();
+        if (t) out.push(t);
+      }
+    } catch (e) {}
+    return out.join(' ').replace(/\s+/g, ' ');
+  };
+  const noisy = (el) => {
+    for (let e = el; e && e !== document.body; e = e.parentElement) {
+      if (/^(?:NAV|HEADER|FOOTER)$/.test(e.tagName)) return true;
+      const a = (typeof e.className === 'string' ? e.className : '') + ' ' + (e.id || '') + ' ' + (e.getAttribute('aria-label') || '');
+      if (NOISE.test(a)) return true;
+    }
+    return false;
+  };
+  const sections = () => {
+    const comp = [], det = [], seen = new Set();
+    const els = document.querySelectorAll('button,[role="button"],summary,h1,h2,h3,h4,h5,h6,dt,th,label,strong,b,span,p,div,a,li');
+    for (const el of els) {
+      if (el.childElementCount > 3) continue;
+      const t = (el.textContent || '').replace(/\s+/g, ' ').trim().replace(/[:：]$/, '').trim();
+      if (!t || t.length > 50 || HEAD_BAD.test(t)) continue;
+      const isComp = HEAD_COMP.test(t);
+      if (!isComp && !HEAD_DET.test(t)) continue;
+      if (noisy(el)) continue;
+      let body = '';
+      const ctl = el.getAttribute('aria-controls');
+      const tgt = ctl ? document.getElementById(ctl.split(/\s+/)[0]) : null;
+      if (tgt) body = t + ' ' + flat(tgt);
+      else {
+        let c = el;
+        for (let k = 0; k < 4 && c.parentElement && c.parentElement !== document.body; k++) {
+          c = c.parentElement;
+          const tx = flat(c);
+          if (tx.length > t.length + 15) { const at = tx.indexOf(t); body = at > 0 ? tx.slice(at) : tx; break; }
+        }
+      }
+      body = body.slice(0, 4000);
+      if (!/\d\s?%/.test(body) || seen.has(body)) continue;
+      seen.add(body);
+      (isComp ? comp : det).push(body);
+      if (comp.length + det.length >= 12) break;
+    }
+    return comp.concat(det).slice(0, 12);
   };
   const fibre = /(\d{1,3}\s?%\s*(?:[A-Za-z]+\s)?(cotton|polyester|viscose|wool|linen|silk|nylon|polyamide|elastane|spandex|lyocell|modal|cashmere|acrylic|rayon|leather|hemp|alpaca|mohair))|((cotton|polyester|viscose|wool|linen|silk|nylon|polyamide|elastane|spandex|lyocell|modal|cashmere|acrylic|rayon|hemp)\s*\d{1,3}\s?%)/i;
   try {
@@ -774,10 +1021,10 @@ async function readRenderedPage() {
     for (let y = 0; y <= H; y += Math.max(600, Math.round(H / 8))) { window.scrollTo(0, y); await wait(150); }
     window.scrollTo(0, 0);
   } catch (e) {}
-  expand();
+  expand(false);
   for (let i = 0; i < 16; i++) {
     if (fibre.test(text())) break;
-    if (i === 6) expand();   // 3초 뒤에도 없으면 늦게 그려진 칸을 한 번 더 펼친다
+    if (i === 6) expand(true);   // 3초 뒤에도 없으면 늦게 그려진(분명히 닫힌) 칸을 한 번 더 펼친다
     await wait(500);
   }
   let shadow = '';
@@ -786,20 +1033,101 @@ async function readRenderedPage() {
       if (el.shadowRoot && shadow.length < 300000) shadow += el.shadowRoot.innerHTML;
     }
   } catch (e) {}
-  // 큰 페이지(H&M 등 — 페이지 속 스크립트 데이터만 수 MB)는 앞 150만 자만 보내면 아래쪽 소재 칸이 잘린다.
-  // 길면 스크립트 본문을 먼저 비운다(JSON-LD 와 상품 데이터 JSON 은 남김 — 컬러·가격·소재 JSON 을 읽는다).
-  let html = document.documentElement.outerHTML;
-  if (html.length > 1400000) {
-    html = html.replace(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi, (m, attrs, body) =>
-      /ld\+json/i.test(attrs) || (body.length < 200000 && /"(?:composition|materials?|percentage)"/i.test(body)) ? m : '<script' + attrs + '></script>');
-    html = html.replace(/<style\b[\s\S]*?<\/style>/gi, '').replace(/<svg\b[\s\S]*?<\/svg>/gi, '<svg></svg>');
-  }
+  let hint = [];
+  try { hint = sections(); } catch (e) {}
+  const outer = document.documentElement.outerHTML;
+  // ⑥ 자가 진단 — 사람이 콘솔에 넣던 점검 스크립트(2026-11-30)와 같은 값. 혼용률을 못 얻었을 때만 저장된다(readByTab).
+  let probe = null;
+  try {
+    const m = outer.match(fibre);
+    const at = m ? m.index : -1;
+    const heads = [];
+    for (const b of document.querySelectorAll('button,[role="button"],[aria-expanded],summary,h2,h3,h4')) {
+      const t = (b.textContent || '').replace(/\s+/g, ' ').trim();
+      if (t && t.length < 60 && rx.test(t)) heads.push(b.tagName + '/' + b.getAttribute('aria-expanded') + '/' + t.slice(0, 40));
+      if (heads.length >= 12) break;
+    }
+    probe = {
+      len: outer.length, at, cut: at > 3000000, inText: fibre.test(text()),
+      sample: m ? outer.slice(Math.max(0, at - 80), at + 120).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 240) : '',
+      heads, clicked: [...clicked].slice(0, 12).map((k) => k.slice(0, 40)),
+      iframes: document.querySelectorAll('iframe').length, shadow: shadow.length, url: location.href.slice(0, 200),
+    };
+  } catch (e) {}
+  // 여기서는 자르지 않는다 — 상한(300만 자)에 맞추는 일은 fitPageHtml(백그라운드)이 한다.
+  // 앞에서부터 자르면 페이지 맨 뒤 상품 데이터의 소재와 뒤에 붙인 shadow DOM 글이 함께 잘린다(H&M — 1.7.35).
   return {
     title: document.title,
     head: text().slice(0, 600),
-    full: document.documentElement.outerHTML.length,
-    html: (html + (shadow ? '<div data-rack-shadow>' + shadow + '</div>' : '')).slice(0, 1500000),
+    hint, probe,
+    doc: outer.slice(0, 8000000),
+    shadow,
   };
+}
+
+// ── 탭에서 받은 페이지를 상한(300만 자) 안에 맞춘다(1.7.35) ──
+// 1.7.34 까지는 outerHTML 뒤에 shadow DOM 글을 붙이고 앞에서 잘랐다(1.7.30 까지 150만 자, 1.7.31~ 300만 자). 페이지가 그보다 길면
+//   ① 페이지 뒤쪽이 잘린다 — 소재가 화면이 아니라 맨 뒤 상품 데이터 스크립트에만 있는 페이지(H&M)는 소재가 통째로 사라진다
+//   ② 맨 뒤에 붙인 shadow DOM 글도 통째로 사라진다 — 웹 컴포넌트 안 소재를 읽는 기능이 긴 페이지에선 아무 일도 안 했다
+// 이제 넘칠 때만: 소재와 상관없는 덩어리(주석·<style>·<svg>·소재 단서 없는 스크립트)를 비우고,
+// 소재 단서(퍼센트+섬유)가 든 스크립트는 글만 남겨 맨 뒤로 모은다. 그래도 넘치면 그 글은 단서 앞뒤만 남긴다.
+// 상한 안이면 예전과 똑같다. shadow DOM 글은 언제나 온전히 붙는다(읽을 때 30만 자 상한).
+const PAGE_LIMIT = 3000000;   // Patagonia 216만 자 · Lululemon 144만 자(2026-11-30 실측)
+const PAGE_FIBRE_RX = /(\d{1,3}\s?%\s*(?:[A-Za-z]+\s)?(?:cotton|polyester|viscose|wool|linen|silk|nylon|polyamide|elastane|spandex|lyocell|modal|cashmere|acrylic|rayon|leather|hemp|alpaca|mohair))|((?:cotton|polyester|viscose|wool|linen|silk|nylon|polyamide|elastane|spandex|lyocell|modal|cashmere|acrylic|rayon|hemp)\s*\d{1,3}\s?%)/i;
+// 스크립트 속 글 — compFromHtml 의 스크립트 경로와 같은 방식으로 이스케이프를 풀고 태그를 벗긴다.
+function pageScriptText(s) {
+  return String(s || '')
+    .replace(/\\u003c/gi, '<').replace(/\\u003e/gi, '>').replace(/\\u0026/gi, '&')
+    .replace(/\\"/g, '"').replace(/\\\//g, '/').replace(/\\[nrt]/g, ' ')
+    .replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+}
+// 긴 글에서 소재 단서 자리 앞뒤 6000자씩만 남긴다(compWindow 4000자 · 부위 JSON 6000자보다 넉넉히).
+function pageClues(s, budget) {
+  if (s.length <= budget) return s;
+  const rx = new RegExp(PAGE_FIBRE_RX.source, 'gi');
+  const parts = [];
+  let end = 0, used = 0, m;
+  while (used < budget && (m = rx.exec(s))) {
+    const a = Math.max(end, m.index - 6000);
+    const b = Math.min(s.length, m.index + 6000, a + (budget - used));
+    if (b > a) { parts.push(s.slice(a, b)); used += b - a; end = b; }
+    if (rx.lastIndex < end) rx.lastIndex = end;
+  }
+  return parts.join(' … ');
+}
+function fitPageHtml(doc, shadow, limit = PAGE_LIMIT) {
+  const tail = shadow ? '<div data-rack-shadow>' + shadow + '</div>' : '';
+  const room = limit - tail.length;
+  let h = String(doc || '');
+  if (h.length <= room) return h + tail;
+  h = h.replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/(<style\b[^>]*>)[\s\S]*?<\/style>/gi, '$1</style>')
+    .replace(/(<svg\b[^>]*>)[\s\S]*?<\/svg>/gi, '$1</svg>');
+  const kept = [];
+  h = h.replace(/(<script\b([^>]*)>)([\s\S]*?)<\/script>/gi, (all, open, attrs, body) => {
+    if (/ld\+json/i.test(attrs)) return all;   // 상품 구조 정보(JSON-LD)는 제자리에 그대로
+    if (body.indexOf('%') >= 0) { const t = pageScriptText(body); if (PAGE_FIBRE_RX.test(t)) kept.push(t); }
+    return open + '</script>';
+  });
+  // 남은 페이지는 모은 글이 들어갈 자리를 비워 두되, 최소 절반은 쓴다(상품 이름·본문 글 확인용).
+  const keptLen = kept.reduce((n, s) => n + s.length + 40, 40);
+  const restMax = Math.max(Math.floor(room / 2), room - keptLen);
+  if (h.length > restMax) h = h.slice(0, h.lastIndexOf('>', restMax) + 1);
+  const budget = Math.floor((room - h.length - 40) / Math.max(1, kept.length)) - 40;
+  const block = kept.length
+    ? '<div data-rack-kept>' + kept.map((s) => '<script type="text/plain">' + pageClues(s, budget) + '</script>').join('') + '</div>'
+    : '';
+  return (h + block).slice(0, room) + tail;
+}
+
+// 탭이 떼어 준 소재 칸 글(hint)에서 혼용률 — 소재 제목 칸(Materials·Fabric·Composition)부터, 다음에 Details 칸.
+// 칸마다 따로 읽어 처음 나온 값을 쓴다. 칸 안 글은 이 상품의 것이라 추천 상품·판촉 문구가 끼지 않는다.
+function compFromHint(hint) {
+  for (const s of Array.isArray(hint) ? hint.slice(0, 12) : []) {
+    const c = compFromText(String(s || '').slice(0, 4000));
+    if (c) return c;
+  }
+  return '';
 }
 
 async function readByTab(url, winId, name) {
@@ -812,23 +1140,29 @@ async function readByTab(url, winId, name) {
     await sleep(2000);   // JS 챌린지·초기 렌더 여유
     const inj = await chrome.scripting.executeScript({ target: { tabId: tab.id }, func: readRenderedPage });
     const r = (inj && inj[0] && inj[0].result) || null;
-    if (!r) return { blocked: true };
-    if (CHALLENGE_RX.test(r.title + ' ' + r.head)) return { blocked: true };
+    // 자가 진단(diag) — 혼용률을 못 얻은 까닭을 원격에서 볼 수 있게 페이지에서 잰 값을 함께 돌려준다(enrichComps 가 브랜드당 한 번 저장).
+    const dg = (kind, extra) => ({ kind, url, name: String(name || '').slice(0, 80), title: String((r && r.title) || '').slice(0, 120),
+      head: String((r && r.head) || '').replace(/\s+/g, ' ').slice(0, 300), ...(r && r.probe ? { probe: r.probe } : {}), ...(extra || {}) });
+    if (!r) return { blocked: true, diag: { kind: 'noResult', url, name: String(name || '').slice(0, 80) } };
+    if (CHALLENGE_RX.test(r.title + ' ' + r.head)) return { blocked: true, diag: dg('challenge') };
+    r.html = fitPageHtml(r.doc, r.shadow);
     const bits = jsonLdBits(r.html);
     const isThis = productRead(r.html, name || '');
-    const comp = compFromHtml(r.html) || (isThis ? partsComp(r.html, url) : '');
+    // 소재 칸 글(hint)은 이 상품의 본문일 때만 믿는다 — 오류 화면·다른 상품으로 튕긴 화면의 칸이 아니게.
+    const comp = (isThis ? compFromHint(r.hint) : '') || compFromHtml(r.html) || (isThis ? partsComp(r.html, url) : '');
     // 이 상품 이름도 혼용률도 안 보이는 화면(오류 페이지·홈으로 튕김·빈 껍데기)은 '소재 없음'으로 믿지 않는다.
     // 예전엔 이런 화면도 시도 시각이 찍혀 5일간 다시 안 열었다 — WHBM 의
     // "Sorry, unable to process your request due to an internal server error" 가 그랬다(2026-11-29).
-    if (!comp && !isThis) return { blocked: true };
+    if (!comp && !isThis) return { blocked: true, diag: dg('notThisProduct', { words: nameWords(name).slice(0, 8) }) };
     const det = isThis ? detailOf(r.html, url, null) : {};
     return {
+      ...(comp ? {} : { diag: dg('noComp', { hintN: (r.hint || []).length, hint0: String((r.hint || [])[0] || '').slice(0, 400) }) }),
       comp, color: bits.color || colorFromHtml(r.html),
       sizes: bits.sizes || (det.sizes || []).slice(0, 30).join(', '), price: bits.price || det.price || '', priceOrig: bits.priceOrig || det.priceOrig || '',
       det: isThis ? detailRec(det) : null,
     };
   } catch (e) {
-    return { blocked: true };
+    return { blocked: true, diag: { kind: 'error', url, msg: String((e && e.message) || e).slice(0, 200) } };
   } finally {
     if (tab) { try { await chrome.tabs.remove(tab.id); } catch (e) {} }
   }
@@ -1061,7 +1395,8 @@ function dtBody(html) {
 // 칸 제목 — 이 제목이 붙은 칸의 글을 상품 디테일로 본다.
 // 이음말: "Fabric & Care" · "Fabric and Care" · "SIZE + FIT" · "Fit/Size"
 const DT_DESC_HEAD = /^(?:product\s+)?(?:description|overview|about\s+(?:this|the)\s+(?:product|style|item|piece)|editor'?s?\s+notes?|the\s+story|design\s+notes?|description\s*(?:&|and|\+|\/)\s*details?)$/i;
-const DT_FEAT_HEAD = /^(?:(?:product|style|design|more|the|key|garment)\s+)?(?:details?|features?|highlights?|specifications?|specs|characteristics)$|^(?:details?\s*(?:&|and|\+|\/)\s*(?:care|fit|fabric|composition)|fit|the\s+fit|fit\s*(?:&|and|\+|\/)\s*(?:size|sizing|measurements?|details?|style)|size\s*(?:&|and|\+|\/)\s*fit|sizing|(?:fabric|fabrics|materials?|composition|content)\s*(?:&|and|\+|\/)\s*(?:care|fit)|care|care\s+(?:instructions|guide)|fabric(?:\s+details)?|materials?|composition)$/i;
+// 2026-11-30 Patagonia: 칸 이름이 'Specs & Features' · 'Materials & Care Instructions' 다(접힌 탭).
+const DT_FEAT_HEAD = /^(?:(?:product|style|design|more|the|key|garment)\s+)?(?:details?|features?|highlights?|specifications?|specs|characteristics)$|^(?:details?\s*(?:&|and|\+|\/)\s*(?:care|fit|fabric|composition)|(?:specs?|specifications?)\s*(?:&|and|\+|\/)\s*(?:features?|details?)|(?:materials?|fabrics?)\s*(?:&|and|\+|\/)\s*care\s+instructions|fit|the\s+fit|fit\s*(?:&|and|\+|\/)\s*(?:size|sizing|measurements?|details?|style)|size\s*(?:&|and|\+|\/)\s*fit|sizing|(?:fabric|fabrics|materials?|composition|content)\s*(?:&|and|\+|\/)\s*(?:care|fit)|care|care\s+(?:instructions|guide)|fabric(?:\s+details)?|materials?|composition)$/i;
 // 이음말로 이은 칸 제목("Fabric & care details" · "Style & Fit + Measurements +" · "Fabric & Details") — 디테일 칸이다.
 const DT_HEADISH_RX = /^(?:[a-z ]{0,30}(?:&|\+|\band\b)\s*)?(?:fabric|care|details?|fit|measurements?|size|style|materials?|composition)(?:\s*(?:&|\+|\band\b)\s*[a-z ]{0,20})?(?:\s+details)?\s*\+?$/i;
 function dtHeadKind(t) {
@@ -1330,7 +1665,10 @@ function compFromPartsJson(html, url) {
       const items = [...pm[2].matchAll(/"material"\s*:\s*"([A-Za-z][A-Za-z ]{1,30})"\s*,\s*"percentage"\s*:\s*"?(\d{1,3}(?:[.,]\d+)?)\s*%?"?/g)]
         .map((c) => ({ material: titleCase(c[1].trim()), percent: Math.round(Number(c[2].replace(',', '.'))) }));
       const sum = items.reduce((n, c) => n + c.percent, 0);
-      if (items.length && sum >= 95 && sum <= 105) lines.push(items);
+      // 같은 구성이 순서만 바꿔 두 부위로 들어 있으면 한 줄이다 — 2026-11-30 Oysho 119개 중 25개가
+      // 'Cotton 95% / Elastane 5%\nElastane 5% / Cotton 95%' 로 저장됐다(부위 두 개에 같은 원단).
+      const lineKey = (l) => l.map((c) => c.material + ' ' + c.percent).sort().join('|');
+      if (items.length && sum >= 95 && sum <= 105 && !lines.some((l) => lineKey(l) === lineKey(items))) lines.push(items);
       if (lines.length >= 2) break;
     }
     if (lines.length) groups.push({ at: m.index, text: lines.map((l) => l.map((c) => c.material + ' ' + c.percent + '%').join(' / ')).join('\n'), lines });
@@ -1561,9 +1899,12 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
     if (val(o, 'comp') && val(o, 'color')) return true;
     // 쓰레기 값이 박힌 상품은 시도 시각과 무관하게 다시 읽는다.
     if (['comp', 'color'].some((k) => o[k] && !val(o, k))) return false;
-    // 1.7.30 전에는 소재 글이 스크립트로 그려지는 페이지·탭 오류 화면도 '소재 없음'으로 시각을 찍었다.
-    // 그때 찍힌 혼용률 빈 표시는 한 번 다시 읽는다(이번엔 탭으로).
-    if (!val(o, 'comp') && o.t && o.t < EMPTY_MARK_TRUSTED_SINCE) return false;
+    // 혼용률이 빈 상품은 확장 자신의 시도 시각(xt)으로만 재시도 창을 잰다. 서버(야간 보강)의 시각(t)은 보지 않는다 —
+    // 확장 담당 브랜드는 서버가 막히거나(bv·blocked) 소재가 그려지기 전 껍데기만 받는데도 t 를 매일 새로 찍어, 확장은 그 상품을
+    // '최근에 시도함'으로 보고 계속 건너뛰었다. 2026-11-30 집계: Chico's 414 · Massimo Dutti 344 · Oysho 300 · Fatface 250개
+    // (서버 막힘), Patagonia 158개(서버가 껍데기를 읽고 막힘 표시 없이 시각만 찍음).
+    if (!val(o, 'comp')) return !!(o.xt && now - o.xt < RETRY_MS);
+    // (1.7.33 전의 확장 시도에는 xt 가 없다 — 그 빈 표시는 한 번 다시 읽는다. 예전 EMPTY_MARK_TRUSTED_SINCE 날짜 규칙은 이것으로 대신한다.)
     // 값이 없어도 최근에 시도했으면 넘긴다 — 안 그러면 컬러를 안 적는 사이트의
     // 상품을 매번 다시 읽느라 정작 손 안 댄 상품까지 차례가 안 온다.
     return o.t && now - o.t < RETRY_MS;
@@ -1675,6 +2016,8 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
   const tabCap = tabCapFor(cat.items || [], overlay, stopAt, Date.now(), val);
   const tabUntil = tabCap > TAB_PER_RUN ? Date.now() + TAB_LOW_BRAND_MS : 0;
   let tabTried = 0, tabBlocked = 0, tabOk = 0;
+  const diags = [];   // 혼용률을 못 얻은 탭의 자가 진단(브랜드당 DIAG_PER_BRAND 개까지)
+  const kinds = {};
   for (const { p, got } of tabQueue.slice(0, tabCap)) {
     if (!state.running || (stopAt && Date.now() >= stopAt)) break;
     if (tabUntil && Date.now() >= tabUntil) break;   // 늘린 상한은 브랜드당 시간으로도 묶는다
@@ -1684,6 +2027,7 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
     state.current = g.brand + ' · 탭으로 혼용률 ' + (tabTried + 1) + '/' + Math.min(tabQueue.length, tabCap);
     const r = await readByTab(p.productUrl, winId, p.name);
     tabTried++;
+    if (r.diag) { kinds[r.diag.kind] = (kinds[r.diag.kind] || 0) + 1; if (diags.length < DIAG_PER_BRAND) diags.push(r.diag); }
     if (r.blocked) { tabBlocked++; continue; }   // 막힌 상품은 시도 시각을 찍지 않는다 — 다음에 다시
     for (const k of ['comp', 'color', 'sizes', 'price', 'priceOrig']) if (!got[k] && r[k]) got[k] = r[k];
     if (r.det) got.det = { ...(got.det || {}), ...r.det };
@@ -1713,6 +2057,17 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
     pushLog({ url: g.site, ok: detOk > 0, count: detOk,
       msg: `${g.brand} · 탭으로 디자인 디테일 ${detOk}/${detTried}개` +
         (detQueue.length > detTried ? ` — 남은 ${detQueue.length - detTried}개는 다음 차례` : '') });
+  }
+  // 자가 진단 저장 — 탭으로 열었는데 혼용률을 못 얻은 상품이 있으면 브랜드당 한 번(KV 쓰기 하루 1,000회 — 상품마다 쓰지 않는다).
+  // 원격에서 scripts/diag-report.mjs 로 읽는다. 실패해도 수집은 그대로 간다.
+  if (diags.length) {
+    try {
+      await fetch(cfg.worker + '/?store=diag&site=' + encodeURIComponent(g.site) + tok, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ v: chrome.runtime.getManifest().version, at: Date.now(), brand: g.brand, site: g.site,
+          tabQueued: tabQueue.length, tabTried, tabOk, tabBlocked, kinds, samples: diags }),
+      });
+    } catch (e) {}
   }
   if (tabTried) {
     pushLog({ url: g.site, ok: tabOk > 0, count: tabOk,
@@ -1752,6 +2107,7 @@ async function enrichComps(g, cfg, manual, winId, stopAt) {
       else if (cur[k] && !val(cur, k)) delete cur[k];   // 예전에 저장된 쓰레기 값 정리
     }
     cur.t = now;
+    cur.xt = now;   // 확장이 이 상품을 실제로 읽은 시각(서버의 막힌 시도와 구별 — 위 full)
     merged[url] = cur;
     if (n) patched++;
   }
@@ -2067,6 +2423,8 @@ async function collectActive() {
 
 chrome.runtime.onMessage.addListener((msg, sender, reply) => {
   if (msg.type === 'collectActive') { collectActive().then(reply); return true; }
+  // 팝업을 열면 바로 확인한다 — 업데이트 도우미가 새 파일을 받아 두었으면 그 자리에서 새 버전으로 다시 불러온다.
+  if (msg.type === 'selfUpdateCheck') { selfUpdateCheck().then((r) => reply({ reloading: r, running: !!state.running })); return true; }
   if (msg.type === 'getSched') {
     (async () => {
       const s = await getSched();

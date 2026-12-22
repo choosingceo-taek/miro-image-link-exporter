@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Market Pulse Collecter</title><link rel="icon" type="image/png" sizes="32x32" href="icons/market-pulse-32.png"><link rel="icon" type="image/png" sizes="16x16" href="icons/market-pulse-16.png"><link rel="stylesheet" href="collector.css"></head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute;pointer-events:none"><defs><filter id="collector-logo-pink" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="0" intercept="0.772549"/><feFuncG type="linear" slope="0" intercept="0.035294"/><feFuncB type="linear" slope="0" intercept="0.305882"/></feComponentTransfer></filter></defs></svg>
+<header class="topbar"><div class="wordmark" aria-label="Market Pulse Collecter"><img src="assets/collector-wordmark.png" alt="Market Pulse Collecter" width="240" height="48"></div><button id="adminOpen" class="admin-open text-button" type="button">Admin <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></button></header>
+<main>
+ <section class="setup-hero" aria-label="Research setup">
+  <div class="setup-wrap">
+   <label class="research-title" for="title"><span>RESEARCH TITLE</span><input id="title" value="Soft Bottom Research" maxlength="100" placeholder="Untitled Research"></label>
+   <div class="setup-card">
+    <div class="setup-head"><div class="queue-tools"><button id="selectAllRows" class="text-button" type="button">Select all</button><button id="addBrand" class="text-button" type="button">+ Add brand</button></div></div>
+    <div class="column-head"><span>BRAND</span><span>CATEGORY</span><span>SUBCATEGORY</span><span>TOP ITEMS</span></div>
+    <div id="brandRows"></div>
+    <div class="setup-actions"><div class="collection-actions"><button id="runQueue" class="primary" type="button">Collect selected →</button><button id="read" class="secondary" type="button">Read page ↗</button><button id="gatherList" class="secondary" type="button">Gather list</button><button id="resumeReading" class="secondary" type="button" title="Continue reading selected categories from their open tabs">Resume reading ↻</button><button id="start" class="secondary" type="button" disabled>Collect items →</button><button id="stop" class="secondary" type="button" hidden>Stop queue</button></div><span id="status" role="status">Ready</span></div>
+   </div>
+  </div>
+ </section>
+ <section class="edit-wrap" aria-label="Collected products">
+  <div class="edit-header"><div><h2><span id="collectedTitle">Untitled Research</span><span id="itemCount">0 items</span></h2><p class="edit-stats"><span id="linkCount">0 links</span><span id="issueCount">0 to review</span></p></div><div class="edit-actions"><button id="reset" class="text-button" type="button">New research</button><button id="save" class="export-button" type="button" disabled>Export JSON <span aria-hidden="true">↗</span></button></div></div>
+  <div id="empty" class="empty-state"><span class="empty-symbol" aria-hidden="true">✳</span><p>Your edit starts here.</p></div>
+  <div id="results"></div>
+  <details class="review-log"><summary id="reviewCount">Review log · 0</summary><button id="retry" class="text-button retry-button" type="button" disabled>Repair missing details ↗</button><button id="refreshMaterial" class="text-button retry-button" type="button">Refresh missing composition ↗</button><ul id="reviews"></ul></details>
+ </section>
+</main>
+<dialog id="conditionsDialog" class="settings-dialog conditions-dialog" aria-labelledby="conditionsHeading">
+ <div class="dialog-header"><h2 id="conditionsHeading">Collection conditions</h2><button id="conditionsClose" class="icon-button" aria-label="Close conditions" type="button">×</button></div>
+ <div class="preset-buttons"><button id="allStyles" class="secondary" type="button">All styles</button><button id="softPreset" class="secondary" type="button">Soft Bottom preset</button></div>
+ <label class="soft-toggle"><input type="checkbox" id="softOnly">Confirmed soft / knit construction only</label>
+ <h3 class="field-kicker">EXCLUDE</h3><div id="exclusionChoices" class="exclusion-choices"></div>
+ <div class="dialog-footer"><button id="saveConditions" class="primary" type="button">Apply conditions</button></div>
+</dialog>
+<dialog id="adminDialog" class="settings-dialog admin-dialog" aria-labelledby="adminHeading">
+ <div class="dialog-header"><h2 id="adminHeading">Brand settings</h2><button id="adminClose" class="icon-button" aria-label="Close admin" type="button">×</button></div>
+ <section id="adminLogin"><form id="adminLoginForm"><label class="admin-password-label">Admin password<input id="adminPassword" type="password" autocomplete="off" inputmode="numeric" required></label><p id="adminLoginError" class="form-error" role="alert"></p><button class="primary" type="submit">Unlock</button><p class="settings-note">Local settings lock · this browser only</p></form></section>
+ <section id="adminEditor" hidden>
+  <p class="settings-note">Changes apply to the next collection. Running jobs keep their starting settings.</p>
+  <div class="admin-toolbar"><label>Brand<select id="adminBrand"></select></label><button id="addMapping" class="text-button" type="button">+ Add category</button></div>
+  <div class="mapping-head"><span>CATEGORY / SUBCATEGORY</span><span>PAGE URL</span><span></span></div>
+  <div id="mappingRows"></div>
+  <p class="settings-note">One URL per row. Add more rows to combine categories. URL settings do not connect a new brand adapter.</p>
+  <div class="dialog-footer"><button id="exportMappings" class="text-button" type="button">Export settings ↗</button><span id="adminStatus" role="status"></span><button id="saveMappings" class="primary" type="button">Save settings</button></div>
+ </section>
+</dialog>
+<script type="module" src="workspace.js"></script>
+</body></html>

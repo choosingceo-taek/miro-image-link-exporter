@@ -227,6 +227,11 @@ function verCmp(a, b) {
   try { mine = chrome.runtime.getManifest().version; } catch (e) { return; }
   const el = $('verInfo');
   el.textContent = `버전 ${mine}`;
+  // 업데이트 도우미가 새 파일을 이미 받아 두었으면 지금 새 버전으로 바꾼다(수집 중이면 끝난 뒤).
+  try {
+    const r = await send({ type: 'selfUpdateCheck' });
+    if (r && r.reloading) { el.textContent = '새 버전으로 바꾸는 중… 팝업을 다시 열어 주세요'; return; }
+  } catch (e) {}
   // 업데이트 도우미가 받아 둔 새 버전으로 스스로 다시 불러온 적이 있으면 함께 보여 준다.
   let auto = '';
   try {
@@ -245,10 +250,9 @@ function verCmp(a, b) {
   }
   el.innerHTML =
     `<b style="color:#b42318">새 버전 ${latest} 있음</b> (설치본 ${mine})<br>` +
-    `자동 업데이트를 켜 두었다면 1시간 안에 저절로 바뀝니다(updater 폴더의 install-auto-update.bat). 아니면 ` +
-    `<a href="https://github.com/choosingceo-taek/miro-image-link-exporter/tree/main/chrome-extension" ` +
-    `target="_blank" style="color:#111">최신 파일 받기</a> → ` +
-    `<b>chrome://extensions</b>(엣지: <b>edge://extensions</b>) 에서 이 확장의 <b>새로고침 ⟳</b>`;
+    `<b>지금 바꾸기:</b> 바탕화면의 <b>RACK update</b> 바로가기(처음엔 확장 폴더의 <b>updater\\update-now.bat</b>)를 ` +
+    `두 번 누르면 1분 안에 바뀝니다(수집 중이면 끝난 뒤).<br>` +
+    `자동 업데이트(updater 폴더의 install-auto-update.bat)를 켜 두었다면 1시간 안에 저절로도 바뀝니다.`;
   el.style.color = '#111';
 })();
 
