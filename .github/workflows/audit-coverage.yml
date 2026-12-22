@@ -27,3 +27,11 @@ jobs:
           WORKER_TOKEN: ${{ secrets.WORKER_TOKEN }}
           STALE_HOURS: ${{ github.event.inputs.stale_hours }}
         run: node scripts/audit-coverage.mjs
+      # 확장이 브랜드마다 상품 페이지까지 실제로 갔는지와, 못 읽은 까닭(자가 진단). 읽기만 한다.
+      - name: Extension reach
+        if: always()
+        env:
+          WORKER_TOKEN: ${{ secrets.WORKER_TOKEN }}
+        run: |
+          node scripts/ext-reach.mjs
+          BRANDS="H&M" node scripts/diag-report.mjs
