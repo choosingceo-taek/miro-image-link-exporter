@@ -352,10 +352,9 @@
   "shopstateside.us.stateside": {
    "firefox": {
     "brand": "Stateside",
-    "until": 1797812417487,
-    "at": "2026-12-19",
-    "ratio": 100,
-    "suspect": 1
+    "until": 1799117653154,
+    "at": "2026-12-22",
+    "ratio": 100
    }
   },
   "bananarepublic.gap.com.bananarepublic": {
