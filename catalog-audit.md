@@ -1,36 +1,36 @@
-# 엑셀 4항목 채움률 (2026-12-22T02:00Z)
+# 엑셀 4항목 채움률 (2026-12-22T02:29Z)
 
 보드 스캐너 엑셀에 실제로 찍히는 값이다. 빈 칸은 '확인 필요'로 표시된다.
 
 | 항목 | 채움 | 비율 |
 |---|---:|---:|
-| 가격 | 41704/46341 | 90% |
-| 컬러 | 37169/46341 | 80% |
-| 사이즈 | 20394/46341 | 44% |
-| 혼용률 | 40541/46341 | 87% |
+| 가격 | 41838/46429 | 90% |
+| 컬러 | 37626/46429 | 81% |
+| 사이즈 | 20527/46429 | 44% |
+| 혼용률 | 41105/46429 | 89% |
 
-**가격·혼용률 모두 80% 이상인 브랜드 104개** (시연에 안전)
+**가격·혼용률 모두 80% 이상인 브랜드 107개** (시연에 안전)
 
 | 브랜드 | 상품 | 가격 | 컬러 | 사이즈 | 혼용률 |
 |---|---:|---:|---:|---:|---:|
 | Whitestuff | 767 | 100% | 53% | 0% | 98% |
-| vineyardvines | 748 | 85% | 98% | 81% | 98% |
+| vineyardvines | 748 | 85% | 99% | 81% | 98% |
 | Bash | 735 | 100% | 99% | 0% | 98% |
-| Good American | 716 | 100% | 100% | 99% | 89% |
-| Old Navy | 674 | 98% | 97% | 0% | 94% |
-| Gestuz | 653 | 100% | 100% | 1% | 96% |
-| CCC | 625 | 99% | 8% | 99% | 97% |
+| Good American | 716 | 100% | 100% | 100% | 89% |
+| Old Navy | 674 | 99% | 99% | 0% | 98% |
+| Gestuz | 657 | 100% | 99% | 1% | 96% |
+| CCC | 625 | 100% | 8% | 100% | 98% |
 | Eileen fisher | 609 | 99% | 97% | 0% | 95% |
-| American Eagle | 607 | 99% | 99% | 0% | 99% |
+| American Eagle | 607 | 100% | 100% | 0% | 100% |
 | Chico's | 597 | 98% | 100% | 0% | 96% |
 | Banana Republic | 585 | 84% | 98% | 0% | 95% |
-| Shopbop | 574 | 100% | 94% | 0% | 94% |
-| James Perse | 558 | 100% | 99% | 100% | 99% |
-| Nike | 555 | 100% | 99% | 100% | 95% |
+| Shopbop | 574 | 100% | 100% | 0% | 100% |
+| James Perse | 558 | 100% | 100% | 100% | 100% |
+| Nike | 553 | 99% | 98% | 99% | 94% |
 | Nation LTD | 545 | 100% | 100% | 100% | 100% |
-| Cotton on | 543 | 100% | 98% | 0% | 97% |
+| Cotton on | 543 | 100% | 99% | 0% | 97% |
 | J.mclaughlin | 534 | 99% | 2% | 0% | 92% |
-| Me+Em | 497 | 99% | 100% | 0% | 99% |
+| Me+Em | 495 | 99% | 100% | 0% | 99% |
 | Evereve | 490 | 100% | 99% | 99% | 97% |
 | Sweaty betty | 485 | 100% | 100% | 0% | 99% |
 | Splendid | 479 | 100% | 99% | 100% | 84% |
@@ -40,54 +40,51 @@
 | Frank & Eileen | 442 | 100% | 100% | 100% | 96% |
 | ALC | 437 | 100% | 100% | 100% | 99% |
 | WHBM | 436 | 98% | 100% | 0% | 97% |
-| Aerie | 433 | 98% | 98% | 0% | 97% |
+| Aerie | 433 | 100% | 100% | 0% | 98% |
 | Sanctuary | 424 | 100% | 100% | 100% | 100% |
+| Jager | 403 | 100% | 94% | 0% | 94% |
 | Velvet | 398 | 100% | 85% | 100% | 100% |
 | Phase eight | 397 | 100% | 100% | 0% | 95% |
-| Scoth & soda | 397 | 100% | 98% | 92% | 93% |
-| Boden | 394 | 100% | 69% | 92% | 92% |
-| Jigsaw | 391 | 100% | 98% | 98% | 98% |
+| Scoth & soda | 397 | 100% | 99% | 92% | 94% |
+| Boden | 394 | 100% | 70% | 95% | 95% |
+| Jigsaw | 391 | 100% | 100% | 100% | 100% |
 | Theory | 381 | 98% | 98% | 4% | 98% |
 | Wrap | 379 | 99% | 99% | 0% | 97% |
-| Tuckernuck | 373 | 100% | 99% | 99% | 97% |
+| Tuckernuck | 373 | 100% | 100% | 100% | 97% |
 | Vince | 372 | 100% | 100% | 100% | 100% |
 | Xirena | 372 | 100% | 100% | 100% | 97% |
-| Athleta | 362 | 95% | 100% | 0% | 99% |
 
-<details><summary>아직 부족한 브랜드 30개</summary>
+<details><summary>아직 부족한 브랜드 27개</summary>
 
 | 브랜드 | 그룹 | 상품 | 가격 | 컬러 | 사이즈 | 혼용률 |
 |---|---|---:|---:|---:|---:|---:|
-| Reformation | server | 800 | 36% | 80% | 0% | 67% |
+| Reformation | server | 800 | 36% | 78% | 0% | 65% |
 | Mango | extension | 750 | 23% | 0% | 0% | 89% |
-| H&M | extension | 741 | 100% | 1% | 0% | 0% |
+| H&M | extension | 741 | 100% | 0% | 0% | 0% |
 | Massimo Dutti | extension | 734 | 21% | 99% | 21% | 99% |
 | Anthropologie | extension | 696 | 100% | 39% | 0% | 38% |
 | Loft | extension | 686 | 13% | 57% | 13% | 55% |
 | Free People | extension | 593 | 99% | 48% | 0% | 48% |
 | Addidas | extension | 516 | 71% | 57% | 1% | 52% |
 | Aritzia | extension | 515 | 77% | 1% | 0% | 75% |
-| Zara | server | 500 | 100% | 66% | 0% | 66% |
+| Zara | server | 500 | 100% | 53% | 0% | 53% |
 | Oysho | extension | 486 | 15% | 84% | 0% | 84% |
-| Everlane | server | 475 | 100% | 63% | 99% | 75% |
-| Jager | server | 403 | 100% | 5% | 0% | 7% |
+| Everlane | server | 475 | 100% | 64% | 100% | 75% |
 | Fatface | extension | 396 | 82% | 66% | 55% | 64% |
-| FP Movement | extension | 390 | 96% | 58% | 0% | 60% |
+| FP Movement | extension | 390 | 96% | 59% | 0% | 60% |
 | &Other Stories | extension | 379 | 99% | 51% | 0% | 49% |
 | Ann Taylor | extension | 377 | 10% | 98% | 10% | 96% |
 | Lululemon | extension | 281 | 6% | 98% | 6% | 95% |
 | Joules | extension | 226 | 93% | 61% | 60% | 60% |
 | Abercrombie & Fitch | extension | 216 | 0% | 0% | 0% | 81% |
 | Arket | extension | 207 | 98% | 68% | 68% | 67% |
-| Coldwatercreek | browser | 200 | 100% | 62% | 0% | 37% |
+| Coldwatercreek | browser | 200 | 100% | 62% | 0% | 38% |
 | Spanx | server | 189 | 100% | 66% | 97% | 77% |
-| Oasis | server | 176 | 100% | 92% | 0% | 78% |
 | The upside | browser | 171 | 56% | 94% | 0% | 94% |
 | Barbour | browser | 169 | 0% | 10% | 0% | 99% |
 | Garnet hill | extension | 130 | 100% | 0% | 0% | 53% |
 | Club monaco | server | 109 | 100% | 41% | 100% | 77% |
 | Wilson | extension | 109 | 92% | 84% | 88% | 58% |
-| Addison bay | server | 69 | 91% | 28% | 39% | 35% |
 
 </details>
 
@@ -96,35 +93,37 @@
 
 # 크롬 확장 담당 브랜드 갱신 상태 (36개)
 
-모두 36시간 안에 갱신됨 — 확장 실행이 밀리지 않았습니다.
+**확장 실행 필요 4개** — 36시간 넘게 갱신되지 않았습니다.
+개인/회사 PC 크롬에서 `RACK 상품 수집기` 팝업의 전체 수집을 한 번 돌리세요.
 
-<details><summary>정상 36개</summary>
+- ⚠ Abercrombie & Fitch — 36시간 전 · 216개
+- ⚠ WHBM — 36시간 전 · 436개
+- ⚠ Fatface — 36시간 전 · 396개
+- ⚠ Aritzia — 36시간 전 · 515개
 
-- Abercrombie & Fitch — 36시간 전 · 216개
-- WHBM — 36시간 전 · 436개
-- Fatface — 36시간 전 · 396개
-- Aritzia — 36시간 전 · 515개
-- Sezane — 35시간 전 · 155개
-- Mango — 35시간 전 · 750개
-- FP Movement — 35시간 전 · 390개
-- Garnet hill — 35시간 전 · 130개
+<details><summary>정상 32개</summary>
+
+- Sezane — 36시간 전 · 155개
+- Mango — 36시간 전 · 750개
+- FP Movement — 36시간 전 · 390개
+- Garnet hill — 36시간 전 · 130개
 - Chico's — 35시간 전 · 597개
 - Anthropologie — 35시간 전 · 696개
 - Lululemon — 35시간 전 · 281개
 - Joules — 35시간 전 · 226개
 - Patagonia — 35시간 전 · 198개
-- Addidas — 34시간 전 · 516개
-- Free People — 34시간 전 · 593개
-- Theory — 34시간 전 · 381개
-- Madewell — 34시간 전 · 103개
+- Addidas — 35시간 전 · 516개
+- Free People — 35시간 전 · 593개
+- Theory — 35시간 전 · 381개
+- Madewell — 35시간 전 · 103개
 - Loft — 34시간 전 · 686개
 - Massimo Dutti — 34시간 전 · 734개
 - Prana — 34시간 전 · 102개
-- Ann Taylor — 33시간 전 · 377개
-- The white company — 33시간 전 · 85개
-- Paige — 33시간 전 · 294개
-- Eileen fisher — 33시간 전 · 609개
-- Seasalt cornwall — 32시간 전 · 309개
+- Ann Taylor — 34시간 전 · 377개
+- The white company — 34시간 전 · 85개
+- Paige — 34시간 전 · 294개
+- Eileen fisher — 34시간 전 · 609개
+- Seasalt cornwall — 33시간 전 · 309개
 - Gap — 27시간 전 · 465개
 - Old Navy — 27시간 전 · 674개
 - Athleta — 27시간 전 · 362개
@@ -132,10 +131,10 @@
 - Lands end — 12시간 전 · 451개
 - L.L bean — 1시간 전 · 225개
 - Arket — 1시간 전 · 207개
-- &Other Stories — 0시간 전 · 379개
-- Wilson — 0시간 전 · 109개
-- Oysho — 0시간 전 · 486개
-- H&M — 0시간 전 · 741개
+- &Other Stories — 1시간 전 · 379개
+- Wilson — 1시간 전 · 109개
+- Oysho — 1시간 전 · 486개
+- H&M — 1시간 전 · 741개
 
 </details>
 
@@ -146,118 +145,111 @@
 
 야간 보강(enrich-comp)과 크롬 확장 1.7 이 미리 채운다 — 스캔 때 사이트 접속 없음.
 
-- 전체 40541/46341개 (87%) · 미완 브랜드 123개
+- 전체 41105/46429개 (89%) · 미완 브랜드 117개
 
 <details><summary>브랜드별 진행도</summary>
 
 | 브랜드 | 그룹 | 보유/전체 |
 |---|---|---:|
 | H&M | extension | 0/741 (0%) |
-| Jager | server | 29/403 (7%) |
-| Addison bay | server | 24/69 (35%) |
-| Coldwatercreek | browser | 74/200 (37%) |
 | Anthropologie | extension | 264/696 (38%) |
-| Free People | extension | 284/593 (48%) |
+| Coldwatercreek | browser | 75/200 (38%) |
+| Free People | extension | 285/593 (48%) |
 | &Other Stories | extension | 186/379 (49%) |
 | Addidas | extension | 270/516 (52%) |
+| Zara | server | 266/500 (53%) |
 | Garnet hill | extension | 69/130 (53%) |
 | Loft | extension | 374/686 (55%) |
 | Wilson | extension | 63/109 (58%) |
-| FP Movement | extension | 233/390 (60%) |
+| FP Movement | extension | 234/390 (60%) |
 | Joules | extension | 136/226 (60%) |
 | Fatface | extension | 253/396 (64%) |
-| Zara | server | 332/500 (66%) |
-| Reformation | server | 535/800 (67%) |
+| Reformation | server | 522/800 (65%) |
 | Arket | extension | 138/207 (67%) |
 | Aritzia | extension | 386/515 (75%) |
-| Everlane | server | 356/475 (75%) |
+| Everlane | server | 358/475 (75%) |
 | Spanx | server | 145/189 (77%) |
 | Club monaco | server | 84/109 (77%) |
-| Oasis | server | 137/176 (78%) |
+| Oasis | server | 140/176 (80%) |
+| Addison bay | server | 55/69 (80%) |
 | Abercrombie & Fitch | extension | 174/216 (81%) |
 | Oysho | extension | 408/486 (84%) |
 | Splendid | server | 402/479 (84%) |
-| Rails | server | 249/293 (85%) |
 | Splits59 | server | 139/164 (85%) |
 | Patagonia | extension | 171/198 (86%) |
 | Stateside | server | 304/350 (87%) |
+| Rails | server | 254/293 (87%) |
 | Cotton citizen | server | 241/276 (87%) |
-| Alo | server | 221/255 (87%) |
 | rouje | server | 199/226 (88%) |
-| Leset | browser | 172/195 (88%) |
-| J.jill | server | 77/88 (88%) |
+| Leset | browser | 171/195 (88%) |
 | Mango | extension | 665/750 (89%) |
-| Good American | server | 637/716 (89%) |
-| Carlhartt | browser | 80/90 (89%) |
+| Good American | server | 639/716 (89%) |
+| J.jill | server | 78/88 (89%) |
 | Michael Stars | server | 227/253 (90%) |
-| Vanessa bruno | server | 265/291 (91%) |
-| Outdoorvoices | server | 126/138 (91%) |
 | Prana | extension | 93/102 (91%) |
 | J.mclaughlin | browser | 489/534 (92%) |
-| Boden | server | 363/394 (92%) |
 | Buck Mason | server | 99/108 (92%) |
-| Scoth & soda | server | 371/397 (93%) |
+| Carlhartt | browser | 83/90 (92%) |
 | Varley | server | 282/303 (93%) |
-| English factory | server | 247/265 (93%) |
-| Frame | server | 231/248 (93%) |
+| Vanessa bruno | server | 270/291 (93%) |
 | Eddie bauer | server | 211/228 (93%) |
-| Old Navy | extension | 635/674 (94%) |
-| Shopbop | browser | 537/574 (94%) |
+| Outdoorvoices | server | 128/138 (93%) |
+| Nike | browser | 521/553 (94%) |
+| Jager | server | 378/403 (94%) |
+| Scoth & soda | server | 372/397 (94%) |
 | Project Social T | server | 252/269 (94%) |
+| Frame | server | 232/248 (94%) |
 | Monrow | server | 204/218 (94%) |
-| Z Supply | server | 199/211 (94%) |
 | Marine Layer | server | 182/193 (94%) |
 | The upside | browser | 161/171 (94%) |
 | Eileen fisher | extension | 580/609 (95%) |
-| Banana Republic | extension | 554/585 (95%) |
-| Nike | browser | 528/555 (95%) |
-| Phase eight | server | 376/397 (95%) |
-| Bassike | server | 338/354 (95%) |
+| Banana Republic | extension | 555/585 (95%) |
+| Phase eight | server | 377/397 (95%) |
+| Boden | server | 374/394 (95%) |
 | Lululemon | extension | 268/281 (95%) |
 | Sundry | server | 260/275 (95%) |
+| English factory | server | 252/265 (95%) |
+| Alo | server | 242/255 (95%) |
 | Draper James | server | 183/192 (95%) |
 | Madewell | extension | 98/103 (95%) |
 | The white company | extension | 81/85 (95%) |
-| Gestuz | browser | 630/653 (96%) |
+| Gestuz | browser | 633/657 (96%) |
 | Chico's | extension | 573/597 (96%) |
-| Damson Madder | server | 437/456 (96%) |
+| Damson Madder | server | 438/456 (96%) |
 | Frank & Eileen | server | 424/442 (96%) |
 | Ann Taylor | extension | 361/377 (96%) |
 | Seasalt cornwall | extension | 296/309 (96%) |
-| J crew | browser | 205/214 (96%) |
-| CCC | browser | 605/625 (97%) |
-| Cotton on | browser | 525/543 (97%) |
-| Evereve | server | 474/490 (97%) |
+| J crew | browser | 211/220 (96%) |
+| Z Supply | server | 203/211 (96%) |
+| Cotton on | browser | 529/543 (97%) |
+| Evereve | server | 476/490 (97%) |
 | Lands end | extension | 438/451 (97%) |
 | WHBM | extension | 423/436 (97%) |
-| Aerie | browser | 421/433 (97%) |
 | Wrap | browser | 369/379 (97%) |
-| Tuckernuck | server | 362/373 (97%) |
+| Tuckernuck | server | 363/373 (97%) |
 | Xirena | server | 361/372 (97%) |
+| Bassike | server | 342/354 (97%) |
 | Poetry | browser | 295/303 (97%) |
-| Ulla Johnson | server | 285/295 (97%) |
+| Ulla Johnson | server | 286/295 (97%) |
 | Bellerose | server | 178/184 (97%) |
 | Ninety Percent | server | 169/175 (97%) |
 | Citizens of Humanity | server | 164/169 (97%) |
 | Apiece Apart | browser | 87/90 (97%) |
-| Whitestuff | server | 749/767 (98%) |
-| vineyardvines | server | 730/748 (98%) |
-| Bash | server | 722/735 (98%) |
+| Whitestuff | server | 750/767 (98%) |
+| vineyardvines | server | 735/748 (98%) |
+| Bash | server | 720/735 (98%) |
+| Old Navy | extension | 663/674 (98%) |
+| CCC | browser | 611/625 (98%) |
 | Gap | extension | 457/465 (98%) |
-| Jigsaw | server | 384/391 (98%) |
+| Aerie | browser | 426/433 (98%) |
 | Theory | extension | 375/381 (98%) |
-| On | browser | 265/270 (98%) |
 | Dickies | server | 258/263 (98%) |
-| Beyond yoga | server | 252/257 (98%) |
 | Faherty | server | 251/256 (98%) |
 | Mint velvet | server | 244/249 (98%) |
-| Whistles | server | 243/248 (98%) |
 | Sezane | extension | 152/155 (98%) |
 | Greyson | server | 127/130 (98%) |
 | Massimo Dutti | extension | 730/734 (99%) |
-| American Eagle | browser | 602/607 (99%) |
-| James Perse | server | 555/558 (99%) |
-| Me+Em | browser | 490/497 (99%) |
+| Me+Em | browser | 488/495 (99%) |
 | Sweaty betty | browser | 482/485 (99%) |
 | ALC | server | 433/437 (99%) |
 | Athleta | extension | 360/362 (99%) |
@@ -265,8 +257,10 @@
 | Thread & supply | server | 348/350 (99%) |
 | Veronica Beard | server | 318/322 (99%) |
 | LNA | server | 290/292 (99%) |
-| Gymshark | server | 287/290 (99%) |
 | La Ligne | server | 276/280 (99%) |
+| On | browser | 266/270 (99%) |
+| Beyond yoga | server | 255/257 (99%) |
+| Whistles | server | 245/248 (99%) |
 | The Great | server | 239/241 (99%) |
 | Rag & bone | server | 231/234 (99%) |
 | L.L bean | extension | 222/225 (99%) |
@@ -274,7 +268,6 @@
 | Lilla P | server | 175/176 (99%) |
 | Barbour | browser | 167/169 (99%) |
 | Gerard darel | browser | 140/142 (99%) |
-| Sessun | server | 137/138 (99%) |
 
 </details>
 
@@ -305,13 +298,13 @@
 |---|---|---:|---|
 | Massimo Dutti | extension | 151/734 (21%) |  |
 | Mango | extension | 173/750 (23%) | $ 35.99 |
-| Reformation | server | 288/800 (36%) | $198.00 |
+| Reformation | server | 289/800 (36%) | $198.00 |
 | The upside | browser | 95/171 (56%) |  |
 | Addidas | extension | 364/516 (71%) | $35 |
 | Aritzia | extension | 397/515 (77%) |  |
 | Fatface | extension | 323/396 (82%) | £69 |
 | Banana Republic | extension | 493/585 (84%) | $40.00 |
-| vineyardvines | server | 635/748 (85%) | $55.00 |
+| vineyardvines | server | 639/748 (85%) | $55.00 |
 | Patagonia | extension | 168/198 (85%) |  |
 
 
@@ -340,7 +333,7 @@
 
 - https://leset.com/collections/sweat-sets
 
-## Lucky Brand (browser) — 현재 131개 저장
+## Lucky Brand (browser) — 현재 129개 저장
 
 - https://www.luckybrand.com/women/clothing/shirts/blouses
 
@@ -359,9 +352,9 @@
 
 ---
 
-# 저장 카탈로그 점검 — 상품이 아닌 항목 (2026-12-22T02:00Z)
+# 저장 카탈로그 점검 — 상품이 아닌 항목 (2026-12-22T02:29Z)
 
-- 카탈로그 134개 · 상품 46341개 검사 · **문제 항목 28개**
+- 카탈로그 134개 · 상품 46429개 검사 · **문제 항목 28개**
 - 문제가 있는 브랜드 19개
 
 > 출처는 item.src 가 있으면 그대로, 없으면 경로를 카테고리 링크와 대조해 추정한 값입니다.
@@ -432,7 +425,7 @@
 - **1개** · (출처 불명)
   - [상품 페이지가 아닌 경로] sweatshirts · Gift Card — https://www.jamesperse.com/products/gift-card
 
-## J crew — 1/214개 (browser)
+## J crew — 1/220개 (browser)
 
 - **1개** · https://www.jcrew.com/plp/womens/categories/clothing/tees-and-tanks
   - [배너 문구가 상품명] tops · UP TO 50% OFF 1000s of STYLES — https://www.jcrew.com/shop/resort-shop-sunny
