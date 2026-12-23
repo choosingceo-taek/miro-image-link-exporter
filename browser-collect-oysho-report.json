@@ -1,5 +1,5 @@
 {
- "when": "2026-12-22T01:37:51.237Z",
+ "when": "2026-12-23T00:15:51.955Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -52,9 +52,9 @@
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
-     "count": 159,
-     "productShaped": 159,
-     "note": "",
+     "count": 158,
+     "productShaped": 158,
+     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
      "sample": [
       {
        "name": "Thermal base layer half-zip t-shirt",
@@ -62,8 +62,8 @@
        "price": ""
       },
       {
-       "name": "Short-sleeve modal blend rib contrast tank top",
-       "productUrl": "https://www.oysho.com/gb/shortsleeve-modal-blend-rib-contrast-tank-top-l35717058",
+       "name": "Slim-fit striped cotton and linen T-shirt",
+       "productUrl": "https://www.oysho.com/gb/slimfit-striped-cotton-and-linen-tshirt-l35403957",
        "price": ""
       },
       {
@@ -79,7 +79,7 @@
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 299,
+      "dup": 300,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 95,
@@ -134,8 +134,8 @@
        "price": ""
       },
       {
-       "name": "High-neck zip-up jacket",
-       "productUrl": "https://www.oysho.com/us/highneck-zipup-jacket-l36903920",
+       "name": "Boxy jacket with modal",
+       "productUrl": "https://www.oysho.com/us/boxy-jacket-with-modal-l36920791",
        "price": ""
       },
       {
@@ -145,13 +145,13 @@
       }
      ],
      "rej": {
-      "total": 293,
+      "total": 297,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 112,
+      "dup": 116,
       "nonProduct": 12,
       "landing": 0,
       "siteMenu": 93,
@@ -201,8 +201,8 @@
      "note": "",
      "sample": [
       {
-       "name": "High rise Comfortlux flare trousers",
-       "productUrl": "https://www.oysho.com/gb/high-rise-comfortlux-flare-trousers-l31796222",
+       "name": "FELLEX® AEROGEL padded balloon trousers",
+       "productUrl": "https://www.oysho.com/gb/fellex-aerogel-padded-balloon-trousers-l36690670",
        "price": ""
       },
       {
@@ -217,13 +217,13 @@
       }
      ],
      "rej": {
-      "total": 696,
+      "total": 692,
       "noImage": 20,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 382,
+      "dup": 378,
       "nonProduct": 18,
       "landing": 0,
       "siteMenu": 95,
@@ -231,7 +231,7 @@
      }
     }
    ],
-   "secs": 2458,
+   "secs": 2932,
    "dropped": 0,
    "cut": false,
    "sample": [
