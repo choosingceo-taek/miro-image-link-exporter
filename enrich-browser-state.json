@@ -322,16 +322,16 @@
   "anntaylor.com.anntaylor": {
    "firefox": {
     "brand": "Ann Taylor",
-    "until": 1797923769693,
-    "at": "2026-12-08",
+    "until": 1799199179982,
+    "at": "2026-12-23",
     "ratio": 100
    }
   },
   "loft.com.loft": {
    "playwright": {
     "brand": "Loft",
-    "until": 1797923663804,
-    "at": "2026-12-08",
+    "until": 1799199105880,
+    "at": "2026-12-23",
     "ratio": 100
    },
    "firefox": {
@@ -355,15 +355,6 @@
     "until": 1799117653154,
     "at": "2026-12-22",
     "ratio": 100
-   }
-  },
-  "bananarepublic.gap.com.bananarepublic": {
-   "firefox": {
-    "brand": "Banana Republic",
-    "until": 1797985292589,
-    "at": "2026-12-21",
-    "ratio": 100,
-    "suspect": 1
    }
   }
  }
