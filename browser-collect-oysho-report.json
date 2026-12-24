@@ -1,5 +1,5 @@
 {
- "when": "2026-12-23T00:15:51.955Z",
+ "when": "2026-12-24T00:17:25.532Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -43,8 +43,8 @@
    "stored": 486,
    "storeErr": "",
    "cats": {
-    "tops": 222,
-    "sweatshirts": 37,
+    "tops": 223,
+    "sweatshirts": 36,
     "pants": 151,
     "shirts": 16,
     "dresses": 60
@@ -52,9 +52,9 @@
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
-     "count": 158,
-     "productShaped": 158,
-     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
+     "count": 157,
+     "productShaped": 157,
+     "note": "",
      "sample": [
       {
        "name": "Thermal base layer half-zip t-shirt",
@@ -73,13 +73,13 @@
       }
      ],
      "rej": {
-      "total": 579,
+      "total": 575,
       "noImage": 15,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 300,
+      "dup": 297,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 95,
@@ -145,13 +145,13 @@
       }
      ],
      "rej": {
-      "total": 297,
+      "total": 299,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 116,
+      "dup": 118,
       "nonProduct": 12,
       "landing": 0,
       "siteMenu": 93,
@@ -165,8 +165,8 @@
      "note": "",
      "sample": [
       {
-       "name": "Long seamless super extra warm jumpsuit",
-       "productUrl": "https://www.oysho.com/gb/long-seamless-super-extra-warm-jumpsuit-l36370825",
+       "name": "Long seamless extra warm jumpsuit",
+       "productUrl": "https://www.oysho.com/gb/long-seamless-extra-warm-jumpsuit-l36354398",
        "price": ""
       },
       {
@@ -206,8 +206,8 @@
        "price": ""
       },
       {
-       "name": "100% cashmere balloon knit trousers",
-       "productUrl": "https://www.oysho.com/gb/100-cashmere-balloon-knit-trousers-l36617631",
+       "name": "Balloon fluid-knit trousers",
+       "productUrl": "https://www.oysho.com/gb/balloon-fluidknit-trousers-l36625770",
        "price": ""
       },
       {
@@ -217,21 +217,21 @@
       }
      ],
      "rej": {
-      "total": 692,
+      "total": 696,
       "noImage": 20,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 378,
+      "dup": 384,
       "nonProduct": 18,
       "landing": 0,
-      "siteMenu": 95,
+      "siteMenu": 93,
       "offSite": 1
      }
     }
    ],
-   "secs": 2932,
+   "secs": 3252,
    "dropped": 0,
    "cut": false,
    "sample": [

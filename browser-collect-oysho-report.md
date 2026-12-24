@@ -1,4 +1,4 @@
-# 헤드리스 브라우저 수집 테스트 (2026-12-23T00:15Z)
+# 헤드리스 브라우저 수집 테스트 (2026-12-24T00:17Z)
 
 GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 브랜드를 돌린 결과.
 
@@ -10,8 +10,8 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
 
 ## ✅ 자동화 가능 (1)
 
-- **Oysho** [firefox·새 창] — 486개 {"tops":222,"sweatshirts":37,"pants":151,"shirts":16,"dresses":60} (2932s)
-  - 158개 (상품 주소 모양 158) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764 ← 수집 중 페이지가 다시 떠서 다시 읽음
+- **Oysho** [firefox·새 창] — 486개 {"tops":223,"sweatshirts":36,"pants":151,"shirts":16,"dresses":60} (3252s)
+  - 157개 (상품 주소 모양 157) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764
     - Thermal base layer half-zip t-shirt — https://www.oysho.com/gb/thermal-base-layer-halfzip-tshirt-l30231890
     - Slim-fit striped cotton and linen T-shirt — https://www.oysho.com/gb/slimfit-striped-cotton-and-linen-tshirt-l35403957
     - Cotton blend sleeveless T-shirt — https://www.oysho.com/gb/cotton-blend-sleeveless-tshirt-l30403378
@@ -24,12 +24,12 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
     - Boxy jacket with modal — https://www.oysho.com/us/boxy-jacket-with-modal-l36920791
     - Cropped piqué utility jacket with belt — https://www.oysho.com/us/cropped-pique-utility-jacket-with-belt-l35506338
   - 62개 (상품 주소 모양 62) · https://www.oysho.com/gb/dresses-jumpsuits-n4954
-    - Long seamless super extra warm jumpsuit — https://www.oysho.com/gb/long-seamless-super-extra-warm-jumpsuit-l36370825
+    - Long seamless extra warm jumpsuit — https://www.oysho.com/gb/long-seamless-extra-warm-jumpsuit-l36354398
     - Comfortlux marl open-back short jumpsuit — https://www.oysho.com/gb/comfortlux-marl-openback-short-jumpsuit-l35042965
     - Short strappy 100% linen jumpsuit — https://www.oysho.com/gb/short-strappy-100-linen-jumpsuit-l35035119
   - 180개 (상품 주소 모양 180) · https://www.oysho.com/gb/womens-pants-n4813
     - FELLEX® AEROGEL padded balloon trousers — https://www.oysho.com/gb/fellex-aerogel-padded-balloon-trousers-l36690670
-    - 100% cashmere balloon knit trousers — https://www.oysho.com/gb/100-cashmere-balloon-knit-trousers-l36617631
+    - Balloon fluid-knit trousers — https://www.oysho.com/gb/balloon-fluidknit-trousers-l36625770
     - 100% linen straight-leg trousers with turn-up waist — https://www.oysho.com/gb/100-linen-straightleg-trousers-with-turnup-waist-l35615134
   - 표본: Thermal base layer half-zip t-shirt — https://www.oysho.com/gb/thermal-base-layer-halfzip-tshirt-l30231890
   - 표본: Technical long-sleeved half-zip t-shirt — https://www.oysho.com/gb/technical-longsleeved-halfzip-tshirt-l37593896
