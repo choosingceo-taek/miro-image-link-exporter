@@ -1,4 +1,4 @@
-# 헤드리스 브라우저 수집 테스트 (2026-12-25T00:05Z)
+# 헤드리스 브라우저 수집 테스트 (2026-12-25T23:57Z)
 
 GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 브랜드를 돌린 결과.
 
@@ -10,9 +10,9 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
 
 ## ✅ 자동화 가능 (1)
 
-- **Oysho** [firefox·새 창] — 166개 {"tops":63,"sweatshirts":21,"shirts":1,"dresses":23,"pants":58} (3267s)
-  - 50개 (상품 주소 모양 50) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764
-    - Comfortlux tank top with contrasting slim straps — https://www.oysho.com/gb/comfortlux-tank-top-with-contrasting-slim-straps-l37950906
+- **Oysho** [firefox·새 창] — 166개 {"tops":63,"sweatshirts":21,"shirts":1,"dresses":23,"pants":58} (2957s)
+  - 50개 (상품 주소 모양 50) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764 ← 수집 중 페이지가 다시 떠서 다시 읽음
+    - Comfortlux tank top with contrasting thin straps — https://www.oysho.com/gb/comfortlux-tank-top-with-contrasting-thin-straps-l37950906
     - T-shirt base layer rib — https://www.oysho.com/gb/tshirt-base-layer-rib-l36023959
     - Comfortlux cross-back T-shirt — https://www.oysho.com/gb/comfortlux-crossback-tshirt-l32962292
   - 18개 (상품 주소 모양 18) · https://www.oysho.com/gb/womens-sports-tops-n5484
@@ -28,10 +28,10 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
     - Stretch flare detachable SKI 10K water-resistant 2-in-1 jumpsuit — https://www.oysho.com/gb/stretch-flare-detachable-ski-10k-waterresistant-2in1-jumpsuit-l33962626
     - Long faux-shearling jumpsuit with adjustable hem — https://www.oysho.com/gb/long-fauxshearling-jumpsuit-with-adjustable-hem-l36366674
   - 58개 (상품 주소 모양 58) · https://www.oysho.com/gb/womens-pants-n4813
-    - FELLEX® AEROGEL padded balloon trousers (£69.99) — https://www.oysho.com/gb/fellex-aerogel-padded-balloon-trousers-l36690670
-    - Denim-effect Primaloft® SKI waterproof 10k balloon trousers — https://www.oysho.com/gb/denimeffect-primaloft-ski-waterproof-10k-balloon-trousers-l36729626
-    - Comfortlux maternity straight-leg trousers — https://www.oysho.com/gb/comfortlux-maternity-straightleg-trousers-l31230227
-  - 표본: Comfortlux tank top with contrasting slim straps — https://www.oysho.com/gb/comfortlux-tank-top-with-contrasting-slim-straps-l37950906
+    - FELLEX® AEROGEL padded balloon trousers — https://www.oysho.com/gb/fellex-aerogel-padded-balloon-trousers-l36690670
+    - Warm straight maternity trousers with zips — https://www.oysho.com/gb/warm-straight-maternity-trousers-with-zips-l36303230
+    - Neoprene-effect high rise flare trousers — https://www.oysho.com/gb/neopreneeffect-high-rise-flare-trousers-l35270231
+  - 표본: Comfortlux tank top with contrasting thin straps — https://www.oysho.com/gb/comfortlux-tank-top-with-contrasting-thin-straps-l37950906
   - 표본: Technical long-sleeved half-zip t-shirt — https://www.oysho.com/gb/technical-longsleeved-halfzip-tshirt-l37593896
   - 표본: Technical semi-sheer long-sleeved t-shirt — https://www.oysho.com/gb/technical-semisheer-longsleeved-tshirt-l37596098
   - 표본: Relaxed fit long-sleeved 100% cotton T-shirt — https://www.oysho.com/gb/relaxed-fit-longsleeved-100-cotton-tshirt-l37583350

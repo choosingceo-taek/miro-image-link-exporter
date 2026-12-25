@@ -1,5 +1,5 @@
 {
- "when": "2026-12-25T00:05:15.483Z",
+ "when": "2026-12-25T23:57:15.708Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -48,11 +48,11 @@
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
      "count": 50,
      "productShaped": 50,
-     "note": "",
+     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
      "sample": [
       {
-       "name": "Comfortlux tank top with contrasting slim straps",
-       "productUrl": "https://www.oysho.com/gb/comfortlux-tank-top-with-contrasting-slim-straps-l37950906",
+       "name": "Comfortlux tank top with contrasting thin straps",
+       "productUrl": "https://www.oysho.com/gb/comfortlux-tank-top-with-contrasting-thin-straps-l37950906",
        "price": ""
       },
       {
@@ -197,16 +197,16 @@
       {
        "name": "FELLEX® AEROGEL padded balloon trousers",
        "productUrl": "https://www.oysho.com/gb/fellex-aerogel-padded-balloon-trousers-l36690670",
-       "price": "£69.99"
-      },
-      {
-       "name": "Denim-effect Primaloft® SKI waterproof 10k balloon trousers",
-       "productUrl": "https://www.oysho.com/gb/denimeffect-primaloft-ski-waterproof-10k-balloon-trousers-l36729626",
        "price": ""
       },
       {
-       "name": "Comfortlux maternity straight-leg trousers",
-       "productUrl": "https://www.oysho.com/gb/comfortlux-maternity-straightleg-trousers-l31230227",
+       "name": "Warm straight maternity trousers with zips",
+       "productUrl": "https://www.oysho.com/gb/warm-straight-maternity-trousers-with-zips-l36303230",
+       "price": ""
+      },
+      {
+       "name": "Neoprene-effect high rise flare trousers",
+       "productUrl": "https://www.oysho.com/gb/neopreneeffect-high-rise-flare-trousers-l35270231",
        "price": ""
       }
      ],
@@ -225,13 +225,13 @@
      }
     }
    ],
-   "secs": 3267,
+   "secs": 2957,
    "dropped": 0,
    "cut": false,
    "sample": [
     {
-     "name": "Comfortlux tank top with contrasting slim straps",
-     "productUrl": "https://www.oysho.com/gb/comfortlux-tank-top-with-contrasting-slim-straps-l37950906"
+     "name": "Comfortlux tank top with contrasting thin straps",
+     "productUrl": "https://www.oysho.com/gb/comfortlux-tank-top-with-contrasting-thin-straps-l37950906"
     },
     {
      "name": "Technical long-sleeved half-zip t-shirt",
