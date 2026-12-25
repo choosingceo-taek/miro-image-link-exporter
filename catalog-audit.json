@@ -1,13 +1,13 @@
 {
- "when": "2026-12-25T00:44:44.675Z",
- "scanned": 47126,
- "flagged": 27,
+ "when": "2026-12-25T23:47:10.096Z",
+ "scanned": 46697,
+ "flagged": 28,
  "report": [
   {
    "brand": "Sanctuary",
    "site": "sanctuaryclothing.com.sanctuary",
    "group": "server",
-   "total": 424,
+   "total": 422,
    "badCount": 5,
    "bySrc": [
     {
@@ -58,7 +58,7 @@
    "brand": "Sweaty betty",
    "site": "sweatybetty.com.sweatybetty",
    "group": "browser",
-   "total": 491,
+   "total": 495,
    "badCount": 4,
    "bySrc": [
     {
@@ -86,7 +86,7 @@
      ]
     },
     {
-     "src": "https://www.sweatybetty.com/us/shop/tops/sweatshirts-and-hoodies",
+     "src": "https://www.sweatybetty.com/us/shop/tops",
      "count": 1,
      "rows": [
       {
@@ -193,7 +193,7 @@
    "brand": "Buck Mason",
    "site": "buckmason.com.buckmason",
    "group": "server",
-   "total": 107,
+   "total": 114,
    "badCount": 1,
    "bySrc": [
     {
@@ -235,7 +235,7 @@
    "brand": "Faherty",
    "site": "fahertybrand.com.faherty",
    "group": "server",
-   "total": 357,
+   "total": 255,
    "badCount": 1,
    "bySrc": [
     {
@@ -268,6 +268,27 @@
        "productUrl": "https://frame-store.com/collections/pants-women/products/the-low-trouser-wp27wpa030-blk",
        "category": "pants",
        "reason": "배너 문구가 상품명"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Frank & Eileen",
+   "site": "frankandeileen.com.frankeileen",
+   "group": "server",
+   "total": 377,
+   "badCount": 1,
+   "bySrc": [
+    {
+     "src": "(출처 불명)",
+     "count": 1,
+     "rows": [
+      {
+       "name": "Gift Cards",
+       "productUrl": "https://www.frankandeileen.com/products/gift-card",
+       "category": "sweatshirts",
+       "reason": "상품 페이지가 아닌 경로"
       }
      ]
     }
@@ -403,7 +424,7 @@
    "brand": "The Great",
    "site": "thisisthegreat.com.thegreat",
    "group": "server",
-   "total": 190,
+   "total": 224,
    "badCount": 1,
    "bySrc": [
     {
@@ -466,6 +487,15 @@
  "low": [],
  "deadUrls": [
   {
+   "brand": "Vanessa bruno",
+   "group": "server",
+   "total": 291,
+   "dead": [
+    "https://www.vanessabruno.com/clothing/shirts-tops/t-shirt.html",
+    "https://www.vanessabruno.com/clothing/shirts-tops/top.html"
+   ]
+  },
+  {
    "brand": "Arket",
    "group": "extension",
    "total": 212,
@@ -490,6 +520,14 @@
    ]
   },
   {
+   "brand": "Seasalt cornwall",
+   "group": "extension",
+   "total": 285,
+   "dead": [
+    "https://www.seasaltcornwall.com/clothing/shirts-blouses"
+   ]
+  },
+  {
    "brand": "Sezane",
    "group": "extension",
    "total": 158,
@@ -508,7 +546,7 @@
   {
    "brand": "&Other Stories",
    "group": "extension",
-   "total": 387,
+   "total": 396,
    "dead": [
     "https://www.stories.com/en-us/clothing/tops/sweatshirts-hoodies/"
    ]
@@ -526,217 +564,217 @@
   {
    "name": "Patagonia",
    "items": 198,
-   "age": 105.32936527777778,
+   "age": 128.36976,
    "missing": false
   },
   {
    "name": "Addidas",
    "items": 516,
-   "age": 105.11472111111111,
+   "age": 128.15511583333333,
    "missing": false
   },
   {
    "name": "Free People",
    "items": 593,
-   "age": 104.99699944444444,
+   "age": 128.03739416666667,
    "missing": false
   },
   {
    "name": "Theory",
    "items": 381,
-   "age": 104.87176027777778,
+   "age": 127.912155,
    "missing": false
   },
   {
    "name": "Madewell",
    "items": 103,
-   "age": 104.82151277777778,
+   "age": 127.8619075,
    "missing": false
   },
   {
    "name": "Loft",
    "items": 686,
-   "age": 104.72697166666667,
+   "age": 127.76736638888889,
    "missing": false
   },
   {
    "name": "Massimo Dutti",
    "items": 734,
-   "age": 104.47133805555555,
+   "age": 127.51173277777778,
    "missing": false
   },
   {
    "name": "Prana",
    "items": 102,
-   "age": 104.30012138888888,
+   "age": 127.34051611111111,
    "missing": false
   },
   {
    "name": "Ann Taylor",
    "items": 377,
-   "age": 104.2036425,
+   "age": 127.24403722222222,
    "missing": false
   },
   {
    "name": "The white company",
    "items": 85,
-   "age": 104.1195625,
+   "age": 127.15995722222222,
    "missing": false
   },
   {
    "name": "Paige",
    "items": 294,
-   "age": 104.07011472222223,
+   "age": 127.11050944444445,
    "missing": false
   },
   {
    "name": "Eileen fisher",
    "items": 609,
-   "age": 103.99691722222222,
+   "age": 127.03731194444444,
    "missing": false
   },
   {
    "name": "Lands end",
    "items": 451,
-   "age": 82.64662027777777,
+   "age": 105.687015,
    "missing": false
   },
   {
    "name": "Oysho",
    "items": 486,
-   "age": 24.45559861111111,
+   "age": 47.49599333333333,
    "missing": false
   },
   {
    "name": "Abercrombie & Fitch",
    "items": 201,
-   "age": 7.1423894444444445,
+   "age": 30.182784166666668,
    "missing": false
   },
   {
    "name": "WHBM",
    "items": 412,
-   "age": 7.043278611111111,
+   "age": 30.083673333333333,
    "missing": false
   },
   {
    "name": "Fatface",
    "items": 554,
-   "age": 6.884029166666667,
+   "age": 29.92442388888889,
    "missing": false
   },
   {
    "name": "Aritzia",
    "items": 510,
-   "age": 6.632106666666667,
+   "age": 29.67250138888889,
    "missing": false
   },
   {
    "name": "Sezane",
    "items": 158,
-   "age": 6.546235277777778,
+   "age": 29.58663,
    "missing": false
   },
   {
    "name": "Mango",
    "items": 750,
-   "age": 6.4064008333333335,
+   "age": 29.446795555555557,
    "missing": false
   },
   {
    "name": "FP Movement",
    "items": 398,
-   "age": 6.307722777777777,
+   "age": 29.3481175,
    "missing": false
   },
   {
    "name": "Garnet hill",
    "items": 126,
-   "age": 6.140955277777778,
+   "age": 29.18135,
    "missing": false
   },
   {
    "name": "Chico's",
    "items": 616,
-   "age": 6.06661,
+   "age": 29.10700472222222,
    "missing": false
   },
   {
    "name": "Anthropologie",
    "items": 693,
-   "age": 5.8706080555555555,
+   "age": 28.911002777777778,
    "missing": false
   },
   {
    "name": "Lululemon",
    "items": 221,
-   "age": 5.695498611111111,
+   "age": 28.735893333333333,
    "missing": false
   },
   {
    "name": "Joules",
    "items": 516,
-   "age": 5.562385,
+   "age": 28.602779722222223,
    "missing": false
   },
   {
    "name": "L.L bean",
    "items": 223,
-   "age": 1.4123730555555556,
+   "age": 0.5598461111111112,
    "missing": false
   },
   {
    "name": "Arket",
    "items": 212,
-   "age": 1.3769516666666666,
+   "age": 0.5244208333333333,
    "missing": false
   },
   {
    "name": "&Other Stories",
-   "items": 387,
-   "age": 1.3099369444444444,
+   "items": 396,
+   "age": 0.45742944444444444,
    "missing": false
   },
   {
    "name": "Wilson",
    "items": 109,
-   "age": 1.2688552777777777,
+   "age": 0.41635805555555555,
    "missing": false
   },
   {
    "name": "H&M",
    "items": 741,
-   "age": 1.1382841666666668,
+   "age": 0.2873238888888889,
    "missing": false
   },
   {
    "name": "Seasalt cornwall",
-   "items": 297,
-   "age": 0.9828258333333333,
+   "items": 285,
+   "age": 0.18987194444444444,
    "missing": false
   },
   {
    "name": "Gap",
-   "items": 471,
-   "age": 0.9533938888888889,
+   "items": 466,
+   "age": 0.15918833333333332,
    "missing": false
   },
   {
    "name": "Old Navy",
-   "items": 700,
-   "age": 0.9135655555555555,
+   "items": 681,
+   "age": 0.12759694444444444,
    "missing": false
   },
   {
    "name": "Athleta",
-   "items": 382,
-   "age": 0.8901866666666667,
+   "items": 379,
+   "age": 0.10024333333333334,
    "missing": false
   },
   {
    "name": "Banana Republic",
-   "items": 590,
-   "age": 0.8502683333333333,
+   "items": 585,
+   "age": 0.06223027777777778,
    "missing": false
   }
  ],
@@ -811,13 +849,13 @@
    "total": 800,
    "withPrice": 298,
    "pct": 37,
-   "sample": "$198.00"
+   "sample": "$168.00"
   },
   {
    "brand": "The upside",
    "group": "browser",
-   "total": 171,
-   "withPrice": 94,
+   "total": 170,
+   "withPrice": 93,
    "pct": 55,
    "sample": ""
   },
@@ -848,9 +886,9 @@
   {
    "brand": "Banana Republic",
    "group": "extension",
-   "total": 590,
-   "withPrice": 487,
-   "pct": 83,
+   "total": 585,
+   "withPrice": 469,
+   "pct": 80,
    "sample": "$40.00"
   },
   {
@@ -873,9 +911,9 @@
    "brand": "vineyardvines",
    "group": "server",
    "total": 800,
-   "withPrice": 701,
-   "pct": 88,
-   "sample": "$148.00"
+   "withPrice": 696,
+   "pct": 87,
+   "sample": "$98.00"
   },
   {
    "brand": "Joules",
@@ -888,10 +926,10 @@
   {
    "brand": "Gap",
    "group": "extension",
-   "total": 471,
-   "withPrice": 429,
-   "pct": 91,
-   "sample": "$17.00"
+   "total": 466,
+   "withPrice": 420,
+   "pct": 90,
+   "sample": ""
   },
   {
    "brand": "Prana",
@@ -910,14 +948,6 @@
    "sample": "$15"
   },
   {
-   "brand": "Athleta",
-   "group": "extension",
-   "total": 382,
-   "withPrice": 357,
-   "pct": 93,
-   "sample": ""
-  },
-  {
    "brand": "La Ligne",
    "group": "server",
    "total": 280,
@@ -932,6 +962,30 @@
    "withPrice": 176,
    "pct": 93,
    "sample": "$68.00"
+  },
+  {
+   "brand": "Gymshark",
+   "group": "server",
+   "total": 290,
+   "withPrice": 272,
+   "pct": 94,
+   "sample": "$45"
+  },
+  {
+   "brand": "Athleta",
+   "group": "extension",
+   "total": 379,
+   "withPrice": 359,
+   "pct": 95,
+   "sample": "$89.00"
+  },
+  {
+   "brand": "Old Navy",
+   "group": "extension",
+   "total": 681,
+   "withPrice": 657,
+   "pct": 96,
+   "sample": "$19.99"
   },
   {
    "brand": "Lands end",
@@ -950,22 +1004,6 @@
    "sample": "$48.00"
   },
   {
-   "brand": "Old Navy",
-   "group": "extension",
-   "total": 700,
-   "withPrice": 681,
-   "pct": 97,
-   "sample": "$6"
-  },
-  {
-   "brand": "Gymshark",
-   "group": "server",
-   "total": 273,
-   "withPrice": 264,
-   "pct": 97,
-   "sample": "$42"
-  },
-  {
    "brand": "Chico's",
    "group": "extension",
    "total": 616,
@@ -976,8 +1014,8 @@
   {
    "brand": "&Other Stories",
    "group": "extension",
-   "total": 387,
-   "withPrice": 381,
+   "total": 396,
+   "withPrice": 390,
    "pct": 98,
    "sample": "$ 69"
   },
@@ -992,8 +1030,8 @@
   {
    "brand": "Veronica Beard",
    "group": "server",
-   "total": 322,
-   "withPrice": 317,
+   "total": 323,
+   "withPrice": 318,
    "pct": 98,
    "sample": ""
   },
@@ -1001,7 +1039,7 @@
    "brand": "Arket",
    "group": "extension",
    "total": 212,
-   "withPrice": 207,
+   "withPrice": 208,
    "pct": 98,
    "sample": "$ 59"
   },
@@ -1016,8 +1054,8 @@
   {
    "brand": "American Eagle",
    "group": "browser",
-   "total": 626,
-   "withPrice": 622,
+   "total": 613,
+   "withPrice": 609,
    "pct": 99,
    "sample": "$20.96"
   },
@@ -1038,14 +1076,6 @@
    "sample": "$128.00"
   },
   {
-   "brand": "Nike",
-   "group": "browser",
-   "total": 556,
-   "withPrice": 553,
-   "pct": 99,
-   "sample": "$33.97"
-  },
-  {
    "brand": "J.mclaughlin",
    "group": "browser",
    "total": 534,
@@ -1062,6 +1092,14 @@
    "sample": "$95.00"
   },
   {
+   "brand": "Sweaty betty",
+   "group": "browser",
+   "total": 495,
+   "withPrice": 490,
+   "pct": 99,
+   "sample": "$ 88.00"
+  },
+  {
    "brand": "WHBM",
    "group": "extension",
    "total": 412,
@@ -1076,14 +1114,6 @@
    "withPrice": 374,
    "pct": 99,
    "sample": "$265"
-  },
-  {
-   "brand": "Whistles",
-   "group": "server",
-   "total": 252,
-   "withPrice": 250,
-   "pct": 99,
-   "sample": "$ 159.00"
   },
   {
    "brand": "On",
@@ -1110,20 +1140,20 @@
    "sample": "$22.99"
   },
   {
+   "brand": "Sessun",
+   "group": "server",
+   "total": 167,
+   "withPrice": 165,
+   "pct": 99,
+   "sample": ""
+  },
+  {
    "brand": "Goldie",
    "group": "server",
    "total": 126,
    "withPrice": 125,
    "pct": 99,
    "sample": "$160.00"
-  },
-  {
-   "brand": "Apiece Apart",
-   "group": "browser",
-   "total": 90,
-   "withPrice": 89,
-   "pct": 99,
-   "sample": ""
   },
   {
    "brand": "Carlhartt",
@@ -1134,12 +1164,28 @@
    "sample": "$9.99"
   },
   {
-   "brand": "Whitestuff",
+   "brand": "J.jill",
    "group": "server",
-   "total": 777,
-   "withPrice": 777,
+   "total": 85,
+   "withPrice": 84,
+   "pct": 99,
+   "sample": ""
+  },
+  {
+   "brand": "Apiece Apart",
+   "group": "browser",
+   "total": 74,
+   "withPrice": 73,
+   "pct": 99,
+   "sample": ""
+  },
+  {
+   "brand": "Bash",
+   "group": "server",
+   "total": 744,
+   "withPrice": 741,
    "pct": 100,
-   "sample": "£18.00"
+   "sample": "$110"
   },
   {
    "brand": "H&M",
@@ -1150,18 +1196,10 @@
    "sample": "$22.99"
   },
   {
-   "brand": "Bash",
-   "group": "server",
-   "total": 740,
-   "withPrice": 738,
-   "pct": 100,
-   "sample": "$110"
-  },
-  {
    "brand": "Good American",
    "group": "server",
-   "total": 734,
-   "withPrice": 732,
+   "total": 735,
+   "withPrice": 733,
    "pct": 100,
    "sample": "$67.99"
   },
@@ -1184,10 +1222,26 @@
   {
    "brand": "CCC",
    "group": "browser",
-   "total": 629,
-   "withPrice": 629,
+   "total": 627,
+   "withPrice": 626,
    "pct": 100,
    "sample": ""
+  },
+  {
+   "brand": "Zara",
+   "group": "server",
+   "total": 624,
+   "withPrice": 624,
+   "pct": 100,
+   "sample": "$35.90"
+  },
+  {
+   "brand": "Nation LTD",
+   "group": "server",
+   "total": 590,
+   "withPrice": 590,
+   "pct": 100,
+   "sample": "$198.00"
   },
   {
    "brand": "Shopbop",
@@ -1214,34 +1268,18 @@
    "sample": "$24.99"
   },
   {
-   "brand": "Nation LTD",
-   "group": "server",
-   "total": 549,
-   "withPrice": 549,
-   "pct": 100,
-   "sample": "$198.00"
-  },
-  {
-   "brand": "Zara",
-   "group": "server",
-   "total": 500,
-   "withPrice": 500,
-   "pct": 100,
-   "sample": "$14.90"
-  },
-  {
-   "brand": "Sweaty betty",
+   "brand": "Nike",
    "group": "browser",
-   "total": 491,
-   "withPrice": 489,
+   "total": 556,
+   "withPrice": 554,
    "pct": 100,
-   "sample": "$ 68.00"
+   "sample": "$33.97"
   },
   {
    "brand": "Evereve",
    "group": "server",
-   "total": 487,
-   "withPrice": 487,
+   "total": 488,
+   "withPrice": 488,
    "pct": 100,
    "sample": "$58.00"
   },
@@ -1262,14 +1300,6 @@
    "sample": "$24.00"
   },
   {
-   "brand": "Everlane",
-   "group": "server",
-   "total": 438,
-   "withPrice": 438,
-   "pct": 100,
-   "sample": "$55.00"
-  },
-  {
    "brand": "ALC",
    "group": "server",
    "total": 437,
@@ -1278,28 +1308,36 @@
    "sample": "$170.00"
   },
   {
-   "brand": "Frank & Eileen",
+   "brand": "Everlane",
    "group": "server",
-   "total": 436,
-   "withPrice": 436,
+   "total": 437,
+   "withPrice": 437,
    "pct": 100,
-   "sample": "$198.00"
+   "sample": "$55.00"
   },
   {
    "brand": "Aerie",
    "group": "browser",
-   "total": 431,
-   "withPrice": 430,
+   "total": 429,
+   "withPrice": 428,
    "pct": 100,
    "sample": "$26.21"
   },
   {
    "brand": "Sanctuary",
    "group": "server",
-   "total": 424,
-   "withPrice": 424,
+   "total": 422,
+   "withPrice": 422,
    "pct": 100,
    "sample": "$59.00"
+  },
+  {
+   "brand": "Whitestuff",
+   "group": "server",
+   "total": 413,
+   "withPrice": 413,
+   "pct": 100,
+   "sample": ""
   },
   {
    "brand": "Jager",
@@ -1326,6 +1364,14 @@
    "sample": "$ 95.00"
   },
   {
+   "brand": "Velvet",
+   "group": "server",
+   "total": 398,
+   "withPrice": 398,
+   "pct": 100,
+   "sample": "$128.00"
+  },
+  {
    "brand": "Jigsaw",
    "group": "server",
    "total": 397,
@@ -1342,12 +1388,12 @@
    "sample": "$140.00"
   },
   {
-   "brand": "Velvet",
+   "brand": "Frank & Eileen",
    "group": "server",
-   "total": 381,
-   "withPrice": 381,
+   "total": 377,
+   "withPrice": 377,
    "pct": 100,
-   "sample": "$24.15"
+   "sample": "$198.00"
   },
   {
    "brand": "Tuckernuck",
@@ -1368,32 +1414,24 @@
   {
    "brand": "Vince",
    "group": "server",
-   "total": 371,
-   "withPrice": 371,
+   "total": 370,
+   "withPrice": 370,
    "pct": 100,
    "sample": ""
   },
   {
-   "brand": "Faherty",
-   "group": "server",
-   "total": 357,
-   "withPrice": 356,
-   "pct": 100,
-   "sample": "$149.00"
-  },
-  {
    "brand": "Bassike",
    "group": "server",
-   "total": 354,
-   "withPrice": 354,
+   "total": 358,
+   "withPrice": 357,
    "pct": 100,
    "sample": "$390.00"
   },
   {
    "brand": "Hobbs",
    "group": "server",
-   "total": 351,
-   "withPrice": 351,
+   "total": 353,
+   "withPrice": 353,
    "pct": 100,
    "sample": "$ 110.00"
   },
@@ -1438,14 +1476,6 @@
    "sample": "£99"
   },
   {
-   "brand": "Seasalt cornwall",
-   "group": "extension",
-   "total": 297,
-   "withPrice": 296,
-   "pct": 100,
-   "sample": "£45"
-  },
-  {
    "brand": "Paige",
    "group": "extension",
    "total": 294,
@@ -1462,6 +1492,14 @@
    "sample": "$288.00"
   },
   {
+   "brand": "Ulla Johnson",
+   "group": "server",
+   "total": 293,
+   "withPrice": 293,
+   "pct": 100,
+   "sample": "$990.00"
+  },
+  {
    "brand": "LNA",
    "group": "server",
    "total": 292,
@@ -1470,20 +1508,20 @@
    "sample": "$68.00"
   },
   {
-   "brand": "Ulla Johnson",
-   "group": "server",
-   "total": 292,
-   "withPrice": 292,
-   "pct": 100,
-   "sample": "$990.00"
-  },
-  {
    "brand": "Vanessa bruno",
    "group": "server",
    "total": 291,
    "withPrice": 290,
    "pct": 100,
    "sample": ""
+  },
+  {
+   "brand": "Seasalt cornwall",
+   "group": "extension",
+   "total": 285,
+   "withPrice": 284,
+   "pct": 100,
+   "sample": "£45"
   },
   {
    "brand": "Cotton citizen",
@@ -1510,6 +1548,14 @@
    "sample": "$58.00"
   },
   {
+   "brand": "Alo",
+   "group": "server",
+   "total": 264,
+   "withPrice": 264,
+   "pct": 100,
+   "sample": "$98.00"
+  },
+  {
    "brand": "Beyond yoga",
    "group": "server",
    "total": 263,
@@ -1518,12 +1564,28 @@
    "sample": "$148.00"
   },
   {
-   "brand": "Alo",
+   "brand": "Dickies",
    "group": "server",
-   "total": 258,
-   "withPrice": 258,
+   "total": 256,
+   "withPrice": 256,
    "pct": 100,
-   "sample": "$98.00"
+   "sample": "$19.99"
+  },
+  {
+   "brand": "Faherty",
+   "group": "server",
+   "total": 255,
+   "withPrice": 255,
+   "pct": 100,
+   "sample": "$149.00"
+  },
+  {
+   "brand": "Whistles",
+   "group": "server",
+   "total": 254,
+   "withPrice": 253,
+   "pct": 100,
+   "sample": "$ 129.00"
   },
   {
    "brand": "Michael Stars",
@@ -1550,14 +1612,6 @@
    "sample": "$298.00"
   },
   {
-   "brand": "Dickies",
-   "group": "server",
-   "total": 241,
-   "withPrice": 241,
-   "pct": 100,
-   "sample": "$34.99"
-  },
-  {
    "brand": "Mint velvet",
    "group": "server",
    "total": 238,
@@ -1572,14 +1626,6 @@
    "withPrice": 238,
    "pct": 100,
    "sample": "$248.00"
-  },
-  {
-   "brand": "Rag & bone",
-   "group": "server",
-   "total": 231,
-   "withPrice": 231,
-   "pct": 100,
-   "sample": ""
   },
   {
    "brand": "Eddie bauer",
@@ -1598,12 +1644,20 @@
    "sample": "$190.00"
   },
   {
-   "brand": "Sessun",
+   "brand": "Rag & bone",
    "group": "server",
-   "total": 222,
-   "withPrice": 222,
+   "total": 226,
+   "withPrice": 226,
    "pct": 100,
    "sample": ""
+  },
+  {
+   "brand": "The Great",
+   "group": "server",
+   "total": 224,
+   "withPrice": 224,
+   "pct": 100,
+   "sample": "$125.00"
   },
   {
    "brand": "Vuori",
@@ -1611,7 +1665,7 @@
    "total": 221,
    "withPrice": 221,
    "pct": 100,
-   "sample": "74"
+   "sample": "78"
   },
   {
    "brand": "Monrow",
@@ -1622,14 +1676,6 @@
    "sample": "$78.00"
   },
   {
-   "brand": "Lilla P",
-   "group": "server",
-   "total": 216,
-   "withPrice": 216,
-   "pct": 100,
-   "sample": "$68.00"
-  },
-  {
    "brand": "Z Supply",
    "group": "server",
    "total": 213,
@@ -1638,20 +1684,20 @@
    "sample": "$54.00"
   },
   {
-   "brand": "Monsoon",
-   "group": "server",
-   "total": 212,
-   "withPrice": 212,
-   "pct": 100,
-   "sample": ""
-  },
-  {
    "brand": "Oasis",
    "group": "server",
    "total": 212,
    "withPrice": 212,
    "pct": 100,
    "sample": "£15.00"
+  },
+  {
+   "brand": "Monsoon",
+   "group": "server",
+   "total": 207,
+   "withPrice": 207,
+   "pct": 100,
+   "sample": ""
   },
   {
    "brand": "Coldwatercreek",
@@ -1670,14 +1716,6 @@
    "sample": ""
   },
   {
-   "brand": "Marine Layer",
-   "group": "server",
-   "total": 193,
-   "withPrice": 193,
-   "pct": 100,
-   "sample": "$54.00"
-  },
-  {
    "brand": "Draper James",
    "group": "server",
    "total": 192,
@@ -1686,12 +1724,12 @@
    "sample": "$88.00"
   },
   {
-   "brand": "The Great",
+   "brand": "Marine Layer",
    "group": "server",
-   "total": 190,
-   "withPrice": 190,
+   "total": 186,
+   "withPrice": 186,
    "pct": 100,
-   "sample": "$95"
+   "sample": "$54.00"
   },
   {
    "brand": "Spanx",
@@ -1718,20 +1756,28 @@
    "sample": "$40.00"
   },
   {
+   "brand": "Club monaco",
+   "group": "server",
+   "total": 174,
+   "withPrice": 174,
+   "pct": 100,
+   "sample": "$44.00"
+  },
+  {
+   "brand": "Lilla P",
+   "group": "server",
+   "total": 174,
+   "withPrice": 174,
+   "pct": 100,
+   "sample": "$68.00"
+  },
+  {
    "brand": "Citizens of Humanity",
    "group": "server",
    "total": 173,
    "withPrice": 173,
    "pct": 100,
    "sample": "$138.00"
-  },
-  {
-   "brand": "Club monaco",
-   "group": "server",
-   "total": 171,
-   "withPrice": 171,
-   "pct": 100,
-   "sample": "$44.00"
   },
   {
    "brand": "Splits59",
@@ -1792,18 +1838,10 @@
   {
    "brand": "Buck Mason",
    "group": "server",
-   "total": 107,
-   "withPrice": 107,
+   "total": 114,
+   "withPrice": 114,
    "pct": 100,
    "sample": "$ 68"
-  },
-  {
-   "brand": "J.jill",
-   "group": "server",
-   "total": 86,
-   "withPrice": 86,
-   "pct": 100,
-   "sample": "$89"
   },
   {
    "brand": "The white company",
@@ -1821,6 +1859,13 @@
    "total": 741,
    "withComp": 0,
    "pct": 0
+  },
+  {
+   "brand": "Jager",
+   "group": "server",
+   "total": 403,
+   "withComp": 28,
+   "pct": 7
   },
   {
    "brand": "Anthropologie",
@@ -1844,18 +1889,18 @@
    "pct": 43
   },
   {
+   "brand": "&Other Stories",
+   "group": "extension",
+   "total": 396,
+   "withComp": 188,
+   "pct": 47
+  },
+  {
    "brand": "Free People",
    "group": "extension",
    "total": 593,
    "withComp": 285,
    "pct": 48
-  },
-  {
-   "brand": "&Other Stories",
-   "group": "extension",
-   "total": 387,
-   "withComp": 188,
-   "pct": 49
   },
   {
    "brand": "Garnet hill",
@@ -1886,13 +1931,6 @@
    "pct": 55
   },
   {
-   "brand": "Reformation",
-   "group": "server",
-   "total": 800,
-   "withComp": 463,
-   "pct": 58
-  },
-  {
    "brand": "Wilson",
    "group": "extension",
    "total": 109,
@@ -1905,6 +1943,13 @@
    "total": 189,
    "withComp": 114,
    "pct": 60
+  },
+  {
+   "brand": "Reformation",
+   "group": "server",
+   "total": 800,
+   "withComp": 499,
+   "pct": 62
   },
   {
    "brand": "FP Movement",
@@ -1923,8 +1968,8 @@
   {
    "brand": "Everlane",
    "group": "server",
-   "total": 438,
-   "withComp": 321,
+   "total": 437,
+   "withComp": 320,
    "pct": 73
   },
   {
@@ -1951,9 +1996,9 @@
   {
    "brand": "Club monaco",
    "group": "server",
-   "total": 171,
-   "withComp": 139,
-   "pct": 81
+   "total": 174,
+   "withComp": 142,
+   "pct": 82
   },
   {
    "brand": "Oasis",
@@ -1977,18 +2022,18 @@
    "pct": 84
   },
   {
+   "brand": "Spanx",
+   "group": "server",
+   "total": 179,
+   "withComp": 151,
+   "pct": 84
+  },
+  {
    "brand": "Sezane",
    "group": "extension",
    "total": 158,
    "withComp": 132,
    "pct": 84
-  },
-  {
-   "brand": "Spanx",
-   "group": "server",
-   "total": 179,
-   "withComp": 153,
-   "pct": 85
   },
   {
    "brand": "Splits59",
@@ -2026,13 +2071,6 @@
    "pct": 87
   },
   {
-   "brand": "Zara",
-   "group": "server",
-   "total": 500,
-   "withComp": 438,
-   "pct": 88
-  },
-  {
    "brand": "rouje",
    "group": "server",
    "total": 228,
@@ -2047,11 +2085,18 @@
    "pct": 88
   },
   {
+   "brand": "J.jill",
+   "group": "server",
+   "total": 85,
+   "withComp": 75,
+   "pct": 88
+  },
+  {
    "brand": "Good American",
    "group": "server",
-   "total": 734,
+   "total": 735,
    "withComp": 657,
-   "pct": 90
+   "pct": 89
   },
   {
    "brand": "Michael Stars",
@@ -2061,11 +2106,11 @@
    "pct": 90
   },
   {
-   "brand": "Old Navy",
-   "group": "extension",
-   "total": 700,
-   "withComp": 640,
-   "pct": 91
+   "brand": "Buck Mason",
+   "group": "server",
+   "total": 114,
+   "withComp": 103,
+   "pct": 90
   },
   {
    "brand": "Chico's",
@@ -2089,6 +2134,20 @@
    "pct": 91
   },
   {
+   "brand": "Old Navy",
+   "group": "extension",
+   "total": 681,
+   "withComp": 629,
+   "pct": 92
+  },
+  {
+   "brand": "Zara",
+   "group": "server",
+   "total": 624,
+   "withComp": 575,
+   "pct": 92
+  },
+  {
    "brand": "J.mclaughlin",
    "group": "browser",
    "total": 534,
@@ -2099,7 +2158,28 @@
    "brand": "Varley",
    "group": "server",
    "total": 306,
-   "withComp": 284,
+   "withComp": 283,
+   "pct": 92
+  },
+  {
+   "brand": "English factory",
+   "group": "server",
+   "total": 253,
+   "withComp": 232,
+   "pct": 92
+  },
+  {
+   "brand": "Scoth & soda",
+   "group": "server",
+   "total": 400,
+   "withComp": 373,
+   "pct": 93
+  },
+  {
+   "brand": "Phase eight",
+   "group": "server",
+   "total": 398,
+   "withComp": 370,
    "pct": 93
   },
   {
@@ -2124,13 +2204,6 @@
    "pct": 93
   },
   {
-   "brand": "Buck Mason",
-   "group": "server",
-   "total": 107,
-   "withComp": 99,
-   "pct": 93
-  },
-  {
    "brand": "Carlhartt",
    "group": "browser",
    "total": 90,
@@ -2138,31 +2211,10 @@
    "pct": 93
   },
   {
-   "brand": "Banana Republic",
-   "group": "extension",
-   "total": 590,
-   "withComp": 553,
-   "pct": 94
-  },
-  {
-   "brand": "Nike",
-   "group": "browser",
-   "total": 556,
-   "withComp": 523,
-   "pct": 94
-  },
-  {
-   "brand": "Scoth & soda",
+   "brand": "Frank & Eileen",
    "group": "server",
-   "total": 400,
-   "withComp": 374,
-   "pct": 94
-  },
-  {
-   "brand": "Phase eight",
-   "group": "server",
-   "total": 398,
-   "withComp": 376,
+   "total": 377,
+   "withComp": 355,
    "pct": 94
   },
   {
@@ -2182,15 +2234,8 @@
   {
    "brand": "Marine Layer",
    "group": "server",
-   "total": 193,
-   "withComp": 182,
-   "pct": 94
-  },
-  {
-   "brand": "J.jill",
-   "group": "server",
-   "total": 86,
-   "withComp": 81,
+   "total": 186,
+   "withComp": 175,
    "pct": 94
   },
   {
@@ -2201,6 +2246,13 @@
    "pct": 95
   },
   {
+   "brand": "Nation LTD",
+   "group": "server",
+   "total": 590,
+   "withComp": 561,
+   "pct": 95
+  },
+  {
    "brand": "Sundry",
    "group": "server",
    "total": 275,
@@ -2208,10 +2260,10 @@
    "pct": 95
   },
   {
-   "brand": "English factory",
+   "brand": "Alo",
    "group": "server",
-   "total": 253,
-   "withComp": 240,
+   "total": 264,
+   "withComp": 252,
    "pct": 95
   },
   {
@@ -2250,17 +2302,17 @@
    "pct": 96
   },
   {
+   "brand": "Nike",
+   "group": "browser",
+   "total": 556,
+   "withComp": 531,
+   "pct": 96
+  },
+  {
    "brand": "Damson Madder",
    "group": "server",
    "total": 446,
    "withComp": 428,
-   "pct": 96
-  },
-  {
-   "brand": "Frank & Eileen",
-   "group": "server",
-   "total": 436,
-   "withComp": 418,
    "pct": 96
   },
   {
@@ -2278,13 +2330,6 @@
    "pct": 96
   },
   {
-   "brand": "Alo",
-   "group": "server",
-   "total": 258,
-   "withComp": 248,
-   "pct": 96
-  },
-  {
    "brand": "Z Supply",
    "group": "server",
    "total": 213,
@@ -2295,8 +2340,22 @@
    "brand": "J crew",
    "group": "browser",
    "total": 203,
-   "withComp": 194,
+   "withComp": 195,
    "pct": 96
+  },
+  {
+   "brand": "Apiece Apart",
+   "group": "browser",
+   "total": 74,
+   "withComp": 71,
+   "pct": 96
+  },
+  {
+   "brand": "Banana Republic",
+   "group": "extension",
+   "total": 585,
+   "withComp": 568,
+   "pct": 97
   },
   {
    "brand": "Cotton on",
@@ -2306,10 +2365,10 @@
    "pct": 97
   },
   {
-   "brand": "Gap",
-   "group": "extension",
-   "total": 471,
-   "withComp": 457,
+   "brand": "Evereve",
+   "group": "server",
+   "total": 488,
+   "withComp": 475,
    "pct": 97
   },
   {
@@ -2320,24 +2379,17 @@
    "pct": 97
   },
   {
-   "brand": "Jager",
+   "brand": "Whitestuff",
    "group": "server",
-   "total": 403,
-   "withComp": 390,
+   "total": 413,
+   "withComp": 400,
    "pct": 97
   },
   {
    "brand": "Boden",
    "group": "server",
    "total": 394,
-   "withComp": 382,
-   "pct": 97
-  },
-  {
-   "brand": "Athleta",
-   "group": "extension",
-   "total": 382,
-   "withComp": 371,
+   "withComp": 381,
    "pct": 97
   },
   {
@@ -2351,7 +2403,7 @@
    "brand": "Tuckernuck",
    "group": "server",
    "total": 373,
-   "withComp": 363,
+   "withComp": 362,
    "pct": 97
   },
   {
@@ -2364,14 +2416,14 @@
   {
    "brand": "Bassike",
    "group": "server",
-   "total": 354,
-   "withComp": 344,
+   "total": 358,
+   "withComp": 346,
    "pct": 97
   },
   {
    "brand": "Ulla Johnson",
    "group": "server",
-   "total": 292,
+   "total": 293,
    "withComp": 284,
    "pct": 97
   },
@@ -2404,31 +2456,24 @@
    "pct": 97
   },
   {
-   "brand": "Apiece Apart",
-   "group": "browser",
-   "total": 90,
-   "withComp": 87,
-   "pct": 97
-  },
-  {
-   "brand": "Whitestuff",
+   "brand": "vineyardvines",
    "group": "server",
-   "total": 777,
-   "withComp": 758,
+   "total": 800,
+   "withComp": 784,
    "pct": 98
   },
   {
    "brand": "Bash",
    "group": "server",
-   "total": 740,
+   "total": 744,
    "withComp": 726,
    "pct": 98
   },
   {
    "brand": "CCC",
    "group": "browser",
-   "total": 629,
-   "withComp": 615,
+   "total": 627,
+   "withComp": 612,
    "pct": 98
   },
   {
@@ -2439,10 +2484,17 @@
    "pct": 98
   },
   {
-   "brand": "Evereve",
-   "group": "server",
-   "total": 487,
-   "withComp": 475,
+   "brand": "Sweaty betty",
+   "group": "browser",
+   "total": 495,
+   "withComp": 487,
+   "pct": 98
+  },
+  {
+   "brand": "Gap",
+   "group": "extension",
+   "total": 466,
+   "withComp": 458,
    "pct": 98
   },
   {
@@ -2460,24 +2512,31 @@
    "pct": 98
   },
   {
-   "brand": "Faherty",
+   "brand": "Gymshark",
    "group": "server",
-   "total": 357,
-   "withComp": 350,
+   "total": 290,
+   "withComp": 285,
    "pct": 98
   },
   {
    "brand": "Seasalt cornwall",
    "group": "extension",
-   "total": 297,
-   "withComp": 290,
+   "total": 285,
+   "withComp": 278,
+   "pct": 98
+  },
+  {
+   "brand": "Faherty",
+   "group": "server",
+   "total": 255,
+   "withComp": 250,
    "pct": 98
   },
   {
    "brand": "Whistles",
    "group": "server",
-   "total": 252,
-   "withComp": 247,
+   "total": 254,
+   "withComp": 248,
    "pct": 98
   },
   {
@@ -2490,8 +2549,8 @@
   {
    "brand": "Rag & bone",
    "group": "server",
-   "total": 231,
-   "withComp": 227,
+   "total": 226,
+   "withComp": 222,
    "pct": 98
   },
   {
@@ -2509,18 +2568,18 @@
    "pct": 98
   },
   {
+   "brand": "Sessun",
+   "group": "server",
+   "total": 167,
+   "withComp": 164,
+   "pct": 98
+  },
+  {
    "brand": "Greyson",
    "group": "server",
    "total": 130,
    "withComp": 127,
    "pct": 98
-  },
-  {
-   "brand": "vineyardvines",
-   "group": "server",
-   "total": 800,
-   "withComp": 788,
-   "pct": 99
   },
   {
    "brand": "Massimo Dutti",
@@ -2532,36 +2591,22 @@
   {
    "brand": "American Eagle",
    "group": "browser",
-   "total": 626,
-   "withComp": 620,
-   "pct": 99
-  },
-  {
-   "brand": "Sweaty betty",
-   "group": "browser",
-   "total": 491,
-   "withComp": 487,
+   "total": 613,
+   "withComp": 608,
    "pct": 99
   },
   {
    "brand": "Aerie",
    "group": "browser",
-   "total": 431,
-   "withComp": 425,
-   "pct": 99
-  },
-  {
-   "brand": "Velvet",
-   "group": "server",
-   "total": 381,
-   "withComp": 379,
+   "total": 429,
+   "withComp": 423,
    "pct": 99
   },
   {
    "brand": "Hobbs",
    "group": "server",
-   "total": 351,
-   "withComp": 349,
+   "total": 353,
+   "withComp": 351,
    "pct": 99
   },
   {
@@ -2574,8 +2619,8 @@
   {
    "brand": "Veronica Beard",
    "group": "server",
-   "total": 322,
-   "withComp": 318,
+   "total": 323,
+   "withComp": 320,
    "pct": 99
   },
   {
@@ -2600,6 +2645,13 @@
    "pct": 99
   },
   {
+   "brand": "The Great",
+   "group": "server",
+   "total": 224,
+   "withComp": 222,
+   "pct": 99
+  },
+  {
    "brand": "L.L bean",
    "group": "extension",
    "total": 223,
@@ -2607,17 +2659,17 @@
    "pct": 99
   },
   {
-   "brand": "The Great",
+   "brand": "Lilla P",
    "group": "server",
-   "total": 190,
-   "withComp": 188,
+   "total": 174,
+   "withComp": 173,
    "pct": 99
   },
   {
    "brand": "The upside",
    "group": "browser",
-   "total": 171,
-   "withComp": 169,
+   "total": 170,
+   "withComp": 168,
    "pct": 99
   },
   {
@@ -2642,17 +2694,17 @@
    "pct": 100
   },
   {
-   "brand": "Nation LTD",
+   "brand": "Sanctuary",
    "group": "server",
-   "total": 549,
-   "withComp": 549,
+   "total": 422,
+   "withComp": 420,
    "pct": 100
   },
   {
-   "brand": "Sanctuary",
+   "brand": "Velvet",
    "group": "server",
-   "total": 424,
-   "withComp": 422,
+   "total": 398,
+   "withComp": 397,
    "pct": 100
   },
   {
@@ -2663,17 +2715,24 @@
    "pct": 100
   },
   {
+   "brand": "Athleta",
+   "group": "extension",
+   "total": 379,
+   "withComp": 378,
+   "pct": 100
+  },
+  {
    "brand": "Vince",
    "group": "server",
-   "total": 371,
-   "withComp": 370,
+   "total": 370,
+   "withComp": 369,
    "pct": 100
   },
   {
    "brand": "Oak + Fort",
    "group": "server",
    "total": 347,
-   "withComp": 347,
+   "withComp": 346,
    "pct": 100
   },
   {
@@ -2684,17 +2743,10 @@
    "pct": 100
   },
   {
-   "brand": "Gymshark",
-   "group": "server",
-   "total": 273,
-   "withComp": 272,
-   "pct": 100
-  },
-  {
    "brand": "Dickies",
    "group": "server",
-   "total": 241,
-   "withComp": 241,
+   "total": 256,
+   "withComp": 256,
    "pct": 100
   },
   {
@@ -2705,13 +2757,6 @@
    "pct": 100
   },
   {
-   "brand": "Sessun",
-   "group": "server",
-   "total": 222,
-   "withComp": 221,
-   "pct": 100
-  },
-  {
    "brand": "Vuori",
    "group": "server",
    "total": 221,
@@ -2719,17 +2764,10 @@
    "pct": 100
   },
   {
-   "brand": "Lilla P",
-   "group": "server",
-   "total": 216,
-   "withComp": 215,
-   "pct": 100
-  },
-  {
    "brand": "Monsoon",
    "group": "server",
-   "total": 212,
-   "withComp": 211,
+   "total": 207,
+   "withComp": 206,
    "pct": 100
   },
   {
@@ -2760,27 +2798,18 @@
    "group": "server",
    "total": 800,
    "price": 298,
-   "color": 560,
+   "color": 598,
    "sizes": 10,
-   "comp": 463
+   "comp": 499
   },
   {
    "brand": "vineyardvines",
    "group": "server",
    "total": 800,
-   "price": 701,
-   "color": 796,
-   "sizes": 669,
-   "comp": 788
-  },
-  {
-   "brand": "Whitestuff",
-   "group": "server",
-   "total": 777,
-   "price": 777,
-   "color": 416,
-   "sizes": 0,
-   "comp": 758
+   "price": 696,
+   "color": 791,
+   "sizes": 664,
+   "comp": 784
   },
   {
    "brand": "Mango",
@@ -2792,6 +2821,15 @@
    "comp": 592
   },
   {
+   "brand": "Bash",
+   "group": "server",
+   "total": 744,
+   "price": 741,
+   "color": 734,
+   "sizes": 0,
+   "comp": 726
+  },
+  {
    "brand": "H&M",
    "group": "extension",
    "total": 741,
@@ -2801,19 +2839,10 @@
    "comp": 0
   },
   {
-   "brand": "Bash",
-   "group": "server",
-   "total": 740,
-   "price": 738,
-   "color": 734,
-   "sizes": 0,
-   "comp": 726
-  },
-  {
    "brand": "Good American",
    "group": "server",
-   "total": 734,
-   "price": 732,
+   "total": 735,
+   "price": 733,
    "color": 734,
    "sizes": 732,
    "comp": 657
@@ -2826,15 +2855,6 @@
    "color": 726,
    "sizes": 151,
    "comp": 730
-  },
-  {
-   "brand": "Old Navy",
-   "group": "extension",
-   "total": 700,
-   "price": 681,
-   "color": 677,
-   "sizes": 0,
-   "comp": 640
   },
   {
    "brand": "Anthropologie",
@@ -2855,6 +2875,15 @@
    "comp": 374
   },
   {
+   "brand": "Old Navy",
+   "group": "extension",
+   "total": 681,
+   "price": 657,
+   "color": 654,
+   "sizes": 0,
+   "comp": 629
+  },
+  {
    "brand": "Gestuz",
    "group": "browser",
    "total": 653,
@@ -2866,20 +2895,20 @@
   {
    "brand": "CCC",
    "group": "browser",
-   "total": 629,
-   "price": 629,
+   "total": 627,
+   "price": 626,
    "color": 50,
-   "sizes": 628,
-   "comp": 615
+   "sizes": 625,
+   "comp": 612
   },
   {
-   "brand": "American Eagle",
-   "group": "browser",
-   "total": 626,
-   "price": 622,
-   "color": 622,
+   "brand": "Zara",
+   "group": "server",
+   "total": 624,
+   "price": 624,
+   "color": 573,
    "sizes": 0,
-   "comp": 620
+   "comp": 575
   },
   {
    "brand": "Chico's",
@@ -2889,6 +2918,15 @@
    "color": 582,
    "sizes": 0,
    "comp": 560
+  },
+  {
+   "brand": "American Eagle",
+   "group": "browser",
+   "total": 613,
+   "price": 609,
+   "color": 609,
+   "sizes": 0,
+   "comp": 608
   },
   {
    "brand": "Eileen fisher",
@@ -2909,13 +2947,22 @@
    "comp": 285
   },
   {
+   "brand": "Nation LTD",
+   "group": "server",
+   "total": 590,
+   "price": 590,
+   "color": 549,
+   "sizes": 548,
+   "comp": 561
+  },
+  {
    "brand": "Banana Republic",
    "group": "extension",
-   "total": 590,
-   "price": 487,
-   "color": 574,
+   "total": 585,
+   "price": 469,
+   "color": 568,
    "sizes": 0,
-   "comp": 553
+   "comp": 568
   },
   {
    "brand": "Shopbop",
@@ -2948,10 +2995,10 @@
    "brand": "Nike",
    "group": "browser",
    "total": 556,
-   "price": 553,
-   "color": 544,
-   "sizes": 548,
-   "comp": 523
+   "price": 554,
+   "color": 552,
+   "sizes": 556,
+   "comp": 531
   },
   {
    "brand": "Fatface",
@@ -2961,15 +3008,6 @@
    "color": 246,
    "sizes": 224,
    "comp": 240
-  },
-  {
-   "brand": "Nation LTD",
-   "group": "server",
-   "total": 549,
-   "price": 549,
-   "color": 549,
-   "sizes": 548,
-   "comp": 549
   },
   {
    "brand": "J.mclaughlin",
@@ -3017,19 +3055,10 @@
    "comp": 493
   },
   {
-   "brand": "Zara",
-   "group": "server",
-   "total": 500,
-   "price": 500,
-   "color": 436,
-   "sizes": 0,
-   "comp": 438
-  },
-  {
    "brand": "Sweaty betty",
    "group": "browser",
-   "total": 491,
-   "price": 489,
+   "total": 495,
+   "price": 490,
    "color": 489,
    "sizes": 0,
    "comp": 487
@@ -3037,8 +3066,8 @@
   {
    "brand": "Evereve",
    "group": "server",
-   "total": 487,
-   "price": 487,
+   "total": 488,
+   "price": 488,
    "color": 485,
    "sizes": 485,
    "comp": 475
@@ -3064,11 +3093,11 @@
   {
    "brand": "Gap",
    "group": "extension",
-   "total": 471,
-   "price": 429,
-   "color": 470,
+   "total": 466,
+   "price": 420,
+   "color": 463,
    "sizes": 0,
-   "comp": 457
+   "comp": 458
   },
   {
    "brand": "Lands end",
@@ -3089,15 +3118,6 @@
    "comp": 428
   },
   {
-   "brand": "Everlane",
-   "group": "server",
-   "total": 438,
-   "price": 438,
-   "color": 299,
-   "sizes": 437,
-   "comp": 321
-  },
-  {
    "brand": "ALC",
    "group": "server",
    "total": 437,
@@ -3107,31 +3127,40 @@
    "comp": 430
   },
   {
-   "brand": "Frank & Eileen",
+   "brand": "Everlane",
    "group": "server",
-   "total": 436,
-   "price": 436,
-   "color": 435,
-   "sizes": 434,
-   "comp": 418
+   "total": 437,
+   "price": 437,
+   "color": 298,
+   "sizes": 436,
+   "comp": 320
   },
   {
    "brand": "Aerie",
    "group": "browser",
-   "total": 431,
-   "price": 430,
-   "color": 430,
+   "total": 429,
+   "price": 428,
+   "color": 428,
    "sizes": 0,
-   "comp": 425
+   "comp": 423
   },
   {
    "brand": "Sanctuary",
    "group": "server",
-   "total": 424,
-   "price": 424,
-   "color": 423,
-   "sizes": 423,
-   "comp": 422
+   "total": 422,
+   "price": 422,
+   "color": 421,
+   "sizes": 421,
+   "comp": 420
+  },
+  {
+   "brand": "Whitestuff",
+   "group": "server",
+   "total": 413,
+   "price": 413,
+   "color": 248,
+   "sizes": 0,
+   "comp": 400
   },
   {
    "brand": "WHBM",
@@ -3147,9 +3176,9 @@
    "group": "server",
    "total": 403,
    "price": 402,
-   "color": 384,
+   "color": 28,
    "sizes": 0,
-   "comp": 390
+   "comp": 28
   },
   {
    "brand": "Scoth & soda",
@@ -3158,7 +3187,7 @@
    "price": 400,
    "color": 396,
    "sizes": 371,
-   "comp": 374
+   "comp": 373
   },
   {
    "brand": "FP Movement",
@@ -3174,9 +3203,18 @@
    "group": "server",
    "total": 398,
    "price": 398,
-   "color": 397,
+   "color": 391,
    "sizes": 0,
-   "comp": 376
+   "comp": 370
+  },
+  {
+   "brand": "Velvet",
+   "group": "server",
+   "total": 398,
+   "price": 398,
+   "color": 338,
+   "sizes": 397,
+   "comp": 397
   },
   {
    "brand": "Jigsaw",
@@ -3188,31 +3226,22 @@
    "comp": 396
   },
   {
-   "brand": "Boden",
-   "group": "server",
-   "total": 394,
-   "price": 394,
-   "color": 292,
-   "sizes": 383,
-   "comp": 382
-  },
-  {
    "brand": "&Other Stories",
    "group": "extension",
-   "total": 387,
-   "price": 381,
+   "total": 396,
+   "price": 390,
    "color": 197,
    "sizes": 0,
    "comp": 188
   },
   {
-   "brand": "Athleta",
-   "group": "extension",
-   "total": 382,
-   "price": 357,
-   "color": 382,
-   "sizes": 0,
-   "comp": 371
+   "brand": "Boden",
+   "group": "server",
+   "total": 394,
+   "price": 394,
+   "color": 290,
+   "sizes": 382,
+   "comp": 381
   },
   {
    "brand": "Theory",
@@ -3224,13 +3253,13 @@
    "comp": 375
   },
   {
-   "brand": "Velvet",
-   "group": "server",
-   "total": 381,
-   "price": 381,
-   "color": 327,
-   "sizes": 380,
-   "comp": 379
+   "brand": "Athleta",
+   "group": "extension",
+   "total": 379,
+   "price": 359,
+   "color": 379,
+   "sizes": 0,
+   "comp": 378
   },
   {
    "brand": "Wrap",
@@ -3251,13 +3280,22 @@
    "comp": 361
   },
   {
+   "brand": "Frank & Eileen",
+   "group": "server",
+   "total": 377,
+   "price": 377,
+   "color": 373,
+   "sizes": 371,
+   "comp": 355
+  },
+  {
    "brand": "Tuckernuck",
    "group": "server",
    "total": 373,
    "price": 373,
-   "color": 372,
-   "sizes": 372,
-   "comp": 363
+   "color": 371,
+   "sizes": 371,
+   "comp": 362
   },
   {
    "brand": "Xirena",
@@ -3271,38 +3309,29 @@
   {
    "brand": "Vince",
    "group": "server",
-   "total": 371,
-   "price": 371,
-   "color": 371,
-   "sizes": 371,
-   "comp": 370
-  },
-  {
-   "brand": "Faherty",
-   "group": "server",
-   "total": 357,
-   "price": 356,
-   "color": 356,
-   "sizes": 354,
-   "comp": 350
+   "total": 370,
+   "price": 370,
+   "color": 370,
+   "sizes": 370,
+   "comp": 369
   },
   {
    "brand": "Bassike",
    "group": "server",
-   "total": 354,
-   "price": 354,
-   "color": 33,
-   "sizes": 354,
-   "comp": 344
+   "total": 358,
+   "price": 357,
+   "color": 32,
+   "sizes": 357,
+   "comp": 346
   },
   {
    "brand": "Hobbs",
    "group": "server",
-   "total": 351,
-   "price": 351,
-   "color": 351,
+   "total": 353,
+   "price": 353,
+   "color": 353,
    "sizes": 0,
-   "comp": 349
+   "comp": 351
   },
   {
    "brand": "Stateside",
@@ -3327,18 +3356,18 @@
    "group": "server",
    "total": 347,
    "price": 347,
-   "color": 323,
-   "sizes": 346,
-   "comp": 347
+   "color": 322,
+   "sizes": 345,
+   "comp": 346
   },
   {
    "brand": "Veronica Beard",
    "group": "server",
-   "total": 322,
-   "price": 317,
-   "color": 322,
-   "sizes": 317,
-   "comp": 318
+   "total": 323,
+   "price": 318,
+   "color": 323,
+   "sizes": 318,
+   "comp": 320
   },
   {
    "brand": "Varley",
@@ -3347,7 +3376,7 @@
    "price": 306,
    "color": 306,
    "sizes": 306,
-   "comp": 284
+   "comp": 283
   },
   {
    "brand": "Poetry",
@@ -3357,15 +3386,6 @@
    "color": 299,
    "sizes": 0,
    "comp": 295
-  },
-  {
-   "brand": "Seasalt cornwall",
-   "group": "extension",
-   "total": 297,
-   "price": 296,
-   "color": 296,
-   "sizes": 0,
-   "comp": 290
   },
   {
    "brand": "Paige",
@@ -3386,6 +3406,15 @@
    "comp": 254
   },
   {
+   "brand": "Ulla Johnson",
+   "group": "server",
+   "total": 293,
+   "price": 293,
+   "color": 293,
+   "sizes": 293,
+   "comp": 284
+  },
+  {
    "brand": "LNA",
    "group": "server",
    "total": 292,
@@ -3395,15 +3424,6 @@
    "comp": 290
   },
   {
-   "brand": "Ulla Johnson",
-   "group": "server",
-   "total": 292,
-   "price": 292,
-   "color": 292,
-   "sizes": 292,
-   "comp": 284
-  },
-  {
    "brand": "Vanessa bruno",
    "group": "server",
    "total": 291,
@@ -3411,6 +3431,24 @@
    "color": 291,
    "sizes": 0,
    "comp": 270
+  },
+  {
+   "brand": "Gymshark",
+   "group": "server",
+   "total": 290,
+   "price": 272,
+   "color": 285,
+   "sizes": 271,
+   "comp": 285
+  },
+  {
+   "brand": "Seasalt cornwall",
+   "group": "extension",
+   "total": 285,
+   "price": 284,
+   "color": 284,
+   "sizes": 0,
+   "comp": 278
   },
   {
    "brand": "La Ligne",
@@ -3440,21 +3478,21 @@
    "comp": 260
   },
   {
-   "brand": "Gymshark",
-   "group": "server",
-   "total": 273,
-   "price": 264,
-   "color": 272,
-   "sizes": 264,
-   "comp": 272
-  },
-  {
    "brand": "Project Social T",
    "group": "server",
    "total": 269,
    "price": 269,
    "color": 269,
    "sizes": 269,
+   "comp": 252
+  },
+  {
+   "brand": "Alo",
+   "group": "server",
+   "total": 264,
+   "price": 264,
+   "color": 262,
+   "sizes": 262,
    "comp": 252
   },
   {
@@ -3467,12 +3505,30 @@
    "comp": 256
   },
   {
-   "brand": "Alo",
+   "brand": "Dickies",
    "group": "server",
-   "total": 258,
-   "price": 258,
-   "color": 258,
-   "sizes": 258,
+   "total": 256,
+   "price": 256,
+   "color": 256,
+   "sizes": 256,
+   "comp": 256
+  },
+  {
+   "brand": "Faherty",
+   "group": "server",
+   "total": 255,
+   "price": 255,
+   "color": 254,
+   "sizes": 253,
+   "comp": 250
+  },
+  {
+   "brand": "Whistles",
+   "group": "server",
+   "total": 254,
+   "price": 253,
+   "color": 253,
+   "sizes": 0,
    "comp": 248
   },
   {
@@ -3489,18 +3545,9 @@
    "group": "server",
    "total": 253,
    "price": 253,
-   "color": 236,
-   "sizes": 253,
-   "comp": 240
-  },
-  {
-   "brand": "Whistles",
-   "group": "server",
-   "total": 252,
-   "price": 250,
-   "color": 252,
-   "sizes": 0,
-   "comp": 247
+   "color": 225,
+   "sizes": 240,
+   "comp": 232
   },
   {
    "brand": "Frame",
@@ -3510,15 +3557,6 @@
    "color": 230,
    "sizes": 245,
    "comp": 238
-  },
-  {
-   "brand": "Dickies",
-   "group": "server",
-   "total": 241,
-   "price": 241,
-   "color": 241,
-   "sizes": 241,
-   "comp": 241
   },
   {
    "brand": "Mint velvet",
@@ -3539,15 +3577,6 @@
    "comp": 237
   },
   {
-   "brand": "Rag & bone",
-   "group": "server",
-   "total": 231,
-   "price": 231,
-   "color": 230,
-   "sizes": 0,
-   "comp": 227
-  },
-  {
    "brand": "Eddie bauer",
    "group": "server",
    "total": 228,
@@ -3566,6 +3595,15 @@
    "comp": 200
   },
   {
+   "brand": "Rag & bone",
+   "group": "server",
+   "total": 226,
+   "price": 226,
+   "color": 225,
+   "sizes": 0,
+   "comp": 222
+  },
+  {
    "brand": "On",
    "group": "browser",
    "total": 225,
@@ -3575,6 +3613,15 @@
    "comp": 220
   },
   {
+   "brand": "The Great",
+   "group": "server",
+   "total": 224,
+   "price": 224,
+   "color": 222,
+   "sizes": 222,
+   "comp": 222
+  },
+  {
    "brand": "L.L bean",
    "group": "extension",
    "total": 223,
@@ -3582,15 +3629,6 @@
    "color": 57,
    "sizes": 219,
    "comp": 220
-  },
-  {
-   "brand": "Sessun",
-   "group": "server",
-   "total": 222,
-   "price": 222,
-   "color": 0,
-   "sizes": 0,
-   "comp": 221
   },
   {
    "brand": "Lululemon",
@@ -3607,7 +3645,7 @@
    "total": 221,
    "price": 221,
    "color": 221,
-   "sizes": 221,
+   "sizes": 216,
    "comp": 221
   },
   {
@@ -3618,15 +3656,6 @@
    "color": 218,
    "sizes": 218,
    "comp": 204
-  },
-  {
-   "brand": "Lilla P",
-   "group": "server",
-   "total": 216,
-   "price": 216,
-   "color": 193,
-   "sizes": 214,
-   "comp": 215
   },
   {
    "brand": "Z Supply",
@@ -3641,19 +3670,10 @@
    "brand": "Arket",
    "group": "extension",
    "total": 212,
-   "price": 207,
+   "price": 208,
    "color": 140,
    "sizes": 140,
    "comp": 138
-  },
-  {
-   "brand": "Monsoon",
-   "group": "server",
-   "total": 212,
-   "price": 212,
-   "color": 212,
-   "sizes": 0,
-   "comp": 211
   },
   {
    "brand": "Oasis",
@@ -3665,13 +3685,22 @@
    "comp": 175
   },
   {
+   "brand": "Monsoon",
+   "group": "server",
+   "total": 207,
+   "price": 207,
+   "color": 207,
+   "sizes": 0,
+   "comp": 206
+  },
+  {
    "brand": "J crew",
    "group": "browser",
    "total": 203,
    "price": 201,
    "color": 203,
    "sizes": 0,
-   "comp": 194
+   "comp": 195
   },
   {
    "brand": "Abercrombie & Fitch",
@@ -3687,7 +3716,7 @@
    "group": "browser",
    "total": 201,
    "price": 201,
-   "color": 124,
+   "color": 125,
    "sizes": 0,
    "comp": 76
   },
@@ -3710,15 +3739,6 @@
    "comp": 172
   },
   {
-   "brand": "Marine Layer",
-   "group": "server",
-   "total": 193,
-   "price": 193,
-   "color": 193,
-   "sizes": 193,
-   "comp": 182
-  },
-  {
    "brand": "Draper James",
    "group": "server",
    "total": 192,
@@ -3726,15 +3746,6 @@
    "color": 171,
    "sizes": 161,
    "comp": 183
-  },
-  {
-   "brand": "The Great",
-   "group": "server",
-   "total": 190,
-   "price": 190,
-   "color": 188,
-   "sizes": 188,
-   "comp": 188
   },
   {
    "brand": "Addison bay",
@@ -3746,13 +3757,22 @@
    "comp": 114
   },
   {
+   "brand": "Marine Layer",
+   "group": "server",
+   "total": 186,
+   "price": 186,
+   "color": 186,
+   "sizes": 186,
+   "comp": 175
+  },
+  {
    "brand": "Spanx",
    "group": "server",
    "total": 179,
    "price": 179,
-   "color": 134,
-   "sizes": 178,
-   "comp": 153
+   "color": 132,
+   "sizes": 176,
+   "comp": 151
   },
   {
    "brand": "Bellerose",
@@ -3773,6 +3793,24 @@
    "comp": 169
   },
   {
+   "brand": "Club monaco",
+   "group": "server",
+   "total": 174,
+   "price": 174,
+   "color": 67,
+   "sizes": 174,
+   "comp": 142
+  },
+  {
+   "brand": "Lilla P",
+   "group": "server",
+   "total": 174,
+   "price": 174,
+   "color": 145,
+   "sizes": 173,
+   "comp": 173
+  },
+  {
    "brand": "Citizens of Humanity",
    "group": "server",
    "total": 173,
@@ -3791,22 +3829,22 @@
    "comp": 168
   },
   {
-   "brand": "Club monaco",
-   "group": "server",
-   "total": 171,
-   "price": 171,
-   "color": 67,
-   "sizes": 171,
-   "comp": 139
-  },
-  {
    "brand": "The upside",
    "group": "browser",
-   "total": 171,
-   "price": 94,
-   "color": 168,
+   "total": 170,
+   "price": 93,
+   "color": 167,
    "sizes": 0,
-   "comp": 169
+   "comp": 168
+  },
+  {
+   "brand": "Sessun",
+   "group": "server",
+   "total": 167,
+   "price": 165,
+   "color": 0,
+   "sizes": 0,
+   "comp": 164
   },
   {
    "brand": "Splits59",
@@ -3890,6 +3928,15 @@
    "comp": 126
   },
   {
+   "brand": "Buck Mason",
+   "group": "server",
+   "total": 114,
+   "price": 114,
+   "color": 112,
+   "sizes": 111,
+   "comp": 103
+  },
+  {
    "brand": "Wilson",
    "group": "extension",
    "total": 109,
@@ -3897,15 +3944,6 @@
    "color": 92,
    "sizes": 96,
    "comp": 63
-  },
-  {
-   "brand": "Buck Mason",
-   "group": "server",
-   "total": 107,
-   "price": 107,
-   "color": 106,
-   "sizes": 105,
-   "comp": 99
   },
   {
    "brand": "Madewell",
@@ -3926,15 +3964,6 @@
    "comp": 93
   },
   {
-   "brand": "Apiece Apart",
-   "group": "browser",
-   "total": 90,
-   "price": 89,
-   "color": 89,
-   "sizes": 89,
-   "comp": 87
-  },
-  {
    "brand": "Carlhartt",
    "group": "browser",
    "total": 90,
@@ -3946,11 +3975,11 @@
   {
    "brand": "J.jill",
    "group": "server",
-   "total": 86,
-   "price": 86,
-   "color": 85,
+   "total": 85,
+   "price": 84,
+   "color": 83,
    "sizes": 0,
-   "comp": 81
+   "comp": 75
   },
   {
    "brand": "The white company",
@@ -3960,6 +3989,15 @@
    "color": 85,
    "sizes": 0,
    "comp": 81
+  },
+  {
+   "brand": "Apiece Apart",
+   "group": "browser",
+   "total": 74,
+   "price": 73,
+   "color": 73,
+   "sizes": 73,
+   "comp": 71
   }
  ],
  "duplicateKeys": []
