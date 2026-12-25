@@ -25,8 +25,8 @@
   "joules.com.joules": {
    "playwright": {
     "brand": "Joules",
-    "until": 1797046453930,
-    "at": "2026-11-28",
+    "until": 1799371127652,
+    "at": "2026-12-25",
     "ratio": 100
    },
    "firefox": {
@@ -69,8 +69,8 @@
   "www2.hm.com.hm": {
    "playwright": {
     "brand": "H&M",
-    "until": 1798104131519,
-    "at": "2026-12-10",
+    "until": 1799371086635,
+    "at": "2026-12-25",
     "ratio": 100
    },
    "firefox": {
@@ -148,8 +148,8 @@
   "anthropologie.com.anthropologie": {
    "playwright": {
     "brand": "Anthropologie",
-    "until": 1798104136206,
-    "at": "2026-12-10",
+    "until": 1799371110243,
+    "at": "2026-12-25",
     "ratio": 100
    },
    "firefox": {
