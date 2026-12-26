@@ -1,4 +1,4 @@
-# 헤드리스 브라우저 수집 테스트 (2026-12-25T23:57Z)
+# 헤드리스 브라우저 수집 테스트 (2026-12-26T23:06Z)
 
 GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 브랜드를 돌린 결과.
 
@@ -10,12 +10,12 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
 
 ## ✅ 자동화 가능 (1)
 
-- **Oysho** [firefox·새 창] — 166개 {"tops":63,"sweatshirts":21,"shirts":1,"dresses":23,"pants":58} (2957s)
-  - 50개 (상품 주소 모양 50) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764 ← 수집 중 페이지가 다시 떠서 다시 읽음
+- **Oysho** [firefox·새 창] — 165개 {"tops":62,"sweatshirts":21,"shirts":1,"dresses":23,"pants":58} (3057s)
+  - 49개 (상품 주소 모양 49) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764
     - Comfortlux tank top with contrasting thin straps — https://www.oysho.com/gb/comfortlux-tank-top-with-contrasting-thin-straps-l37950906
-    - T-shirt base layer rib — https://www.oysho.com/gb/tshirt-base-layer-rib-l36023959
+    - Long-sleeved high-neck t-shirt — https://www.oysho.com/gb/longsleeved-highneck-tshirt-l37591632
     - Comfortlux cross-back T-shirt — https://www.oysho.com/gb/comfortlux-crossback-tshirt-l32962292
-  - 18개 (상품 주소 모양 18) · https://www.oysho.com/gb/womens-sports-tops-n5484
+  - 18개 (상품 주소 모양 18) · https://www.oysho.com/gb/womens-sports-tops-n5484 ← 수집 중 페이지가 다시 떠서 다시 읽음
     - Comfortlux overlay tank top — https://www.oysho.com/gb/comfortlux-overlay-tank-top-l35711904
     - Compressive halter tank top — https://www.oysho.com/gb/compressive-halter-tank-top-l34981290
     - Rib modal blend long tank top — https://www.oysho.com/gb/rib-modal-blend-long-tank-top-l30144058
@@ -27,7 +27,7 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
     - Long seamless extra warm jumpsuit — https://www.oysho.com/gb/long-seamless-extra-warm-jumpsuit-l36354398
     - Stretch flare detachable SKI 10K water-resistant 2-in-1 jumpsuit — https://www.oysho.com/gb/stretch-flare-detachable-ski-10k-waterresistant-2in1-jumpsuit-l33962626
     - Long faux-shearling jumpsuit with adjustable hem — https://www.oysho.com/gb/long-fauxshearling-jumpsuit-with-adjustable-hem-l36366674
-  - 58개 (상품 주소 모양 58) · https://www.oysho.com/gb/womens-pants-n4813
+  - 58개 (상품 주소 모양 58) · https://www.oysho.com/gb/womens-pants-n4813 ← 수집 중 페이지가 다시 떠서 다시 읽음
     - FELLEX® AEROGEL padded balloon trousers — https://www.oysho.com/gb/fellex-aerogel-padded-balloon-trousers-l36690670
     - Warm straight maternity trousers with zips — https://www.oysho.com/gb/warm-straight-maternity-trousers-with-zips-l36303230
     - Neoprene-effect high rise flare trousers — https://www.oysho.com/gb/neopreneeffect-high-rise-flare-trousers-l35270231

@@ -1,5 +1,5 @@
 {
- "when": "2026-12-25T23:57:15.708Z",
+ "when": "2026-12-26T23:06:13.564Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -33,11 +33,11 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 166,
+   "collected": 165,
    "stored": 0,
-   "storeErr": "지금 저장본 486개의 절반 미만(166개) — 저장 안 함(이전 저장본 유지)",
+   "storeErr": "지금 저장본 486개의 절반 미만(165개) — 저장 안 함(이전 저장본 유지)",
    "cats": {
-    "tops": 63,
+    "tops": 62,
     "sweatshirts": 21,
     "shirts": 1,
     "dresses": 23,
@@ -46,9 +46,9 @@
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
-     "count": 50,
-     "productShaped": 50,
-     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
+     "count": 49,
+     "productShaped": 49,
+     "note": "",
      "sample": [
       {
        "name": "Comfortlux tank top with contrasting thin straps",
@@ -56,8 +56,8 @@
        "price": ""
       },
       {
-       "name": "T-shirt base layer rib",
-       "productUrl": "https://www.oysho.com/gb/tshirt-base-layer-rib-l36023959",
+       "name": "Long-sleeved high-neck t-shirt",
+       "productUrl": "https://www.oysho.com/gb/longsleeved-highneck-tshirt-l37591632",
        "price": ""
       },
       {
@@ -67,13 +67,13 @@
       }
      ],
      "rej": {
-      "total": 277,
+      "total": 273,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 100,
+      "dup": 97,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 102,
@@ -84,7 +84,7 @@
      "url": "https://www.oysho.com/gb/womens-sports-tops-n5484",
      "count": 18,
      "productShaped": 18,
-     "note": "",
+     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
      "sample": [
       {
        "name": "Comfortlux overlay tank top",
@@ -192,7 +192,7 @@
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
      "count": 58,
      "productShaped": 58,
-     "note": "",
+     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
      "sample": [
       {
        "name": "FELLEX® AEROGEL padded balloon trousers",
@@ -225,7 +225,7 @@
      }
     }
    ],
-   "secs": 2957,
+   "secs": 3057,
    "dropped": 0,
    "cut": false,
    "sample": [
