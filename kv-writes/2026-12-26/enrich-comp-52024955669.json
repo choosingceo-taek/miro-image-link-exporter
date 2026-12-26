@@ -1,0 +1,16 @@
+{
+ "job": "enrich-comp",
+ "run": "52024955669",
+ "start": "2026-12-26T23:28:39.733Z",
+ "at": "2026-12-26T23:31:26.768Z",
+ "mode": "new",
+ "retryAll": false,
+ "requests": 54,
+ "puts": 54,
+ "deletes": 0,
+ "same": 0,
+ "deferred": 0,
+ "failed": 0,
+ "legacy": 54,
+ "day": "2026-12-26"
+}
