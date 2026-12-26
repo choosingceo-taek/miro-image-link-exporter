@@ -20,6 +20,13 @@
     "until": 1788124926260,
     "at": "2026-08-16",
     "ratio": 100
+   },
+   "firefox": {
+    "brand": "Zara",
+    "until": 1798419532519,
+    "at": "2026-12-26",
+    "ratio": 100,
+    "suspect": 1
    }
   },
   "joules.com.joules": {
@@ -31,8 +38,8 @@
    },
    "firefox": {
     "brand": "Joules",
-    "until": 1797329274435,
-    "at": "2026-12-01",
+    "until": 1799456799899,
+    "at": "2026-12-26",
     "ratio": 100
    }
   },
@@ -83,8 +90,8 @@
   "fatface.com.fatface": {
    "playwright": {
     "brand": "Fatface",
-    "until": 1798196241164,
-    "at": "2026-12-11",
+    "until": 1799456793431,
+    "at": "2026-12-26",
     "ratio": 100
    },
    "firefox": {
