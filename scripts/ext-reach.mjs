@@ -25,13 +25,20 @@ const cats = (ls.list || []).filter((c) => ext.has(norm(c.brand)) && (!want.leng
 console.log(`# 확장이 상품 페이지까지 간 기록 (KST ${kst(Date.now())})\n`);
 console.log("| 순서(오래된 목록부터) | 브랜드 | 목록 저장 | 상품 | 혼용률 | 확장이 읽은 상품(xt) | 확장 마지막 읽기 | 진단 시각 | 확장 판 | 탭 시도/대기 | 채움 | 막힘 | 종류 |");
 console.log("|---:|---|---|---:|---:|---:|---|---|---|---|---:|---:|---|");
-let n = 0;
-for (const c of cats) {
-  const [cat, ov, d] = await Promise.all(["catalog", "comps", "diag"].map((k) => getJson(`${WORKER}/?${k}=${encodeURIComponent(c.site)}${tok}`)));
-  const urls = ((cat && cat.items) || []).map((p) => p.productUrl).filter(Boolean);
-  const o = ov || {};
-  const comp = urls.filter((u) => o[u] && String(o[u].comp || "").trim()).length;
-  const xts = Object.values(o).map((v) => Number(v && v.xt) || 0).filter(Boolean);
-  const g = d && d.at ? d : {};
-  console.log(`| ${++n} | ${c.brand} | ${kst(c.updated)} | ${urls.length} | ${comp} | ${xts.length} | ${kst(xts.length ? Math.max(...xts) : 0)} | ${kst(g.at)} | ${g.v || ""} | ${g.at ? g.tabTried + "/" + g.tabQueued : ""} | ${g.tabOk ?? ""} | ${g.tabBlocked ?? ""} | ${g.kinds ? JSON.stringify(g.kinds) : ""} |`);
+// 브랜드 6개씩 동시에 읽고(하나씩이면 1분이 넘는다) 찍는 순서는 그대로 둔다.
+const rows = new Array(cats.length);
+let next = 0;
+async function lane() {
+  while (next < cats.length) {
+    const i = next++, c = cats[i];
+    const [cat, ov, d] = await Promise.all(["catalog", "comps", "diag"].map((k) => getJson(`${WORKER}/?${k}=${encodeURIComponent(c.site)}${tok}`)));
+    const urls = ((cat && cat.items) || []).map((p) => p.productUrl).filter(Boolean);
+    const o = ov || {};
+    const comp = urls.filter((u) => o[u] && String(o[u].comp || "").trim()).length;
+    const xts = Object.values(o).map((v) => Number(v && v.xt) || 0).filter(Boolean);
+    const g = d && d.at ? d : {};
+    rows[i] = `| ${i + 1} | ${c.brand} | ${kst(c.updated)} | ${cat ? urls.length : "못 읽음"} | ${ov ? comp : "못 읽음"} | ${ov ? xts.length : "못 읽음"} | ${kst(xts.length ? Math.max(...xts) : 0)} | ${kst(g.at)} | ${g.v || ""} | ${g.at ? g.tabTried + "/" + g.tabQueued : ""} | ${g.tabOk ?? ""} | ${g.tabBlocked ?? ""} | ${g.kinds ? JSON.stringify(g.kinds) : ""} |`;
+  }
 }
+await Promise.all(Array.from({ length: 6 }, lane));
+console.log(rows.join("\n"));
