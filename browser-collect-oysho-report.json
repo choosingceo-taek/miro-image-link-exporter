@@ -1,5 +1,5 @@
 {
- "when": "2026-12-26T23:06:13.564Z",
+ "when": "2026-12-27T23:28:55.191Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -33,21 +33,21 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 165,
+   "collected": 163,
    "stored": 0,
-   "storeErr": "지금 저장본 486개의 절반 미만(165개) — 저장 안 함(이전 저장본 유지)",
+   "storeErr": "지금 저장본 486개의 절반 미만(163개) — 저장 안 함(이전 저장본 유지)",
    "cats": {
     "tops": 62,
-    "sweatshirts": 21,
+    "sweatshirts": 20,
     "shirts": 1,
-    "dresses": 23,
+    "dresses": 22,
     "pants": 58
    },
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
-     "count": 49,
-     "productShaped": 49,
+     "count": 48,
+     "productShaped": 48,
      "note": "",
      "sample": [
       {
@@ -56,8 +56,8 @@
        "price": ""
       },
       {
-       "name": "Long-sleeved high-neck t-shirt",
-       "productUrl": "https://www.oysho.com/gb/longsleeved-highneck-tshirt-l37591632",
+       "name": "T-shirt base layer rib",
+       "productUrl": "https://www.oysho.com/gb/tshirt-base-layer-rib-l36023959",
        "price": ""
       },
       {
@@ -67,13 +67,13 @@
       }
      ],
      "rej": {
-      "total": 273,
+      "total": 275,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 97,
+      "dup": 100,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 102,
@@ -84,7 +84,7 @@
      "url": "https://www.oysho.com/gb/womens-sports-tops-n5484",
      "count": 18,
      "productShaped": 18,
-     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
+     "note": "",
      "sample": [
       {
        "name": "Comfortlux overlay tank top",
@@ -154,8 +154,8 @@
     },
     {
      "url": "https://www.oysho.com/gb/dresses-jumpsuits-n4954",
-     "count": 24,
-     "productShaped": 24,
+     "count": 23,
+     "productShaped": 23,
      "note": "",
      "sample": [
       {
@@ -164,8 +164,8 @@
        "price": ""
       },
       {
-       "name": "Stretch flare detachable SKI 10K water-resistant 2-in-1 jumpsuit",
-       "productUrl": "https://www.oysho.com/gb/stretch-flare-detachable-ski-10k-waterresistant-2in1-jumpsuit-l33962626",
+       "name": "Stretch flare detachable 2-in-1 SKI 10k water-resistant jumpsuit",
+       "productUrl": "https://www.oysho.com/gb/stretch-flare-detachable-2in1-ski-10k-waterresistant-jumpsuit-l36770626",
        "price": ""
       },
       {
@@ -175,13 +175,13 @@
       }
      ],
      "rej": {
-      "total": 207,
+      "total": 205,
       "noImage": 49,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 32,
+      "dup": 31,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 101,
@@ -192,7 +192,7 @@
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
      "count": 58,
      "productShaped": 58,
-     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
+     "note": "",
      "sample": [
       {
        "name": "FELLEX® AEROGEL padded balloon trousers",
@@ -225,7 +225,7 @@
      }
     }
    ],
-   "secs": 3057,
+   "secs": 3287,
    "dropped": 0,
    "cut": false,
    "sample": [
