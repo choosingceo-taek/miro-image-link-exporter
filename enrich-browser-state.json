@@ -96,9 +96,9 @@
    },
    "firefox": {
     "brand": "Fatface",
-    "until": 1797440651022,
-    "at": "2026-12-02",
-    "ratio": 100
+    "until": 1799541292885,
+    "at": "2026-12-27",
+    "ratio": 99
    }
   },
   "sezane.com.sezane": {
@@ -215,8 +215,8 @@
   "stories.com.otherstories": {
    "playwright": {
     "brand": "&Other Stories",
-    "until": 1797590521004,
-    "at": "2026-12-04",
+    "until": 1799541296225,
+    "at": "2026-12-27",
     "ratio": 100
    },
    "firefox": {
