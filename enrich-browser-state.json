@@ -169,8 +169,8 @@
   "freepeople.com.freepeople": {
    "playwright": {
     "brand": "Free People",
-    "until": 1798362537617,
-    "at": "2026-12-13",
+    "until": 1799628646242,
+    "at": "2026-12-28",
     "ratio": 100
    },
    "firefox": {
@@ -221,9 +221,9 @@
    },
    "firefox": {
     "brand": "&Other Stories",
-    "until": 1797733939485,
-    "at": "2026-12-06",
-    "ratio": 100
+    "until": 1799628668345,
+    "at": "2026-12-28",
+    "ratio": 99
    }
   },
   "adidas.com.addidas": {
@@ -321,8 +321,8 @@
   "whitehouseblackmarket.com.whbm": {
    "firefox": {
     "brand": "WHBM",
-    "until": 1798003860291,
-    "at": "2026-12-09",
+    "until": 1799628511337,
+    "at": "2026-12-28",
     "ratio": 100
    }
   },
