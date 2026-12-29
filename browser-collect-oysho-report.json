@@ -1,5 +1,5 @@
 {
- "when": "2026-12-27T23:28:55.191Z",
+ "when": "2026-12-29T02:53:05.238Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -33,26 +33,26 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 163,
+   "collected": 174,
    "stored": 0,
-   "storeErr": "지금 저장본 486개의 절반 미만(163개) — 저장 안 함(이전 저장본 유지)",
+   "storeErr": "지금 저장본 486개의 절반 미만(174개) — 저장 안 함(이전 저장본 유지)",
    "cats": {
-    "tops": 62,
+    "tops": 64,
     "sweatshirts": 20,
-    "shirts": 1,
-    "dresses": 22,
-    "pants": 58
+    "shirts": 3,
+    "dresses": 26,
+    "pants": 61
    },
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
-     "count": 48,
-     "productShaped": 48,
+     "count": 50,
+     "productShaped": 50,
      "note": "",
      "sample": [
       {
-       "name": "Comfortlux tank top with contrasting thin straps",
-       "productUrl": "https://www.oysho.com/gb/comfortlux-tank-top-with-contrasting-thin-straps-l37950906",
+       "name": "Technical long-sleeved half-zip t-shirt",
+       "productUrl": "https://www.oysho.com/gb/technical-longsleeved-halfzip-tshirt-l37593896",
        "price": ""
       },
       {
@@ -67,7 +67,7 @@
       }
      ],
      "rej": {
-      "total": 275,
+      "total": 278,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
@@ -76,14 +76,14 @@
       "dup": 100,
       "nonProduct": 10,
       "landing": 0,
-      "siteMenu": 102,
+      "siteMenu": 103,
       "offSite": 1
      }
     },
     {
      "url": "https://www.oysho.com/gb/womens-sports-tops-n5484",
-     "count": 18,
-     "productShaped": 18,
+     "count": 20,
+     "productShaped": 20,
      "note": "",
      "sample": [
       {
@@ -92,8 +92,8 @@
        "price": ""
       },
       {
-       "name": "Compressive halter tank top",
-       "productUrl": "https://www.oysho.com/gb/compressive-halter-tank-top-l34981290",
+       "name": "2-in-1 Comfortlux overlay long-sleeve tank top",
+       "productUrl": "https://www.oysho.com/gb/2in1-comfortlux-overlay-longsleeve-tank-top-l35788904",
        "price": ""
       },
       {
@@ -103,16 +103,16 @@
       }
      ],
      "rej": {
-      "total": 173,
+      "total": 178,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 38,
+      "dup": 40,
       "nonProduct": 0,
       "landing": 0,
-      "siteMenu": 102,
+      "siteMenu": 103,
       "offSite": 1
      }
     },
@@ -139,33 +139,33 @@
       }
      ],
      "rej": {
-      "total": 192,
+      "total": 195,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 46,
+      "dup": 48,
       "nonProduct": 12,
       "landing": 0,
-      "siteMenu": 100,
+      "siteMenu": 101,
       "offSite": 1
      }
     },
     {
      "url": "https://www.oysho.com/gb/dresses-jumpsuits-n4954",
-     "count": 23,
-     "productShaped": 23,
+     "count": 27,
+     "productShaped": 27,
      "note": "",
      "sample": [
       {
-       "name": "Long seamless extra warm jumpsuit",
-       "productUrl": "https://www.oysho.com/gb/long-seamless-extra-warm-jumpsuit-l36354398",
+       "name": "Comfortlux short dress",
+       "productUrl": "https://www.oysho.com/gb/comfortlux-short-dress-l36504332",
        "price": ""
       },
       {
-       "name": "Stretch flare detachable 2-in-1 SKI 10k water-resistant jumpsuit",
-       "productUrl": "https://www.oysho.com/gb/stretch-flare-detachable-2in1-ski-10k-waterresistant-jumpsuit-l36770626",
+       "name": "Primaloft® SKI 10k waterproof denim-effect jumpsuit",
+       "productUrl": "https://www.oysho.com/gb/primaloft-ski-10k-waterproof-denimeffect-jumpsuit-l36732626",
        "price": ""
       },
       {
@@ -175,24 +175,24 @@
       }
      ],
      "rej": {
-      "total": 205,
+      "total": 216,
       "noImage": 49,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 31,
+      "dup": 37,
       "nonProduct": 0,
       "landing": 0,
-      "siteMenu": 101,
+      "siteMenu": 102,
       "offSite": 1
      }
     },
     {
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
-     "count": 58,
-     "productShaped": 58,
-     "note": "",
+     "count": 61,
+     "productShaped": 61,
+     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
      "sample": [
       {
        "name": "FELLEX® AEROGEL padded balloon trousers",
@@ -200,8 +200,8 @@
        "price": ""
       },
       {
-       "name": "Warm straight maternity trousers with zips",
-       "productUrl": "https://www.oysho.com/gb/warm-straight-maternity-trousers-with-zips-l36303230",
+       "name": "Straight-leg trousers 28% cotton brushed adjustable hem",
+       "productUrl": "https://www.oysho.com/gb/straightleg-trousers-28-cotton-brushed-adjustable-hem-l36692301",
        "price": ""
       },
       {
@@ -211,28 +211,24 @@
       }
      ],
      "rej": {
-      "total": 342,
+      "total": 351,
       "noImage": 19,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 144,
+      "dup": 149,
       "nonProduct": 18,
       "landing": 0,
-      "siteMenu": 102,
+      "siteMenu": 103,
       "offSite": 1
      }
     }
    ],
-   "secs": 3287,
+   "secs": 3041,
    "dropped": 0,
    "cut": false,
    "sample": [
-    {
-     "name": "Comfortlux tank top with contrasting thin straps",
-     "productUrl": "https://www.oysho.com/gb/comfortlux-tank-top-with-contrasting-thin-straps-l37950906"
-    },
     {
      "name": "Technical long-sleeved half-zip t-shirt",
      "productUrl": "https://www.oysho.com/gb/technical-longsleeved-halfzip-tshirt-l37593896"
@@ -240,6 +236,10 @@
     {
      "name": "Technical semi-sheer long-sleeved t-shirt",
      "productUrl": "https://www.oysho.com/gb/technical-semisheer-longsleeved-tshirt-l37596098"
+    },
+    {
+     "name": "Short-sleeved seamless tank top",
+     "productUrl": "https://www.oysho.com/gb/shortsleeved-seamless-tank-top-l34732298"
     },
     {
      "name": "Relaxed fit long-sleeved 100% cotton T-shirt",
