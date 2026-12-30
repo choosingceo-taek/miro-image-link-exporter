@@ -1,6 +1,6 @@
 {
- "when": "2026-12-30T01:15:38.408Z",
- "scanned": 47317,
+ "when": "2026-12-30T01:25:56.874Z",
+ "scanned": 47459,
  "flagged": 26,
  "report": [
   {
@@ -58,7 +58,7 @@
    "brand": "Sweaty betty",
    "site": "sweatybetty.com.sweatybetty",
    "group": "browser",
-   "total": 498,
+   "total": 500,
    "badCount": 4,
    "bySrc": [
     {
@@ -505,217 +505,217 @@
   {
    "name": "Patagonia",
    "items": 198,
-   "age": 225.84429111111112,
+   "age": 226.0160872222222,
    "missing": false
   },
   {
    "name": "Addidas",
    "items": 516,
-   "age": 225.62964694444443,
+   "age": 225.80144305555555,
    "missing": false
   },
   {
    "name": "Free People",
    "items": 593,
-   "age": 225.51192527777778,
+   "age": 225.6837213888889,
    "missing": false
   },
   {
    "name": "Theory",
    "items": 381,
-   "age": 225.38668611111112,
+   "age": 225.5584822222222,
    "missing": false
   },
   {
    "name": "Madewell",
    "items": 103,
-   "age": 225.3364386111111,
+   "age": 225.50823472222223,
    "missing": false
   },
   {
    "name": "Loft",
    "items": 686,
-   "age": 225.2418975,
+   "age": 225.4136936111111,
    "missing": false
   },
   {
    "name": "Massimo Dutti",
    "items": 734,
-   "age": 224.98626388888889,
+   "age": 225.15806,
    "missing": false
   },
   {
    "name": "Prana",
    "items": 102,
-   "age": 224.81504722222223,
+   "age": 224.98684333333333,
    "missing": false
   },
   {
    "name": "Ann Taylor",
    "items": 377,
-   "age": 224.71856833333334,
+   "age": 224.89036444444446,
    "missing": false
   },
   {
    "name": "The white company",
    "items": 85,
-   "age": 224.63448833333334,
+   "age": 224.80628444444446,
    "missing": false
   },
   {
    "name": "Paige",
    "items": 294,
-   "age": 224.58504055555557,
+   "age": 224.75683666666666,
    "missing": false
   },
   {
    "name": "Eileen fisher",
    "items": 609,
-   "age": 224.51184305555554,
+   "age": 224.68363916666667,
    "missing": false
   },
   {
    "name": "Lands end",
    "items": 451,
-   "age": 203.1615461111111,
+   "age": 203.33334222222223,
    "missing": false
   },
   {
    "name": "Oysho",
    "items": 486,
-   "age": 144.97052444444444,
+   "age": 145.14232055555556,
    "missing": false
   },
   {
    "name": "Abercrombie & Fitch",
    "items": 201,
-   "age": 127.65731527777778,
+   "age": 127.82911138888889,
    "missing": false
   },
   {
    "name": "WHBM",
    "items": 412,
-   "age": 127.55820444444444,
+   "age": 127.73000055555555,
    "missing": false
   },
   {
    "name": "Fatface",
    "items": 554,
-   "age": 127.398955,
+   "age": 127.57075111111111,
    "missing": false
   },
   {
    "name": "Aritzia",
    "items": 510,
-   "age": 127.1470325,
+   "age": 127.31882861111112,
    "missing": false
   },
   {
    "name": "Sezane",
    "items": 158,
-   "age": 127.0611611111111,
+   "age": 127.23295722222223,
    "missing": false
   },
   {
    "name": "Mango",
    "items": 750,
-   "age": 126.92132666666667,
+   "age": 127.09312277777778,
    "missing": false
   },
   {
    "name": "FP Movement",
    "items": 398,
-   "age": 126.8226486111111,
+   "age": 126.99444472222223,
    "missing": false
   },
   {
    "name": "Garnet hill",
    "items": 126,
-   "age": 126.65588111111111,
+   "age": 126.82767722222222,
    "missing": false
   },
   {
    "name": "Chico's",
    "items": 616,
-   "age": 126.58153583333333,
+   "age": 126.75333194444444,
    "missing": false
   },
   {
    "name": "Anthropologie",
    "items": 693,
-   "age": 126.38553388888889,
+   "age": 126.55733,
    "missing": false
   },
   {
    "name": "Lululemon",
    "items": 221,
-   "age": 126.21042444444444,
+   "age": 126.38222055555555,
    "missing": false
   },
   {
    "name": "Joules",
    "items": 516,
-   "age": 126.07731083333333,
+   "age": 126.24910694444445,
    "missing": false
   },
   {
    "name": "H&M",
    "items": 741,
-   "age": 1.2832697222222222,
+   "age": 1.4550658333333333,
    "missing": false
   },
   {
    "name": "Seasalt cornwall",
    "items": 260,
-   "age": 1.17217,
+   "age": 1.3439661111111112,
    "missing": false
   },
   {
    "name": "Gap",
    "items": 464,
-   "age": 1.1466822222222222,
+   "age": 1.3184783333333334,
    "missing": false
   },
   {
    "name": "Old Navy",
    "items": 682,
-   "age": 1.1163247222222221,
+   "age": 1.2881208333333334,
    "missing": false
   },
   {
    "name": "Athleta",
    "items": 381,
-   "age": 1.0929108333333333,
+   "age": 1.2647069444444445,
    "missing": false
   },
   {
    "name": "Banana Republic",
    "items": 577,
-   "age": 1.0602508333333334,
+   "age": 1.2320469444444444,
    "missing": false
   },
   {
    "name": "L.L bean",
    "items": 233,
-   "age": 0.22518527777777778,
+   "age": 0.3969813888888889,
    "missing": false
   },
   {
    "name": "Arket",
    "items": 214,
-   "age": 0.18903555555555557,
+   "age": 0.36083166666666666,
    "missing": false
   },
   {
    "name": "&Other Stories",
    "items": 402,
-   "age": 0.122475,
+   "age": 0.2942711111111111,
    "missing": false
   },
   {
    "name": "Wilson",
    "items": 111,
-   "age": 0.08006777777777778,
+   "age": 0.2518638888888889,
    "missing": false
   }
  ],
@@ -795,9 +795,9 @@
   {
    "brand": "The upside",
    "group": "browser",
-   "total": 174,
-   "withPrice": 91,
-   "pct": 52,
+   "total": 315,
+   "withPrice": 178,
+   "pct": 57,
    "sample": ""
   },
   {
@@ -863,6 +863,14 @@
    "withPrice": 466,
    "pct": 90,
    "sample": "£45"
+  },
+  {
+   "brand": "Wrap",
+   "group": "browser",
+   "total": 379,
+   "withPrice": 344,
+   "pct": 91,
+   "sample": "$265"
   },
   {
    "brand": "Prana",
@@ -1097,6 +1105,14 @@
    "sample": "$168.00"
   },
   {
+   "brand": "Aerie",
+   "group": "browser",
+   "total": 432,
+   "withPrice": 426,
+   "pct": 99,
+   "sample": "$26.21"
+  },
+  {
    "brand": "WHBM",
    "group": "extension",
    "total": 412,
@@ -1111,14 +1127,6 @@
    "withPrice": 396,
    "pct": 99,
    "sample": "$ 129"
-  },
-  {
-   "brand": "Wrap",
-   "group": "browser",
-   "total": 379,
-   "withPrice": 374,
-   "pct": 99,
-   "sample": "$265"
   },
   {
    "brand": "J crew",
@@ -1251,10 +1259,10 @@
   {
    "brand": "Sweaty betty",
    "group": "browser",
-   "total": 498,
-   "withPrice": 496,
+   "total": 500,
+   "withPrice": 498,
    "pct": 100,
-   "sample": "$ 138.00"
+   "sample": "$ 128.00"
   },
   {
    "brand": "Evereve",
@@ -1271,14 +1279,6 @@
    "withPrice": 479,
    "pct": 100,
    "sample": "$78.00"
-  },
-  {
-   "brand": "Aerie",
-   "group": "browser",
-   "total": 433,
-   "withPrice": 433,
-   "pct": 100,
-   "sample": "$26.21"
   },
   {
    "brand": "Everlane",
@@ -2089,6 +2089,13 @@
    "pct": 90
   },
   {
+   "brand": "Wrap",
+   "group": "browser",
+   "total": 379,
+   "withComp": 342,
+   "pct": 90
+  },
+  {
    "brand": "Varley",
    "group": "server",
    "total": 306,
@@ -2154,8 +2161,8 @@
   {
    "brand": "The upside",
    "group": "browser",
-   "total": 174,
-   "withComp": 160,
+   "total": 315,
+   "withComp": 290,
    "pct": 92
   },
   {
@@ -2376,6 +2383,13 @@
    "pct": 97
   },
   {
+   "brand": "Aerie",
+   "group": "browser",
+   "total": 432,
+   "withComp": 420,
+   "pct": 97
+  },
+  {
    "brand": "WHBM",
    "group": "extension",
    "total": 412,
@@ -2387,13 +2401,6 @@
    "group": "extension",
    "total": 381,
    "withComp": 371,
-   "pct": 97
-  },
-  {
-   "brand": "Wrap",
-   "group": "browser",
-   "total": 379,
-   "withComp": 369,
    "pct": 97
   },
   {
@@ -2581,15 +2588,8 @@
   {
    "brand": "Sweaty betty",
    "group": "browser",
-   "total": 498,
-   "withComp": 495,
-   "pct": 99
-  },
-  {
-   "brand": "Aerie",
-   "group": "browser",
-   "total": 433,
-   "withComp": 427,
+   "total": 500,
+   "withComp": 496,
    "pct": 99
   },
   {
@@ -2998,11 +2998,11 @@
   {
    "brand": "Sweaty betty",
    "group": "browser",
-   "total": 498,
-   "price": 496,
-   "color": 497,
+   "total": 500,
+   "price": 498,
+   "color": 498,
    "sizes": 0,
-   "comp": 495
+   "comp": 496
   },
   {
    "brand": "Me+Em",
@@ -3059,15 +3059,6 @@
    "comp": 438
   },
   {
-   "brand": "Aerie",
-   "group": "browser",
-   "total": 433,
-   "price": 433,
-   "color": 433,
-   "sizes": 0,
-   "comp": 427
-  },
-  {
    "brand": "Everlane",
    "group": "server",
    "total": 433,
@@ -3075,6 +3066,15 @@
    "color": 315,
    "sizes": 432,
    "comp": 316
+  },
+  {
+   "brand": "Aerie",
+   "group": "browser",
+   "total": 432,
+   "price": 426,
+   "color": 426,
+   "sizes": 0,
+   "comp": 420
   },
   {
    "brand": "ALC",
@@ -3206,10 +3206,10 @@
    "brand": "Wrap",
    "group": "browser",
    "total": 379,
-   "price": 374,
-   "color": 374,
+   "price": 344,
+   "color": 344,
    "sizes": 0,
-   "comp": 369
+   "comp": 342
   },
   {
    "brand": "Ann Taylor",
@@ -3309,6 +3309,15 @@
    "color": 320,
    "sizes": 320,
    "comp": 316
+  },
+  {
+   "brand": "The upside",
+   "group": "browser",
+   "total": 315,
+   "price": 178,
+   "color": 220,
+   "sizes": 0,
+   "comp": 290
   },
   {
    "brand": "The Great",
@@ -3759,15 +3768,6 @@
    "color": 146,
    "sizes": 174,
    "comp": 174
-  },
-  {
-   "brand": "The upside",
-   "group": "browser",
-   "total": 174,
-   "price": 91,
-   "color": 156,
-   "sizes": 0,
-   "comp": 160
   },
   {
    "brand": "Monsoon",
