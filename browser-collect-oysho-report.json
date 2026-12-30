@@ -1,5 +1,5 @@
 {
- "when": "2026-12-29T02:53:05.238Z",
+ "when": "2026-12-30T00:42:41.336Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -33,14 +33,14 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 174,
+   "collected": 173,
    "stored": 0,
-   "storeErr": "지금 저장본 486개의 절반 미만(174개) — 저장 안 함(이전 저장본 유지)",
+   "storeErr": "지금 저장본 486개의 절반 미만(173개) — 저장 안 함(이전 저장본 유지)",
    "cats": {
-    "tops": 64,
-    "sweatshirts": 20,
+    "tops": 62,
+    "sweatshirts": 22,
     "shirts": 3,
-    "dresses": 26,
+    "dresses": 25,
     "pants": 61
    },
    "perUrl": [
@@ -67,13 +67,13 @@
       }
      ],
      "rej": {
-      "total": 278,
+      "total": 276,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 100,
+      "dup": 98,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 103,
@@ -92,8 +92,8 @@
        "price": ""
       },
       {
-       "name": "2-in-1 Comfortlux overlay long-sleeve tank top",
-       "productUrl": "https://www.oysho.com/gb/2in1-comfortlux-overlay-longsleeve-tank-top-l35788904",
+       "name": "Comfortlux adjustable-strap tank top",
+       "productUrl": "https://www.oysho.com/gb/comfortlux-adjustablestrap-tank-top-l33105904",
        "price": ""
       },
       {
@@ -103,13 +103,13 @@
       }
      ],
      "rej": {
-      "total": 178,
+      "total": 176,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 40,
+      "dup": 38,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 103,
@@ -154,8 +154,8 @@
     },
     {
      "url": "https://www.oysho.com/gb/dresses-jumpsuits-n4954",
-     "count": 27,
-     "productShaped": 27,
+     "count": 26,
+     "productShaped": 26,
      "note": "",
      "sample": [
       {
@@ -175,13 +175,13 @@
       }
      ],
      "rej": {
-      "total": 216,
+      "total": 214,
       "noImage": 49,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 37,
+      "dup": 36,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 102,
@@ -225,7 +225,7 @@
      }
     }
    ],
-   "secs": 3041,
+   "secs": 3057,
    "dropped": 0,
    "cut": false,
    "sample": [
@@ -246,8 +246,8 @@
      "productUrl": "https://www.oysho.com/gb/relaxed-fit-longsleeved-100-cotton-tshirt-l37583350"
     },
     {
-     "name": "Relaxed raglan 100% cotton contrast t-shirt",
-     "productUrl": "https://www.oysho.com/gb/relaxed-raglan-100-cotton-contrast-tshirt-l37574350"
+     "name": "Relaxed raglan-sleeve T-shirt, 100% cotton",
+     "productUrl": "https://www.oysho.com/gb/relaxed-raglansleeve-tshirt-100-cotton-l37574350"
     }
    ],
    "verdict": "자동화 가능"
