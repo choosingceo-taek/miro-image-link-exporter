@@ -1,4 +1,4 @@
-# 헤드리스 브라우저 수집 테스트 (2026-12-30T00:42Z)
+# 헤드리스 브라우저 수집 테스트 (2026-12-31T00:58Z)
 
 GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 브랜드를 돌린 결과.
 
@@ -10,14 +10,14 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
 
 ## ✅ 자동화 가능 (1)
 
-- **Oysho** [firefox·새 창] — 173개 {"tops":62,"sweatshirts":22,"shirts":3,"dresses":25,"pants":61} (3057s)
-  - 50개 (상품 주소 모양 50) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764
+- **Oysho** [firefox·새 창] — 174개 {"tops":62,"shirts":3,"sweatshirts":22,"dresses":25,"pants":62} (3044s)
+  - 51개 (상품 주소 모양 51) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764
     - Technical long-sleeved half-zip t-shirt — https://www.oysho.com/gb/technical-longsleeved-halfzip-tshirt-l37593896
-    - T-shirt base layer rib — https://www.oysho.com/gb/tshirt-base-layer-rib-l36023959
-    - Comfortlux cross-back T-shirt — https://www.oysho.com/gb/comfortlux-crossback-tshirt-l32962292
-  - 20개 (상품 주소 모양 20) · https://www.oysho.com/gb/womens-sports-tops-n5484
+    - Modal blend sleeveless t-shirt — https://www.oysho.com/gb/modal-blend-sleeveless-tshirt-l36403316
+    - Half-zip sleeveless top — https://www.oysho.com/gb/halfzip-sleeveless-top-l32959290
+  - 19개 (상품 주소 모양 19) · https://www.oysho.com/gb/womens-sports-tops-n5484
     - Comfortlux overlay tank top — https://www.oysho.com/gb/comfortlux-overlay-tank-top-l35711904
-    - Comfortlux adjustable-strap tank top — https://www.oysho.com/gb/comfortlux-adjustablestrap-tank-top-l33105904
+    - 2-in-1 Comfortlux rib twist overlap tank top — https://www.oysho.com/gb/2in1-comfortlux-rib-twist-overlap-tank-top-l35786904
     - Rib modal blend long tank top — https://www.oysho.com/gb/rib-modal-blend-long-tank-top-l30144058
   - 19개 (상품 주소 모양 19) · https://www.oysho.com/us/womens-sweatshirts-n4922
     - Polar zip sweatshirt — https://www.oysho.com/us/polar-zip-sweatshirt-l37415602
@@ -27,15 +27,15 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
     - Comfortlux short dress — https://www.oysho.com/gb/comfortlux-short-dress-l36504332
     - Primaloft® SKI 10k waterproof denim-effect jumpsuit — https://www.oysho.com/gb/primaloft-ski-10k-waterproof-denimeffect-jumpsuit-l36732626
     - Long faux-shearling jumpsuit with adjustable hem — https://www.oysho.com/gb/long-fauxshearling-jumpsuit-with-adjustable-hem-l36366674
-  - 61개 (상품 주소 모양 61) · https://www.oysho.com/gb/womens-pants-n4813 ← 수집 중 페이지가 다시 떠서 다시 읽음
+  - 62개 (상품 주소 모양 62) · https://www.oysho.com/gb/womens-pants-n4813 ← 수집 중 페이지가 다시 떠서 다시 읽음
     - FELLEX® AEROGEL padded balloon trousers — https://www.oysho.com/gb/fellex-aerogel-padded-balloon-trousers-l36690670
     - Straight-leg trousers 28% cotton brushed adjustable hem — https://www.oysho.com/gb/straightleg-trousers-28-cotton-brushed-adjustable-hem-l36692301
     - Neoprene-effect high rise flare trousers — https://www.oysho.com/gb/neopreneeffect-high-rise-flare-trousers-l35270231
   - 표본: Technical long-sleeved half-zip t-shirt — https://www.oysho.com/gb/technical-longsleeved-halfzip-tshirt-l37593896
   - 표본: Technical semi-sheer long-sleeved t-shirt — https://www.oysho.com/gb/technical-semisheer-longsleeved-tshirt-l37596098
   - 표본: Short-sleeved seamless tank top — https://www.oysho.com/gb/shortsleeved-seamless-tank-top-l34732298
+  - 표본: Striped short-sleeved polo shirt — https://www.oysho.com/gb/striped-shortsleeved-polo-shirt-l37142290
   - 표본: Relaxed fit long-sleeved 100% cotton T-shirt — https://www.oysho.com/gb/relaxed-fit-longsleeved-100-cotton-tshirt-l37583350
-  - 표본: Relaxed raglan-sleeve T-shirt, 100% cotton — https://www.oysho.com/gb/relaxed-raglansleeve-tshirt-100-cotton-l37574350
 
 ## ⛔ 확장 필요(봇 차단) (0)
 

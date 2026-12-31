@@ -1,5 +1,5 @@
 {
- "when": "2026-12-30T00:42:41.336Z",
+ "when": "2026-12-31T00:58:54.162Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -33,21 +33,21 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 173,
+   "collected": 174,
    "stored": 0,
-   "storeErr": "지금 저장본 486개의 절반 미만(173개) — 저장 안 함(이전 저장본 유지)",
+   "storeErr": "지금 저장본 486개의 절반 미만(174개) — 저장 안 함(이전 저장본 유지)",
    "cats": {
     "tops": 62,
-    "sweatshirts": 22,
     "shirts": 3,
+    "sweatshirts": 22,
     "dresses": 25,
-    "pants": 61
+    "pants": 62
    },
    "perUrl": [
     {
      "url": "https://www.oysho.com/gb/womens-sports-t-shirts-n4764",
-     "count": 50,
-     "productShaped": 50,
+     "count": 51,
+     "productShaped": 51,
      "note": "",
      "sample": [
       {
@@ -56,24 +56,24 @@
        "price": ""
       },
       {
-       "name": "T-shirt base layer rib",
-       "productUrl": "https://www.oysho.com/gb/tshirt-base-layer-rib-l36023959",
+       "name": "Modal blend sleeveless t-shirt",
+       "productUrl": "https://www.oysho.com/gb/modal-blend-sleeveless-tshirt-l36403316",
        "price": ""
       },
       {
-       "name": "Comfortlux cross-back T-shirt",
-       "productUrl": "https://www.oysho.com/gb/comfortlux-crossback-tshirt-l32962292",
+       "name": "Half-zip sleeveless top",
+       "productUrl": "https://www.oysho.com/gb/halfzip-sleeveless-top-l32959290",
        "price": ""
       }
      ],
      "rej": {
-      "total": 276,
+      "total": 278,
       "noImage": 14,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 98,
+      "dup": 99,
       "nonProduct": 10,
       "landing": 0,
       "siteMenu": 103,
@@ -82,8 +82,8 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-sports-tops-n5484",
-     "count": 20,
-     "productShaped": 20,
+     "count": 19,
+     "productShaped": 19,
      "note": "",
      "sample": [
       {
@@ -92,8 +92,8 @@
        "price": ""
       },
       {
-       "name": "Comfortlux adjustable-strap tank top",
-       "productUrl": "https://www.oysho.com/gb/comfortlux-adjustablestrap-tank-top-l33105904",
+       "name": "2-in-1 Comfortlux rib twist overlap tank top",
+       "productUrl": "https://www.oysho.com/gb/2in1-comfortlux-rib-twist-overlap-tank-top-l35786904",
        "price": ""
       },
       {
@@ -109,7 +109,7 @@
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 38,
+      "dup": 39,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 103,
@@ -190,8 +190,8 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
-     "count": 61,
-     "productShaped": 61,
+     "count": 62,
+     "productShaped": 62,
      "note": "수집 중 페이지가 다시 떠서 다시 읽음",
      "sample": [
       {
@@ -211,13 +211,13 @@
       }
      ],
      "rej": {
-      "total": 351,
+      "total": 353,
       "noImage": 19,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 149,
+      "dup": 150,
       "nonProduct": 18,
       "landing": 0,
       "siteMenu": 103,
@@ -225,7 +225,7 @@
      }
     }
    ],
-   "secs": 3057,
+   "secs": 3044,
    "dropped": 0,
    "cut": false,
    "sample": [
@@ -242,12 +242,12 @@
      "productUrl": "https://www.oysho.com/gb/shortsleeved-seamless-tank-top-l34732298"
     },
     {
-     "name": "Relaxed fit long-sleeved 100% cotton T-shirt",
-     "productUrl": "https://www.oysho.com/gb/relaxed-fit-longsleeved-100-cotton-tshirt-l37583350"
+     "name": "Striped short-sleeved polo shirt",
+     "productUrl": "https://www.oysho.com/gb/striped-shortsleeved-polo-shirt-l37142290"
     },
     {
-     "name": "Relaxed raglan-sleeve T-shirt, 100% cotton",
-     "productUrl": "https://www.oysho.com/gb/relaxed-raglansleeve-tshirt-100-cotton-l37574350"
+     "name": "Relaxed fit long-sleeved 100% cotton T-shirt",
+     "productUrl": "https://www.oysho.com/gb/relaxed-fit-longsleeved-100-cotton-tshirt-l37583350"
     }
    ],
    "verdict": "자동화 가능"
