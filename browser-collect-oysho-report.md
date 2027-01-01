@@ -1,4 +1,4 @@
-# 헤드리스 브라우저 수집 테스트 (2026-12-31T00:58Z)
+# 헤드리스 브라우저 수집 테스트 (2027-01-01T00:38Z)
 
 GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 브랜드를 돌린 결과.
 
@@ -10,11 +10,11 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
 
 ## ✅ 자동화 가능 (1)
 
-- **Oysho** [firefox·새 창] — 174개 {"tops":62,"shirts":3,"sweatshirts":22,"dresses":25,"pants":62} (3044s)
+- **Oysho** [firefox·새 창] — 173개 {"tops":62,"shirts":3,"sweatshirts":22,"dresses":25,"pants":61} (2919s)
   - 51개 (상품 주소 모양 51) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764
     - Technical long-sleeved half-zip t-shirt — https://www.oysho.com/gb/technical-longsleeved-halfzip-tshirt-l37593896
-    - Modal blend sleeveless t-shirt — https://www.oysho.com/gb/modal-blend-sleeveless-tshirt-l36403316
-    - Half-zip sleeveless top — https://www.oysho.com/gb/halfzip-sleeveless-top-l32959290
+    - Long-sleeved high-neck t-shirt — https://www.oysho.com/gb/longsleeved-highneck-tshirt-l37591632
+    - Comfortlux cross-back T-shirt — https://www.oysho.com/gb/comfortlux-crossback-tshirt-l32962292
   - 19개 (상품 주소 모양 19) · https://www.oysho.com/gb/womens-sports-tops-n5484
     - Comfortlux overlay tank top — https://www.oysho.com/gb/comfortlux-overlay-tank-top-l35711904
     - 2-in-1 Comfortlux rib twist overlap tank top — https://www.oysho.com/gb/2in1-comfortlux-rib-twist-overlap-tank-top-l35786904
@@ -27,7 +27,7 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
     - Comfortlux short dress — https://www.oysho.com/gb/comfortlux-short-dress-l36504332
     - Primaloft® SKI 10k waterproof denim-effect jumpsuit — https://www.oysho.com/gb/primaloft-ski-10k-waterproof-denimeffect-jumpsuit-l36732626
     - Long faux-shearling jumpsuit with adjustable hem — https://www.oysho.com/gb/long-fauxshearling-jumpsuit-with-adjustable-hem-l36366674
-  - 62개 (상품 주소 모양 62) · https://www.oysho.com/gb/womens-pants-n4813 ← 수집 중 페이지가 다시 떠서 다시 읽음
+  - 61개 (상품 주소 모양 61) · https://www.oysho.com/gb/womens-pants-n4813
     - FELLEX® AEROGEL padded balloon trousers — https://www.oysho.com/gb/fellex-aerogel-padded-balloon-trousers-l36690670
     - Straight-leg trousers 28% cotton brushed adjustable hem — https://www.oysho.com/gb/straightleg-trousers-28-cotton-brushed-adjustable-hem-l36692301
     - Neoprene-effect high rise flare trousers — https://www.oysho.com/gb/neopreneeffect-high-rise-flare-trousers-l35270231

@@ -1,5 +1,5 @@
 {
- "when": "2026-12-31T00:58:54.162Z",
+ "when": "2027-01-01T00:38:55.507Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -33,15 +33,15 @@
    "fresh": true,
    "storeMode": "replace",
    "job": "oysho",
-   "collected": 174,
+   "collected": 173,
    "stored": 0,
-   "storeErr": "지금 저장본 486개의 절반 미만(174개) — 저장 안 함(이전 저장본 유지)",
+   "storeErr": "지금 저장본 486개의 절반 미만(173개) — 저장 안 함(이전 저장본 유지)",
    "cats": {
     "tops": 62,
     "shirts": 3,
     "sweatshirts": 22,
     "dresses": 25,
-    "pants": 62
+    "pants": 61
    },
    "perUrl": [
     {
@@ -56,13 +56,13 @@
        "price": ""
       },
       {
-       "name": "Modal blend sleeveless t-shirt",
-       "productUrl": "https://www.oysho.com/gb/modal-blend-sleeveless-tshirt-l36403316",
+       "name": "Long-sleeved high-neck t-shirt",
+       "productUrl": "https://www.oysho.com/gb/longsleeved-highneck-tshirt-l37591632",
        "price": ""
       },
       {
-       "name": "Half-zip sleeveless top",
-       "productUrl": "https://www.oysho.com/gb/halfzip-sleeveless-top-l32959290",
+       "name": "Comfortlux cross-back T-shirt",
+       "productUrl": "https://www.oysho.com/gb/comfortlux-crossback-tshirt-l32962292",
        "price": ""
       }
      ],
@@ -175,13 +175,13 @@
       }
      ],
      "rej": {
-      "total": 214,
+      "total": 212,
       "noImage": 49,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 36,
+      "dup": 34,
       "nonProduct": 0,
       "landing": 0,
       "siteMenu": 102,
@@ -190,9 +190,9 @@
     },
     {
      "url": "https://www.oysho.com/gb/womens-pants-n4813",
-     "count": 62,
-     "productShaped": 62,
-     "note": "수집 중 페이지가 다시 떠서 다시 읽음",
+     "count": 61,
+     "productShaped": 61,
+     "note": "",
      "sample": [
       {
        "name": "FELLEX® AEROGEL padded balloon trousers",
@@ -211,13 +211,13 @@
       }
      ],
      "rej": {
-      "total": 353,
+      "total": 351,
       "noImage": 19,
       "tinyImage": 0,
       "shortPath": 0,
       "samePage": 0,
       "banner": 0,
-      "dup": 150,
+      "dup": 149,
       "nonProduct": 18,
       "landing": 0,
       "siteMenu": 103,
@@ -225,7 +225,7 @@
      }
     }
    ],
-   "secs": 3044,
+   "secs": 2919,
    "dropped": 0,
    "cut": false,
    "sample": [
