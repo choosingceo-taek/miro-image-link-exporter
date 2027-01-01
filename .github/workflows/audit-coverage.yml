@@ -12,6 +12,10 @@ on:
         description: "며칠(시간) 넘게 안 갱신되면 구멍으로 볼지"
         required: false
         default: "48"
+      probe_urls:
+        description: "상품이 0개로 나오는 목록 페이지(쉼표 구분) — 왜 비었는지 짧게 본다(읽기만, 비우면 건너뜀)"
+        required: false
+        default: ""
 
 jobs:
   coverage:
@@ -35,3 +39,8 @@ jobs:
         run: |
           node scripts/ext-reach.mjs
           BRANDS="H&M" node scripts/diag-report.mjs
+      - name: Probe listing pages
+        if: ${{ always() && github.event.inputs.probe_urls != '' }}
+        env:
+          PROBE_URLS: ${{ github.event.inputs.probe_urls }}
+        run: node scripts/shop-probe.mjs
