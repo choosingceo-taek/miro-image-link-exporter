@@ -1,5 +1,5 @@
 {
- "when": "2027-01-01T00:38:55.507Z",
+ "when": "2027-01-02T00:46:43.564Z",
  "store": true,
  "engine": "per-brand",
  "engines": [
@@ -35,7 +35,7 @@
    "job": "oysho",
    "collected": 173,
    "stored": 0,
-   "storeErr": "지금 저장본 486개의 절반 미만(173개) — 저장 안 함(이전 저장본 유지)",
+   "storeErr": "지금 저장본 515개의 절반 미만(173개) — 저장 안 함(이전 저장본 유지)",
    "cats": {
     "tops": 62,
     "shirts": 3,
@@ -225,7 +225,7 @@
      }
     }
    ],
-   "secs": 2919,
+   "secs": 2947,
    "dropped": 0,
    "cut": false,
    "sample": [

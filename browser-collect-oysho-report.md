@@ -1,4 +1,4 @@
-# 헤드리스 브라우저 수집 테스트 (2027-01-01T00:38Z)
+# 헤드리스 브라우저 수집 테스트 (2027-01-02T00:46Z)
 
 GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 브랜드를 돌린 결과.
 
@@ -10,7 +10,7 @@ GitHub Actions(데이터센터 IP)에서 진짜 브라우저로 확장 담당 �
 
 ## ✅ 자동화 가능 (1)
 
-- **Oysho** [firefox·새 창] — 173개 {"tops":62,"shirts":3,"sweatshirts":22,"dresses":25,"pants":61} (2919s)
+- **Oysho** [firefox·새 창] — 173개 {"tops":62,"shirts":3,"sweatshirts":22,"dresses":25,"pants":61} (2947s)
   - 51개 (상품 주소 모양 51) · https://www.oysho.com/gb/womens-sports-t-shirts-n4764
     - Technical long-sleeved half-zip t-shirt — https://www.oysho.com/gb/technical-longsleeved-halfzip-tshirt-l37593896
     - Long-sleeved high-neck t-shirt — https://www.oysho.com/gb/longsleeved-highneck-tshirt-l37591632
