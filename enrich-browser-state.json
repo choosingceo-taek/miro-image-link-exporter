@@ -134,8 +134,8 @@
   "freepeople.com.fpmovement": {
    "playwright": {
     "brand": "FP Movement",
-    "until": 1798558156600,
-    "at": "2026-12-15",
+    "until": 1800065265412,
+    "at": "2027-01-02",
     "ratio": 100
    },
    "firefox": {
@@ -338,14 +338,6 @@
     "brand": "Loft",
     "until": 1799285410128,
     "at": "2026-12-24",
-    "ratio": 100
-   }
-  },
-  "us.boden.com.boden": {
-   "firefox": {
-    "brand": "Boden",
-    "until": 1798196274492,
-    "at": "2026-12-11",
     "ratio": 100
    }
   },
